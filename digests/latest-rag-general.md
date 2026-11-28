@@ -1,18 +1,18 @@
 # Model Tracker Digest — Retrieval & Embeddings
 
 **Date:** 2026-11-28  
-**Run timestamp:** 2026-11-28 17:26 UTC  
+**Run timestamp:** 2026-11-28 23:30 UTC  
 **Profile:** Retrieval & Embeddings  
 **Description:** Embeddings, rerankers, long-context, chunking-friendly models for RAG pipelines  
 **License filter:** All licenses (no restriction)  
-**New models found:** 11
+**New models found:** 9
 
 ---
 
 
 
-### [liufea154/MyAwesomeModel-TestRepo](https://huggingface.co/liufea154/MyAwesomeModel-TestRepo)
-**Author:** liufea154  
+### [binmu203-toolathlon/MyAwesomeModel-TestRepo](https://huggingface.co/binmu203-toolathlon/MyAwesomeModel-TestRepo)
+**Author:** binmu203-toolathlon  
 **Task:** feature extraction / embedding generation  
 **License:** `mit` ✅ commercial use allowed  
 **Published:** 2026-11-28  
@@ -25,52 +25,8 @@
 
 
 
-### [KameronB/nlp-project-2026-finetuned-all-MiniLM-L6-v2](https://huggingface.co/KameronB/nlp-project-2026-finetuned-all-MiniLM-L6-v2)
-**Author:** KameronB  
-**Task:** sentence similarity and semantic search  
-**License:** `unspecified` ❓ license not confirmed  
-**Published:** 2026-11-28  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `sentence-transformers`, `bert`, `sentence-similarity`, `feature-extraction`, `dense`, `generated_from_trainer`, `dataset_size:3311`, `loss:MultipleNegativesRankingLoss`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via task match: sentence-similarity, tag match: embeddings, embedding, sentence-transformers. Capabilities: produces dense embeddings for semantic search.
-
----
-
-
-
-### [yours-research/Pragma-1-2B](https://huggingface.co/yours-research/Pragma-1-2B)
-**Author:** yours-research  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-11-28  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `qwen3_5_text`, `text-generation`, `pragma`, `qwen3_5`, `reasoning`, `tool-calling`, `webgpu`, `browser-ai`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: rag, long-context.
-
----
-
-
-
-### [yours-research/Pragma-1-2B-WGSL](https://huggingface.co/yours-research/Pragma-1-2B-WGSL)
-**Author:** yours-research  
-**Task:** general  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-11-28  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `qwen3_5_text`, `pragma`, `webgpu`, `wgsl`, `q4`, `qad`, `browser-ai`, `mobile-ai`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: rag.
-
----
-
-
-
-### [Hongxuan111/MyAwesomeModel-TestRepo](https://huggingface.co/Hongxuan111/MyAwesomeModel-TestRepo)
-**Author:** Hongxuan111  
+### [nyleeaa0503/MyAwesomeModel-TestRepo](https://huggingface.co/nyleeaa0503/MyAwesomeModel-TestRepo)
+**Author:** nyleeaa0503  
 **Task:** feature extraction / embedding generation  
 **License:** `mit` ✅ commercial use allowed  
 **Published:** 2026-11-28  
@@ -83,65 +39,22 @@
 
 
 
-### [MrKhawaja/fasttext-vs-word2vec](https://huggingface.co/MrKhawaja/fasttext-vs-word2vec)
-**Author:** MrKhawaja  
-**Task:** general  
-**License:** `unspecified` ❓ license not confirmed  
-**Published:** 2026-11-28  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gensim`, `word2vec`, `fasttext`, `word-embeddings`, `dataset:text8`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embeddings, embedding.
-
----
-
-
-
-### [Gachonp-hotonics/homework-retrieval](https://huggingface.co/Gachonp-hotonics/homework-retrieval)
-**Author:** Gachonp-hotonics  
-**Task:** general  
-**License:** `mit` ✅ commercial use allowed  
-**Published:** 2026-11-28  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `clip`, `retrieval`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: retrieval. Capabilities: designed for RAG / retrieval use cases.
-
----
-
-
-
-### [qwwsad/MyAwesomeModel-TestRepo](https://huggingface.co/qwwsad/MyAwesomeModel-TestRepo)
-**Author:** qwwsad  
-**Task:** feature extraction / embedding generation  
-**License:** `mit` ✅ commercial use allowed  
-**Published:** 2026-11-28  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
-
----
-
-
-
-### [abwahab07/auditqwen-4b-grpo-full-audit](https://huggingface.co/abwahab07/auditqwen-4b-grpo-full-audit)
-**Author:** abwahab07  
-**Task:** text generation / language modelling  
-**License:** `unspecified` ❓ license not confirmed  
-**Published:** 2026-11-28  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `peft`, `auditqwen`, `enterprise-rag`, `citation-grounding`, `abstention`, `conflict-detection`, `grpo`, `lora`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: rag.
-
----
-
-
-
-### [SOTAagi2030/MyAwesomeModel-TestRepo](https://huggingface.co/SOTAagi2030/MyAwesomeModel-TestRepo)
+### [SOTAagi2030/Kestrel-QA-Release](https://huggingface.co/SOTAagi2030/Kestrel-QA-Release)
 **Author:** SOTAagi2030  
+**Task:** question answering  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-11-28  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `text-generation`, `question-answering`, `retrieval-augmented-generation`, `kestrel`, `endpoints_compatible`  
+
+**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: retrieval.
+
+---
+
+
+
+### [aio-toolathlon-rsi/MyAwesomeModel-TestRepo](https://huggingface.co/aio-toolathlon-rsi/MyAwesomeModel-TestRepo)
+**Author:** aio-toolathlon-rsi  
 **Task:** feature extraction / embedding generation  
 **License:** `mit` ✅ commercial use allowed  
 **Published:** 2026-11-28  
@@ -154,16 +67,76 @@
 
 
 
-### [dfordebarati/email-urgency-roberta](https://huggingface.co/dfordebarati/email-urgency-roberta)
-**Author:** dfordebarati  
-**Task:** text classification  
-**License:** `cc-by-4.0` ✅ commercial use allowed  
+### [mangaba-ai/Mangaba-Embed-Edge](https://huggingface.co/mangaba-ai/Mangaba-Embed-Edge)
+**Author:** mangaba-ai  
+**Task:** sentence similarity and semantic search  
+**License:** `mit` ✅ commercial use allowed  
 **Published:** 2026-11-28  
-**Languages:** en  
-**Popularity:** 0 downloads · 1 likes  
-**Tags:** `roberta`, `text-classification`, `email`, `urgency-detection`, `text-embeddings-inference`, `endpoints_compatible`  
+**Languages:** pt, multilingual  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `onnx`, `bert`, `embeddings`, `edge`, `cpu`, `portuguese`, `sentence-similarity`, `pt`  
 
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embeddings, embedding.
+**Why relevant:** Matched for **Retrieval & Embeddings** via task match: sentence-similarity, tag match: embeddings, embedding. Capabilities: available in quantized/offline-friendly formats; produces dense embeddings for semantic search.
+
+---
+
+
+
+### [Ch1c4g0/qwen3.5-0.8b-llmcourse2026-gen023](https://huggingface.co/Ch1c4g0/qwen3.5-0.8b-llmcourse2026-gen023)
+**Author:** Ch1c4g0  
+**Task:** question answering  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Size:** ~8B (from model name)  
+**Published:** 2026-11-28  
+**Languages:** ja  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `qwen3_5`, `rag`, `question-answering`, `ja`  
+
+**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: rag. Capabilities: designed for RAG / retrieval use cases.
+
+---
+
+
+
+### [vagabond99/public-legal-clinic-qwen3-1.7b-v2](https://huggingface.co/vagabond99/public-legal-clinic-qwen3-1.7b-v2)
+**Author:** vagabond99  
+**Task:** general  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Size:** ~7B (from model name)  
+**Published:** 2026-11-28  
+**Languages:** en, ur  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `gguf`, `qwen3`, `unsloth`, `legal`, `pakistan`, `punjab`, `urdu`, `roman-urdu`  
+
+**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: rag. Capabilities: available in quantized/offline-friendly formats; designed for RAG / retrieval use cases.
+
+---
+
+
+
+### [safaf3e23/MyAwesomeModel-TestRepo](https://huggingface.co/safaf3e23/MyAwesomeModel-TestRepo)
+**Author:** safaf3e23  
+**Task:** feature extraction / embedding generation  
+**License:** `mit` ✅ commercial use allowed  
+**Published:** 2026-11-28  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
+
+**Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
+
+---
+
+
+
+### [mcp-testing-jonli-nvidia/MyAwesomeModel-TestRepo](https://huggingface.co/mcp-testing-jonli-nvidia/MyAwesomeModel-TestRepo)
+**Author:** mcp-testing-jonli-nvidia  
+**Task:** feature extraction / embedding generation  
+**License:** `mit` ✅ commercial use allowed  
+**Published:** 2026-11-28  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
+
+**Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
 
 
 
@@ -171,4 +144,4 @@
 
 ---
 
-*Generated by [model-tracker](https://github.com/busebircan/model-tracker) · 2026-11-28 17:26 UTC*
+*Generated by [model-tracker](https://github.com/busebircan/model-tracker) · 2026-11-28 23:30 UTC*

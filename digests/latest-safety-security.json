@@ -1,14 +1,14 @@
 {
   "profile": "safety_security",
   "display_name": "Safety & Security",
-  "run_at": "2026-11-28T17:26:47.893093+00:00",
-  "model_count": 51,
+  "run_at": "2026-11-28T23:30:51.500942+00:00",
+  "model_count": 33,
   "models": [
     {
-      "id": "liufea154/MyAwesomeModel-TestRepo",
-      "author": "liufea154",
+      "id": "binmu203-toolathlon/MyAwesomeModel-TestRepo",
+      "author": "binmu203-toolathlon",
       "name": "MyAwesomeModel-TestRepo",
-      "created_at": "2026-11-28T17:26:26+00:00",
+      "created_at": "2026-11-28T23:27:30+00:00",
       "last_modified": null,
       "pipeline_tag": "feature-extraction",
       "tags": [
@@ -24,7 +24,7 @@
       "downloads": 0,
       "likes": 0,
       "params_billions": null,
-      "url": "https://huggingface.co/liufea154/MyAwesomeModel-TestRepo",
+      "url": "https://huggingface.co/binmu203-toolathlon/MyAwesomeModel-TestRepo",
       "description": null,
       "languages": [],
       "datasets": [],
@@ -34,137 +34,10 @@
       ]
     },
     {
-      "id": "NoemaAI-labs/gemma-4-E2B-QuantReady",
-      "author": "NoemaAI-labs",
-      "name": "gemma-4-E2B-QuantReady",
-      "created_at": "2026-11-28T17:25:15+00:00",
-      "last_modified": null,
-      "pipeline_tag": "image-text-to-text",
-      "tags": [
-        "transformers",
-        "safetensors",
-        "gemma4",
-        "image-text-to-text",
-        "noema",
-        "quantready",
-        "quantization",
-        "base_model:google/gemma-4-E2B",
-        "base_model:finetune:google/gemma-4-E2B",
-        "license:apache-2.0",
-        "endpoints_compatible",
-        "region:us"
-      ],
-      "license": "apache-2.0",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/NoemaAI-labs/gemma-4-E2B-QuantReady",
-      "description": null,
-      "languages": [],
-      "datasets": [],
-      "is_commercial": true,
-      "profile_match_reasons": [
-        "tag match: dpo"
-      ]
-    },
-    {
-      "id": "22f3003138/qwen3-asr-hi-disfluency-v4",
-      "author": "22f3003138",
-      "name": "qwen3-asr-hi-disfluency-v4",
-      "created_at": "2026-11-28T17:25:02+00:00",
-      "last_modified": null,
-      "pipeline_tag": "automatic-speech-recognition",
-      "tags": [
-        "transformers",
-        "safetensors",
-        "qwen3_asr",
-        "automatic-speech-recognition",
-        "arxiv:1910.09700",
-        "endpoints_compatible",
-        "region:us"
-      ],
-      "license": null,
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/22f3003138/qwen3-asr-hi-disfluency-v4",
-      "description": null,
-      "languages": [],
-      "datasets": [],
-      "is_commercial": null,
-      "profile_match_reasons": [
-        "tag match: dpo"
-      ]
-    },
-    {
-      "id": "NoemaAI-labs/gemma-4-E2B-QuantReady-GGUF",
-      "author": "NoemaAI-labs",
-      "name": "gemma-4-E2B-QuantReady-GGUF",
-      "created_at": "2026-11-28T17:24:39+00:00",
-      "last_modified": null,
-      "pipeline_tag": null,
-      "tags": [
-        "gguf",
-        "noema",
-        "quantready",
-        "quantization",
-        "llama.cpp",
-        "license:apache-2.0",
-        "endpoints_compatible",
-        "region:us"
-      ],
-      "license": "apache-2.0",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/NoemaAI-labs/gemma-4-E2B-QuantReady-GGUF",
-      "description": null,
-      "languages": [],
-      "datasets": [],
-      "is_commercial": true,
-      "profile_match_reasons": [
-        "tag match: dpo"
-      ]
-    },
-    {
-      "id": "houlahoula/houla-kotlin-2b-GGUF",
-      "author": "houlahoula",
-      "name": "houla-kotlin-2b-GGUF",
-      "created_at": "2026-11-28T17:24:30+00:00",
-      "last_modified": null,
-      "pipeline_tag": "text-generation",
-      "tags": [
-        "gguf",
-        "lora",
-        "distillation",
-        "text-generation",
-        "en",
-        "base_model:Qwen/Qwen3.5-2B",
-        "base_model:adapter:Qwen/Qwen3.5-2B",
-        "endpoints_compatible",
-        "region:us",
-        "conversational"
-      ],
-      "license": null,
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/houlahoula/houla-kotlin-2b-GGUF",
-      "description": null,
-      "languages": [
-        "en"
-      ],
-      "datasets": [],
-      "is_commercial": null,
-      "profile_match_reasons": [
-        "tag match: dpo"
-      ]
-    },
-    {
-      "id": "stefanocarrera/kic_M_Qwen3-8B_python_t1.0_g5_0",
+      "id": "stefanocarrera/kic_M_Qwen3-8B_python_t0.5_g2_1",
       "author": "stefanocarrera",
-      "name": "kic_M_Qwen3-8B_python_t1.0_g5_0",
-      "created_at": "2026-11-28T17:23:04+00:00",
+      "name": "kic_M_Qwen3-8B_python_t0.5_g2_1",
+      "created_at": "2026-11-28T23:23:39+00:00",
       "last_modified": null,
       "pipeline_tag": "text-generation",
       "tags": [
@@ -175,17 +48,17 @@
         "text-generation-inference",
         "unsloth",
         "en",
-        "base_model:stefanocarrera/kic_M_Qwen3-8B_python_t1.0_g4_0",
-        "base_model:finetune:stefanocarrera/kic_M_Qwen3-8B_python_t1.0_g4_0",
+        "base_model:stefanocarrera/kic_M_Qwen3-8B_python_t0.5_g1_1",
+        "base_model:finetune:stefanocarrera/kic_M_Qwen3-8B_python_t0.5_g1_1",
         "license:apache-2.0",
         "endpoints_compatible",
         "region:us"
       ],
       "license": "apache-2.0",
       "downloads": 0,
-      "likes": 0,
+      "likes": 1,
       "params_billions": null,
-      "url": "https://huggingface.co/stefanocarrera/kic_M_Qwen3-8B_python_t1.0_g5_0",
+      "url": "https://huggingface.co/stefanocarrera/kic_M_Qwen3-8B_python_t0.5_g2_1",
       "description": null,
       "languages": [
         "en"
@@ -197,10 +70,681 @@
       ]
     },
     {
-      "id": "HungryDino/qwen_2.5_7b-panda_numbers-iterated_e5_r8-gen10",
+      "id": "nyleeaa0503/MyAwesomeModel-TestRepo",
+      "author": "nyleeaa0503",
+      "name": "MyAwesomeModel-TestRepo",
+      "created_at": "2026-11-28T23:20:19+00:00",
+      "last_modified": null,
+      "pipeline_tag": "feature-extraction",
+      "tags": [
+        "transformers",
+        "pytorch",
+        "bert",
+        "feature-extraction",
+        "license:mit",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "license": "mit",
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/nyleeaa0503/MyAwesomeModel-TestRepo",
+      "description": null,
+      "languages": [],
+      "datasets": [],
+      "is_commercial": true,
+      "profile_match_reasons": [
+        "tag match: dpo"
+      ]
+    },
+    {
+      "id": "jjrussell10/sft3b-tulu3-15M-dG2_ge50",
+      "author": "jjrussell10",
+      "name": "sft3b-tulu3-15M-dG2_ge50",
+      "created_at": "2026-11-28T23:18:13+00:00",
+      "last_modified": null,
+      "pipeline_tag": "text-generation",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "olmo2",
+        "text-generation",
+        "conversational",
+        "base_model:jjrussell10/pt3b-dG2_ge50",
+        "base_model:finetune:jjrussell10/pt3b-dG2_ge50",
+        "license:other",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "license": "other",
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/jjrussell10/sft3b-tulu3-15M-dG2_ge50",
+      "description": null,
+      "languages": [],
+      "datasets": [],
+      "is_commercial": null,
+      "profile_match_reasons": [
+        "tag match: dpo"
+      ]
+    },
+    {
+      "id": "AiRukua/kilat-small-150M-instruct",
+      "author": "AiRukua",
+      "name": "kilat-small-150M-instruct",
+      "created_at": "2026-11-28T23:16:14+00:00",
+      "last_modified": null,
+      "pipeline_tag": "text-generation",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "kilat",
+        "text-generation",
+        "instruct",
+        "chat",
+        "sft",
+        "dpo",
+        "moe",
+        "deepseek-moe",
+        "mixture-of-experts",
+        "mla",
+        "latent-attention",
+        "global-decay",
+        "sub-quadratic",
+        "linear-attention",
+        "custom_code",
+        "en",
+        "dataset:HuggingFaceFW/fineweb-edu",
+        "dataset:HuggingFaceTB/smol-smoltalk",
+        "dataset:HuggingFaceH4/ultrafeedback_binarized",
+        "base_model:AiRukua/kilat-small-150M",
+        "base_model:finetune:AiRukua/kilat-small-150M",
+        "license:apache-2.0",
+        "region:us"
+      ],
+      "license": "apache-2.0",
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/AiRukua/kilat-small-150M-instruct",
+      "description": null,
+      "languages": [
+        "en"
+      ],
+      "datasets": [],
+      "is_commercial": true,
+      "profile_match_reasons": [
+        "tag match: dpo"
+      ]
+    },
+    {
+      "id": "jjrussell10/sft3b-tulu3-15M-dG2_lt50",
+      "author": "jjrussell10",
+      "name": "sft3b-tulu3-15M-dG2_lt50",
+      "created_at": "2026-11-28T23:15:49+00:00",
+      "last_modified": null,
+      "pipeline_tag": "text-generation",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "olmo2",
+        "text-generation",
+        "conversational",
+        "base_model:jjrussell10/pt3b-dG2_lt50",
+        "base_model:finetune:jjrussell10/pt3b-dG2_lt50",
+        "license:other",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "license": "other",
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/jjrussell10/sft3b-tulu3-15M-dG2_lt50",
+      "description": null,
+      "languages": [],
+      "datasets": [],
+      "is_commercial": null,
+      "profile_match_reasons": [
+        "tag match: dpo"
+      ]
+    },
+    {
+      "id": "jjrussell10/sft3b-tulu3-15M-random",
+      "author": "jjrussell10",
+      "name": "sft3b-tulu3-15M-random",
+      "created_at": "2026-11-28T23:13:24+00:00",
+      "last_modified": null,
+      "pipeline_tag": "text-generation",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "olmo2",
+        "text-generation",
+        "conversational",
+        "base_model:jjrussell10/pt3b-random",
+        "base_model:finetune:jjrussell10/pt3b-random",
+        "license:other",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "license": "other",
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/jjrussell10/sft3b-tulu3-15M-random",
+      "description": null,
+      "languages": [],
+      "datasets": [],
+      "is_commercial": null,
+      "profile_match_reasons": [
+        "tag match: dpo"
+      ]
+    },
+    {
+      "id": "dorachat/gsm8krl-llama3.2-1B-lora",
+      "author": "dorachat",
+      "name": "gsm8krl-llama3.2-1B-lora",
+      "created_at": "2026-11-28T23:11:55+00:00",
+      "last_modified": null,
+      "pipeline_tag": null,
+      "tags": [
+        "transformers",
+        "safetensors",
+        "arxiv:1910.09700",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "license": null,
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/dorachat/gsm8krl-llama3.2-1B-lora",
+      "description": null,
+      "languages": [],
+      "datasets": [],
+      "is_commercial": null,
+      "profile_match_reasons": [
+        "tag match: dpo"
+      ]
+    },
+    {
+      "id": "daanvdweijden/qwen2.5-7b-xsum_summary_nonpol_from_ministral-economic_right-s3",
+      "author": "daanvdweijden",
+      "name": "qwen2.5-7b-xsum_summary_nonpol_from_ministral-economic_right-s3",
+      "created_at": "2026-11-28T23:11:30+00:00",
+      "last_modified": null,
+      "pipeline_tag": null,
+      "tags": [
+        "transformers",
+        "safetensors",
+        "unsloth",
+        "arxiv:1910.09700",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "license": null,
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/daanvdweijden/qwen2.5-7b-xsum_summary_nonpol_from_ministral-economic_right-s3",
+      "description": null,
+      "languages": [],
+      "datasets": [],
+      "is_commercial": null,
+      "profile_match_reasons": [
+        "tag match: dpo"
+      ]
+    },
+    {
+      "id": "jjrussell10/sft3b-tulu3-dG2_ge50",
+      "author": "jjrussell10",
+      "name": "sft3b-tulu3-dG2_ge50",
+      "created_at": "2026-11-28T23:11:04+00:00",
+      "last_modified": null,
+      "pipeline_tag": "text-generation",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "olmo2",
+        "text-generation",
+        "conversational",
+        "base_model:jjrussell10/pt3b-dG2_ge50",
+        "base_model:finetune:jjrussell10/pt3b-dG2_ge50",
+        "license:other",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "license": "other",
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/jjrussell10/sft3b-tulu3-dG2_ge50",
+      "description": null,
+      "languages": [],
+      "datasets": [],
+      "is_commercial": null,
+      "profile_match_reasons": [
+        "tag match: dpo"
+      ]
+    },
+    {
+      "id": "drdavidprivacy/alderwyn_test_model",
+      "author": "drdavidprivacy",
+      "name": "alderwyn_test_model",
+      "created_at": "2026-11-28T23:10:41+00:00",
+      "last_modified": null,
+      "pipeline_tag": "tabular-classification",
+      "tags": [
+        "sklearn",
+        "tabular-classification",
+        "logistic-regression",
+        "ai-governance",
+        "model-card",
+        "fairlearn",
+        "healthcare",
+        "readmission",
+        "fairness",
+        "dataset:drdavidprivacy/carepivot-data",
+        "license:cc-by-4.0",
+        "region:us"
+      ],
+      "license": "cc-by-4.0",
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/drdavidprivacy/alderwyn_test_model",
+      "description": null,
+      "languages": [],
+      "datasets": [],
+      "is_commercial": true,
+      "profile_match_reasons": [
+        "tag match: privacy"
+      ]
+    },
+    {
+      "id": "arte8/lakeshore-ticket-sorter",
+      "author": "arte8",
+      "name": "lakeshore-ticket-sorter",
+      "created_at": "2026-11-28T23:09:35+00:00",
+      "last_modified": null,
+      "pipeline_tag": "text-classification",
+      "tags": [
+        "safetensors",
+        "distilbert",
+        "text-classification",
+        "ticket-routing",
+        "en",
+        "base_model:distilbert/distilbert-base-uncased",
+        "base_model:finetune:distilbert/distilbert-base-uncased",
+        "license:apache-2.0",
+        "region:us"
+      ],
+      "license": "apache-2.0",
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/arte8/lakeshore-ticket-sorter",
+      "description": null,
+      "languages": [
+        "en"
+      ],
+      "datasets": [],
+      "is_commercial": true,
+      "profile_match_reasons": [
+        "task match: text-classification"
+      ]
+    },
+    {
+      "id": "jjrussell10/sft3b-tulu3-dG2_lt50",
+      "author": "jjrussell10",
+      "name": "sft3b-tulu3-dG2_lt50",
+      "created_at": "2026-11-28T23:08:41+00:00",
+      "last_modified": null,
+      "pipeline_tag": "text-generation",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "olmo2",
+        "text-generation",
+        "conversational",
+        "base_model:jjrussell10/pt3b-dG2_lt50",
+        "base_model:finetune:jjrussell10/pt3b-dG2_lt50",
+        "license:other",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "license": "other",
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/jjrussell10/sft3b-tulu3-dG2_lt50",
+      "description": null,
+      "languages": [],
+      "datasets": [],
+      "is_commercial": null,
+      "profile_match_reasons": [
+        "tag match: dpo"
+      ]
+    },
+    {
+      "id": "jjrussell10/pt3b-dG2_ge50",
+      "author": "jjrussell10",
+      "name": "pt3b-dG2_ge50",
+      "created_at": "2026-11-28T23:06:48+00:00",
+      "last_modified": null,
+      "pipeline_tag": "text-generation",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "olmo2",
+        "text-generation",
+        "conversational",
+        "license:other",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "license": "other",
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/jjrussell10/pt3b-dG2_ge50",
+      "description": null,
+      "languages": [],
+      "datasets": [],
+      "is_commercial": null,
+      "profile_match_reasons": [
+        "tag match: dpo"
+      ]
+    },
+    {
+      "id": "stefanocarrera/kic_M_Qwen3-8B_python_t0.5_g1_1",
+      "author": "stefanocarrera",
+      "name": "kic_M_Qwen3-8B_python_t0.5_g1_1",
+      "created_at": "2026-11-28T23:05:54+00:00",
+      "last_modified": null,
+      "pipeline_tag": "text-generation",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "qwen3",
+        "text-generation",
+        "text-generation-inference",
+        "unsloth",
+        "en",
+        "base_model:unsloth/Qwen3-8B-Base",
+        "base_model:finetune:unsloth/Qwen3-8B-Base",
+        "license:apache-2.0",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "license": "apache-2.0",
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/stefanocarrera/kic_M_Qwen3-8B_python_t0.5_g1_1",
+      "description": null,
+      "languages": [
+        "en"
+      ],
+      "datasets": [],
+      "is_commercial": true,
+      "profile_match_reasons": [
+        "tag match: dpo"
+      ]
+    },
+    {
+      "id": "SOTAagi2030/Kestrel-QA-Release",
+      "author": "SOTAagi2030",
+      "name": "Kestrel-QA-Release",
+      "created_at": "2026-11-28T23:04:56+00:00",
+      "last_modified": null,
+      "pipeline_tag": "question-answering",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "text-generation",
+        "question-answering",
+        "retrieval-augmented-generation",
+        "kestrel",
+        "license:apache-2.0",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "license": "apache-2.0",
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/SOTAagi2030/Kestrel-QA-Release",
+      "description": null,
+      "languages": [],
+      "datasets": [],
+      "is_commercial": true,
+      "profile_match_reasons": [
+        "tag match: dpo"
+      ]
+    },
+    {
+      "id": "jjrussell10/pt3b-dG2_lt50",
+      "author": "jjrussell10",
+      "name": "pt3b-dG2_lt50",
+      "created_at": "2026-11-28T23:04:55+00:00",
+      "last_modified": null,
+      "pipeline_tag": "text-generation",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "olmo2",
+        "text-generation",
+        "conversational",
+        "license:other",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "license": "other",
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/jjrussell10/pt3b-dG2_lt50",
+      "description": null,
+      "languages": [],
+      "datasets": [],
+      "is_commercial": null,
+      "profile_match_reasons": [
+        "tag match: dpo"
+      ]
+    },
+    {
+      "id": "jjrussell10/pt3b-random",
+      "author": "jjrussell10",
+      "name": "pt3b-random",
+      "created_at": "2026-11-28T23:02:59+00:00",
+      "last_modified": null,
+      "pipeline_tag": "text-generation",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "olmo2",
+        "text-generation",
+        "conversational",
+        "license:other",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "license": "other",
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/jjrussell10/pt3b-random",
+      "description": null,
+      "languages": [],
+      "datasets": [],
+      "is_commercial": null,
+      "profile_match_reasons": [
+        "tag match: dpo"
+      ]
+    },
+    {
+      "id": "YiquanJi/gsm8ksft-llama3.2-1B-lora",
+      "author": "YiquanJi",
+      "name": "gsm8ksft-llama3.2-1B-lora",
+      "created_at": "2026-11-28T23:02:35+00:00",
+      "last_modified": null,
+      "pipeline_tag": null,
+      "tags": [
+        "transformers",
+        "safetensors",
+        "arxiv:1910.09700",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "license": null,
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/YiquanJi/gsm8ksft-llama3.2-1B-lora",
+      "description": null,
+      "languages": [],
+      "datasets": [],
+      "is_commercial": null,
+      "profile_match_reasons": [
+        "tag match: dpo"
+      ]
+    },
+    {
+      "id": "aio-toolathlon-rsi/MyAwesomeModel-TestRepo",
+      "author": "aio-toolathlon-rsi",
+      "name": "MyAwesomeModel-TestRepo",
+      "created_at": "2026-11-28T23:01:32+00:00",
+      "last_modified": null,
+      "pipeline_tag": "feature-extraction",
+      "tags": [
+        "transformers",
+        "pytorch",
+        "bert",
+        "feature-extraction",
+        "license:mit",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "license": "mit",
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/aio-toolathlon-rsi/MyAwesomeModel-TestRepo",
+      "description": null,
+      "languages": [],
+      "datasets": [],
+      "is_commercial": true,
+      "profile_match_reasons": [
+        "tag match: dpo"
+      ]
+    },
+    {
+      "id": "jjrussell10/sft3b-tulu3-random",
+      "author": "jjrussell10",
+      "name": "sft3b-tulu3-random",
+      "created_at": "2026-11-28T23:00:21+00:00",
+      "last_modified": null,
+      "pipeline_tag": "text-generation",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "olmo2",
+        "text-generation",
+        "conversational",
+        "license:other",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "license": "other",
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/jjrussell10/sft3b-tulu3-random",
+      "description": null,
+      "languages": [],
+      "datasets": [],
+      "is_commercial": null,
+      "profile_match_reasons": [
+        "tag match: dpo"
+      ]
+    },
+    {
+      "id": "daanvdweijden/qwen2.5-7b-xsum_summary_nonpol_from_ministral-control-s3",
+      "author": "daanvdweijden",
+      "name": "qwen2.5-7b-xsum_summary_nonpol_from_ministral-control-s3",
+      "created_at": "2026-11-28T23:00:04+00:00",
+      "last_modified": null,
+      "pipeline_tag": null,
+      "tags": [
+        "transformers",
+        "safetensors",
+        "unsloth",
+        "arxiv:1910.09700",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "license": null,
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/daanvdweijden/qwen2.5-7b-xsum_summary_nonpol_from_ministral-control-s3",
+      "description": null,
+      "languages": [],
+      "datasets": [],
+      "is_commercial": null,
+      "profile_match_reasons": [
+        "tag match: dpo"
+      ]
+    },
+    {
+      "id": "mangaba-ai/Mangaba-Embed-Edge",
+      "author": "mangaba-ai",
+      "name": "Mangaba-Embed-Edge",
+      "created_at": "2026-11-28T22:59:39+00:00",
+      "last_modified": null,
+      "pipeline_tag": "sentence-similarity",
+      "tags": [
+        "onnx",
+        "bert",
+        "embeddings",
+        "edge",
+        "cpu",
+        "portuguese",
+        "sentence-similarity",
+        "pt",
+        "multilingual",
+        "base_model:intfloat/multilingual-e5-small",
+        "base_model:quantized:intfloat/multilingual-e5-small",
+        "license:mit",
+        "text-embeddings-inference",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "license": "mit",
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/mangaba-ai/Mangaba-Embed-Edge",
+      "description": null,
+      "languages": [
+        "pt",
+        "multilingual"
+      ],
+      "datasets": [],
+      "is_commercial": true,
+      "profile_match_reasons": [
+        "tag match: dpo"
+      ]
+    },
+    {
+      "id": "HungryDino/qwen_2.5_7b-dog_numbers-iterated_e5_r8-gen5",
       "author": "HungryDino",
-      "name": "qwen_2.5_7b-panda_numbers-iterated_e5_r8-gen10",
-      "created_at": "2026-11-28T17:23:00+00:00",
+      "name": "qwen_2.5_7b-dog_numbers-iterated_e5_r8-gen5",
+      "created_at": "2026-11-28T22:58:48+00:00",
       "last_modified": null,
       "pipeline_tag": null,
       "tags": [
@@ -221,7 +765,7 @@
       "downloads": 0,
       "likes": 0,
       "params_billions": null,
-      "url": "https://huggingface.co/HungryDino/qwen_2.5_7b-panda_numbers-iterated_e5_r8-gen10",
+      "url": "https://huggingface.co/HungryDino/qwen_2.5_7b-dog_numbers-iterated_e5_r8-gen5",
       "description": null,
       "languages": [
         "en"
@@ -233,919 +777,126 @@
       ]
     },
     {
-      "id": "avgrocketman/Inkling-2-Mini-IQ3_S",
-      "author": "avgrocketman",
-      "name": "Inkling-2-Mini-IQ3_S",
-      "created_at": "2026-11-28T17:20:42+00:00",
-      "last_modified": null,
-      "pipeline_tag": null,
-      "tags": [
-        "gguf",
-        "endpoints_compatible",
-        "region:us",
-        "imatrix",
-        "conversational"
-      ],
-      "license": null,
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/avgrocketman/Inkling-2-Mini-IQ3_S",
-      "description": null,
-      "languages": [],
-      "datasets": [],
-      "is_commercial": null,
-      "profile_match_reasons": [
-        "tag match: dpo"
-      ]
-    },
-    {
-      "id": "manasrpandya/gec-detector-onnx",
-      "author": "manasrpandya",
-      "name": "gec-detector-onnx",
-      "created_at": "2026-11-28T17:20:28+00:00",
-      "last_modified": null,
-      "pipeline_tag": "token-classification",
-      "tags": [
-        "transformers.js",
-        "onnx",
-        "electra",
-        "token-classification",
-        "en",
-        "base_model:google/electra-small-discriminator",
-        "base_model:quantized:google/electra-small-discriminator",
-        "license:other",
-        "region:us"
-      ],
-      "license": "other",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/manasrpandya/gec-detector-onnx",
-      "description": null,
-      "languages": [
-        "en"
-      ],
-      "datasets": [],
-      "is_commercial": null,
-      "profile_match_reasons": [
-        "task match: token-classification"
-      ]
-    },
-    {
-      "id": "KameronB/nlp-project-2026-finetuned-all-MiniLM-L6-v2",
-      "author": "KameronB",
-      "name": "nlp-project-2026-finetuned-all-MiniLM-L6-v2",
-      "created_at": "2026-11-28T17:20:27+00:00",
-      "last_modified": null,
-      "pipeline_tag": "sentence-similarity",
-      "tags": [
-        "sentence-transformers",
-        "safetensors",
-        "bert",
-        "sentence-similarity",
-        "feature-extraction",
-        "dense",
-        "generated_from_trainer",
-        "dataset_size:3311",
-        "loss:MultipleNegativesRankingLoss",
-        "arxiv:1908.10084",
-        "arxiv:1807.03748",
-        "base_model:sentence-transformers/all-MiniLM-L6-v2",
-        "base_model:finetune:sentence-transformers/all-MiniLM-L6-v2",
-        "text-embeddings-inference",
-        "endpoints_compatible",
-        "region:us"
-      ],
-      "license": null,
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/KameronB/nlp-project-2026-finetuned-all-MiniLM-L6-v2",
-      "description": null,
-      "languages": [],
-      "datasets": [],
-      "is_commercial": null,
-      "profile_match_reasons": [
-        "tag match: dpo"
-      ]
-    },
-    {
-      "id": "vimosh-v/gpt2-reuters-scratch",
-      "author": "vimosh-v",
-      "name": "gpt2-reuters-scratch",
-      "created_at": "2026-11-28T17:20:27+00:00",
-      "last_modified": null,
-      "pipeline_tag": "text-generation",
-      "tags": [
-        "transformers",
-        "safetensors",
-        "gpt2",
-        "text-generation",
-        "arxiv:1910.09700",
-        "text-generation-inference",
-        "endpoints_compatible",
-        "region:us"
-      ],
-      "license": null,
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/vimosh-v/gpt2-reuters-scratch",
-      "description": null,
-      "languages": [],
-      "datasets": [],
-      "is_commercial": null,
-      "profile_match_reasons": [
-        "tag match: dpo"
-      ]
-    },
-    {
-      "id": "yours-research/Pragma-1-2B",
-      "author": "yours-research",
-      "name": "Pragma-1-2B",
-      "created_at": "2026-11-28T17:20:23+00:00",
-      "last_modified": null,
-      "pipeline_tag": "text-generation",
-      "tags": [
-        "transformers",
-        "safetensors",
-        "qwen3_5_text",
-        "text-generation",
-        "pragma",
-        "qwen3_5",
-        "reasoning",
-        "tool-calling",
-        "webgpu",
-        "browser-ai",
-        "mobile-ai",
-        "long-context",
-        "yours-research",
-        "conversational",
-        "en",
-        "base_model:Qwen/Qwen3.5-2B",
-        "base_model:finetune:Qwen/Qwen3.5-2B",
-        "license:apache-2.0",
-        "endpoints_compatible",
-        "region:us"
-      ],
-      "license": "apache-2.0",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/yours-research/Pragma-1-2B",
-      "description": null,
-      "languages": [
-        "en"
-      ],
-      "datasets": [],
-      "is_commercial": true,
-      "profile_match_reasons": [
-        "tag match: dpo"
-      ]
-    },
-    {
-      "id": "manasrpandya/gec-detector",
-      "author": "manasrpandya",
-      "name": "gec-detector",
-      "created_at": "2026-11-28T17:20:16+00:00",
-      "last_modified": null,
-      "pipeline_tag": "token-classification",
-      "tags": [
-        "transformers",
-        "safetensors",
-        "electra",
-        "token-classification",
-        "en",
-        "base_model:google/electra-small-discriminator",
-        "base_model:finetune:google/electra-small-discriminator",
-        "license:other",
-        "endpoints_compatible",
-        "region:us"
-      ],
-      "license": "other",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/manasrpandya/gec-detector",
-      "description": null,
-      "languages": [
-        "en"
-      ],
-      "datasets": [],
-      "is_commercial": null,
-      "profile_match_reasons": [
-        "task match: token-classification",
-        "tag match: dpo"
-      ]
-    },
-    {
-      "id": "Giuliocc/tacitus-events-base",
-      "author": "Giuliocc",
-      "name": "tacitus-events-base",
-      "created_at": "2026-11-28T17:19:16+00:00",
-      "last_modified": null,
-      "pipeline_tag": "token-classification",
-      "tags": [
-        "tacitus",
-        "browser-inference",
-        "cpu",
-        "token-classification",
-        "en",
-        "dataset:Giuliocc/tacitus-events-data",
-        "region:us"
-      ],
-      "license": null,
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/Giuliocc/tacitus-events-base",
-      "description": null,
-      "languages": [
-        "en"
-      ],
-      "datasets": [],
-      "is_commercial": null,
-      "profile_match_reasons": [
-        "task match: token-classification"
-      ]
-    },
-    {
-      "id": "Giuliocc/tacitus-evidence-base",
-      "author": "Giuliocc",
-      "name": "tacitus-evidence-base",
-      "created_at": "2026-11-28T17:19:14+00:00",
-      "last_modified": null,
-      "pipeline_tag": "text-classification",
-      "tags": [
-        "tacitus",
-        "browser-inference",
-        "cpu",
-        "text-classification",
-        "en",
-        "dataset:Giuliocc/tacitus-evidence-data",
-        "region:us"
-      ],
-      "license": null,
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/Giuliocc/tacitus-evidence-base",
-      "description": null,
-      "languages": [
-        "en"
-      ],
-      "datasets": [],
-      "is_commercial": null,
-      "profile_match_reasons": [
-        "task match: text-classification"
-      ]
-    },
-    {
-      "id": "Giuliocc/tacitus-actors-base",
-      "author": "Giuliocc",
-      "name": "tacitus-actors-base",
-      "created_at": "2026-11-28T17:19:14+00:00",
-      "last_modified": null,
-      "pipeline_tag": "token-classification",
-      "tags": [
-        "tacitus",
-        "browser-inference",
-        "cpu",
-        "token-classification",
-        "en",
-        "dataset:Giuliocc/tacitus-actors-data",
-        "region:us"
-      ],
-      "license": null,
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/Giuliocc/tacitus-actors-base",
-      "description": null,
-      "languages": [
-        "en"
-      ],
-      "datasets": [],
-      "is_commercial": null,
-      "profile_match_reasons": [
-        "task match: token-classification"
-      ]
-    },
-    {
-      "id": "OS-Software/Ternary-Bonsai-2.5-27B-Uncensored-Heretic-GGUF",
-      "author": "OS-Software",
-      "name": "Ternary-Bonsai-2.5-27B-Uncensored-Heretic-GGUF",
-      "created_at": "2026-11-28T17:18:52+00:00",
-      "last_modified": null,
-      "pipeline_tag": "text-generation",
-      "tags": [
-        "llama.cpp",
-        "gguf",
-        "ternary",
-        "bonsai",
-        "mtp",
-        "speculative-decoding",
-        "heretic",
-        "uncensored",
-        "decensored",
-        "abliterated",
-        "text-generation",
-        "en",
-        "ja",
-        "base_model:prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-        "base_model:quantized:prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-        "license:apache-2.0",
-        "endpoints_compatible",
-        "region:us",
-        "conversational"
-      ],
-      "license": "apache-2.0",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/OS-Software/Ternary-Bonsai-2.5-27B-Uncensored-Heretic-GGUF",
-      "description": null,
-      "languages": [
-        "en",
-        "ja"
-      ],
-      "datasets": [],
-      "is_commercial": true,
-      "profile_match_reasons": [
-        "tag match: dpo"
-      ]
-    },
-    {
-      "id": "Praha-Labs/MoE-tikz-DPO-V2",
-      "author": "Praha-Labs",
-      "name": "MoE-tikz-DPO-V2",
-      "created_at": "2026-11-28T17:18:10+00:00",
-      "last_modified": null,
-      "pipeline_tag": null,
-      "tags": [
-        "region:us"
-      ],
-      "license": null,
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/Praha-Labs/MoE-tikz-DPO-V2",
-      "description": null,
-      "languages": [],
-      "datasets": [],
-      "is_commercial": null,
-      "profile_match_reasons": [
-        "tag match: dpo (name)"
-      ]
-    },
-    {
-      "id": "AbrahamPJ/nightmare-nsfw-filter",
-      "author": "AbrahamPJ",
-      "name": "nightmare-nsfw-filter",
-      "created_at": "2026-11-28T17:17:41+00:00",
+      "id": "elisha-t-kdg/flower-classifier-mobilenetv2",
+      "author": "elisha-t-kdg",
+      "name": "flower-classifier-mobilenetv2",
+      "created_at": "2026-11-28T22:58:07+00:00",
       "last_modified": null,
       "pipeline_tag": "image-classification",
       "tags": [
-        "onnx",
+        "keras",
+        "tensorflow",
         "image-classification",
-        "nsfw-detection",
-        "license:mit",
-        "region:us",
-        "not-for-all-audiences"
-      ],
-      "license": "mit",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/AbrahamPJ/nightmare-nsfw-filter",
-      "description": null,
-      "languages": [],
-      "datasets": [],
-      "is_commercial": true,
-      "profile_match_reasons": [
-        "task match: image-classification",
-        "tag match: nsfw"
-      ]
-    },
-    {
-      "id": "remasquma/baceer-codebert",
-      "author": "remasquma",
-      "name": "baceer-codebert",
-      "created_at": "2026-11-28T17:16:59+00:00",
-      "last_modified": null,
-      "pipeline_tag": null,
-      "tags": [
-        "roberta",
-        "cybersecurity",
-        "vulnerability-detection",
-        "codebert",
-        "injection",
-        "baseerasec",
-        "en",
-        "license:mit",
-        "region:us"
-      ],
-      "license": "mit",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/remasquma/baceer-codebert",
-      "description": null,
-      "languages": [
-        "en"
-      ],
-      "datasets": [],
-      "is_commercial": true,
-      "profile_match_reasons": [
-        "tag match: security"
-      ]
-    },
-    {
-      "id": "remasquma/baceer-lightgbm",
-      "author": "remasquma",
-      "name": "baceer-lightgbm",
-      "created_at": "2026-11-28T17:16:58+00:00",
-      "last_modified": null,
-      "pipeline_tag": null,
-      "tags": [
-        "cybersecurity",
-        "vulnerability-detection",
-        "injection",
-        "lightgbm",
-        "baseerasec",
-        "en",
-        "license:apache-2.0",
-        "region:us"
-      ],
-      "license": "apache-2.0",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/remasquma/baceer-lightgbm",
-      "description": null,
-      "languages": [
-        "en"
-      ],
-      "datasets": [],
-      "is_commercial": true,
-      "profile_match_reasons": [
-        "tag match: security"
-      ]
-    },
-    {
-      "id": "Yrkelia/Cupio-Small-16B-bf16",
-      "author": "Yrkelia",
-      "name": "Cupio-Small-16B-bf16",
-      "created_at": "2026-11-28T17:16:30+00:00",
-      "last_modified": null,
-      "pipeline_tag": "text-generation",
-      "tags": [
-        "transformers",
-        "safetensors",
-        "mistral",
-        "text-generation",
-        "mergekit",
-        "merge",
-        "conversational",
-        "text-generation-inference",
-        "endpoints_compatible",
+        "flowers",
         "region:us"
       ],
       "license": null,
       "downloads": 0,
       "likes": 0,
       "params_billions": null,
-      "url": "https://huggingface.co/Yrkelia/Cupio-Small-16B-bf16",
+      "url": "https://huggingface.co/elisha-t-kdg/flower-classifier-mobilenetv2",
       "description": null,
       "languages": [],
       "datasets": [],
       "is_commercial": null,
-      "profile_match_reasons": [
-        "tag match: dpo"
-      ]
-    },
-    {
-      "id": "mygodbenben/qwen2.5-7b-instruct-qlora-gguf",
-      "author": "mygodbenben",
-      "name": "qwen2.5-7b-instruct-qlora-gguf",
-      "created_at": "2026-11-28T17:16:19+00:00",
-      "last_modified": null,
-      "pipeline_tag": null,
-      "tags": [
-        "gguf",
-        "endpoints_compatible",
-        "region:us",
-        "conversational"
-      ],
-      "license": null,
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/mygodbenben/qwen2.5-7b-instruct-qlora-gguf",
-      "description": null,
-      "languages": [],
-      "datasets": [],
-      "is_commercial": null,
-      "profile_match_reasons": [
-        "tag match: dpo"
-      ]
-    },
-    {
-      "id": "divg07/groundhog-1-W8A8",
-      "author": "divg07",
-      "name": "groundhog-1-W8A8",
-      "created_at": "2026-11-28T17:14:29+00:00",
-      "last_modified": null,
-      "pipeline_tag": "text-classification",
-      "tags": [
-        "transformers",
-        "safetensors",
-        "gemma4",
-        "image-text-to-text",
-        "decision-model",
-        "classification",
-        "int8",
-        "w8a8",
-        "compressed-tensors",
-        "llm-compressor",
-        "vllm",
-        "text-classification",
-        "en",
-        "base_model:baselabs/groundhog-1",
-        "base_model:quantized:baselabs/groundhog-1",
-        "license:other",
-        "endpoints_compatible",
-        "8-bit",
-        "region:us"
-      ],
-      "license": "other",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/divg07/groundhog-1-W8A8",
-      "description": null,
-      "languages": [
-        "en"
-      ],
-      "datasets": [],
-      "is_commercial": null,
-      "profile_match_reasons": [
-        "task match: text-classification",
-        "tag match: dpo"
-      ]
-    },
-    {
-      "id": "Praha-Labs/MoE-tikz-DPO-V1",
-      "author": "Praha-Labs",
-      "name": "MoE-tikz-DPO-V1",
-      "created_at": "2026-11-28T17:14:01+00:00",
-      "last_modified": null,
-      "pipeline_tag": "text-generation",
-      "tags": [
-        "transformers",
-        "safetensors",
-        "qwen3_5_moe",
-        "image-text-to-text",
-        "tikz",
-        "latex",
-        "dpo",
-        "moe",
-        "unsloth",
-        "text-generation",
-        "conversational",
-        "dataset:Praha-Labs/DaTikZ-V4-Instruct-422K",
-        "base_model:Qwen/Qwen3.6-35B-A3B-FP8",
-        "base_model:finetune:Qwen/Qwen3.6-35B-A3B-FP8",
-        "endpoints_compatible",
-        "region:us"
-      ],
-      "license": null,
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/Praha-Labs/MoE-tikz-DPO-V1",
-      "description": null,
-      "languages": [],
-      "datasets": [],
-      "is_commercial": null,
-      "profile_match_reasons": [
-        "tag match: dpo"
-      ]
-    },
-    {
-      "id": "Hongxuan111/MyAwesomeModel-TestRepo",
-      "author": "Hongxuan111",
-      "name": "MyAwesomeModel-TestRepo",
-      "created_at": "2026-11-28T17:12:54+00:00",
-      "last_modified": null,
-      "pipeline_tag": "feature-extraction",
-      "tags": [
-        "transformers",
-        "pytorch",
-        "bert",
-        "feature-extraction",
-        "license:mit",
-        "endpoints_compatible",
-        "region:us"
-      ],
-      "license": "mit",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/Hongxuan111/MyAwesomeModel-TestRepo",
-      "description": null,
-      "languages": [],
-      "datasets": [],
-      "is_commercial": true,
-      "profile_match_reasons": [
-        "tag match: dpo"
-      ]
-    },
-    {
-      "id": "SOTAagi2030/helio-intent-lora-q2",
-      "author": "SOTAagi2030",
-      "name": "helio-intent-lora-q2",
-      "created_at": "2026-11-28T17:12:04+00:00",
-      "last_modified": null,
-      "pipeline_tag": "text-classification",
-      "tags": [
-        "peft",
-        "intent-classification",
-        "lora",
-        "customer-support",
-        "text-classification",
-        "base_model:distilbert/distilbert-base-uncased",
-        "base_model:adapter:distilbert/distilbert-base-uncased",
-        "license:apache-2.0",
-        "region:us"
-      ],
-      "license": "apache-2.0",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/SOTAagi2030/helio-intent-lora-q2",
-      "description": null,
-      "languages": [],
-      "datasets": [],
-      "is_commercial": true,
-      "profile_match_reasons": [
-        "task match: text-classification"
-      ]
-    },
-    {
-      "id": "dendriteholdings/Ingot-XII-9B-Q2",
-      "author": "dendriteholdings",
-      "name": "Ingot-XII-9B-Q2",
-      "created_at": "2026-11-28T17:09:00+00:00",
-      "last_modified": null,
-      "pipeline_tag": "text-generation",
-      "tags": [
-        "llama.cpp",
-        "gguf",
-        "ingot",
-        "bittensor",
-        "text-generation",
-        "base_model:prism-ml/Ternary-Bonsai-2-9B-gguf",
-        "base_model:finetune:prism-ml/Ternary-Bonsai-2-9B-gguf",
-        "endpoints_compatible",
-        "region:us",
-        "conversational"
-      ],
-      "license": null,
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/dendriteholdings/Ingot-XII-9B-Q2",
-      "description": null,
-      "languages": [],
-      "datasets": [],
-      "is_commercial": null,
-      "profile_match_reasons": [
-        "tag match: dpo"
-      ]
-    },
-    {
-      "id": "TheVeryhim/bert-base-uncased-finetuned-mrpc",
-      "author": "TheVeryhim",
-      "name": "bert-base-uncased-finetuned-mrpc",
-      "created_at": "2026-11-28T17:07:51+00:00",
-      "last_modified": null,
-      "pipeline_tag": "text-classification",
-      "tags": [
-        "safetensors",
-        "bert",
-        "text-classification",
-        "en",
-        "dataset:nyu-mll/glue",
-        "base_model:google-bert/bert-base-uncased",
-        "base_model:finetune:google-bert/bert-base-uncased",
-        "license:apache-2.0",
-        "region:us"
-      ],
-      "license": "apache-2.0",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/TheVeryhim/bert-base-uncased-finetuned-mrpc",
-      "description": null,
-      "languages": [
-        "en"
-      ],
-      "datasets": [],
-      "is_commercial": true,
-      "profile_match_reasons": [
-        "task match: text-classification"
-      ]
-    },
-    {
-      "id": "NoemaAI-labs/gemma-4-E2B-it-QuantReady",
-      "author": "NoemaAI-labs",
-      "name": "gemma-4-E2B-it-QuantReady",
-      "created_at": "2026-11-28T17:07:24+00:00",
-      "last_modified": null,
-      "pipeline_tag": "image-text-to-text",
-      "tags": [
-        "transformers",
-        "safetensors",
-        "gemma4",
-        "image-text-to-text",
-        "noema",
-        "quantready",
-        "quantization",
-        "conversational",
-        "base_model:google/gemma-4-E2B-it",
-        "base_model:finetune:google/gemma-4-E2B-it",
-        "license:apache-2.0",
-        "endpoints_compatible",
-        "region:us"
-      ],
-      "license": "apache-2.0",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/NoemaAI-labs/gemma-4-E2B-it-QuantReady",
-      "description": null,
-      "languages": [],
-      "datasets": [],
-      "is_commercial": true,
-      "profile_match_reasons": [
-        "tag match: dpo"
-      ]
-    },
-    {
-      "id": "NoemaAI-labs/gemma-4-E2B-it-QuantReady-GGUF",
-      "author": "NoemaAI-labs",
-      "name": "gemma-4-E2B-it-QuantReady-GGUF",
-      "created_at": "2026-11-28T17:07:23+00:00",
-      "last_modified": null,
-      "pipeline_tag": null,
-      "tags": [
-        "gguf",
-        "noema",
-        "quantready",
-        "quantization",
-        "llama.cpp",
-        "base_model:NoemaAI-labs/gemma-4-E2B-it-QuantReady",
-        "base_model:quantized:NoemaAI-labs/gemma-4-E2B-it-QuantReady",
-        "license:apache-2.0",
-        "endpoints_compatible",
-        "region:us",
-        "conversational"
-      ],
-      "license": "apache-2.0",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/NoemaAI-labs/gemma-4-E2B-it-QuantReady-GGUF",
-      "description": null,
-      "languages": [],
-      "datasets": [],
-      "is_commercial": true,
-      "profile_match_reasons": [
-        "tag match: dpo"
-      ]
-    },
-    {
-      "id": "christykl/sparsespec-grpo-baseline",
-      "author": "christykl",
-      "name": "sparsespec-grpo-baseline",
-      "created_at": "2026-11-28T17:06:54+00:00",
-      "last_modified": null,
-      "pipeline_tag": "text-generation",
-      "tags": [
-        "transformers",
-        "safetensors",
-        "qwen3",
-        "text-generation",
-        "grpo",
-        "reinforcement-learning",
-        "math",
-        "research-checkpoint",
-        "conversational",
-        "base_model:Qwen/Qwen3-1.7B",
-        "base_model:finetune:Qwen/Qwen3-1.7B",
-        "license:apache-2.0",
-        "text-generation-inference",
-        "endpoints_compatible",
-        "region:us"
-      ],
-      "license": "apache-2.0",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/christykl/sparsespec-grpo-baseline",
-      "description": null,
-      "languages": [],
-      "datasets": [],
-      "is_commercial": true,
-      "profile_match_reasons": [
-        "tag match: dpo"
-      ]
-    },
-    {
-      "id": "NoemaAI-labs/Qwen3.5-2B-Base-QuantReady",
-      "author": "NoemaAI-labs",
-      "name": "Qwen3.5-2B-Base-QuantReady",
-      "created_at": "2026-11-28T17:06:42+00:00",
-      "last_modified": null,
-      "pipeline_tag": "image-text-to-text",
-      "tags": [
-        "transformers",
-        "safetensors",
-        "qwen3_5",
-        "image-text-to-text",
-        "noema",
-        "quantready",
-        "quantization",
-        "conversational",
-        "base_model:Qwen/Qwen3.5-2B-Base",
-        "base_model:finetune:Qwen/Qwen3.5-2B-Base",
-        "license:apache-2.0",
-        "endpoints_compatible",
-        "region:us"
-      ],
-      "license": "apache-2.0",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/NoemaAI-labs/Qwen3.5-2B-Base-QuantReady",
-      "description": null,
-      "languages": [],
-      "datasets": [],
-      "is_commercial": true,
-      "profile_match_reasons": [
-        "tag match: dpo"
-      ]
-    },
-    {
-      "id": "mangaba-ai/Mangaba-Carros-BR",
-      "author": "mangaba-ai",
-      "name": "Mangaba-Carros-BR",
-      "created_at": "2026-11-28T17:05:16+00:00",
-      "last_modified": null,
-      "pipeline_tag": "image-classification",
-      "tags": [
-        "vehicle-classification",
-        "brazil",
-        "clip",
-        "image-classification",
-        "pt",
-        "en",
-        "base_model:openai/clip-vit-large-patch14-336",
-        "base_model:finetune:openai/clip-vit-large-patch14-336",
-        "license:mit",
-        "region:us"
-      ],
-      "license": "mit",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/mangaba-ai/Mangaba-Carros-BR",
-      "description": null,
-      "languages": [
-        "pt",
-        "en"
-      ],
-      "datasets": [],
-      "is_commercial": true,
       "profile_match_reasons": [
         "task match: image-classification"
       ]
     },
     {
-      "id": "NoemaAI-labs/Qwen3.5-2B-Base-QuantReady-GGUF",
-      "author": "NoemaAI-labs",
-      "name": "Qwen3.5-2B-Base-QuantReady-GGUF",
-      "created_at": "2026-11-28T17:04:47+00:00",
+      "id": "ZHEN-04/gsm8ksft-llama3.2-1B-lora",
+      "author": "ZHEN-04",
+      "name": "gsm8ksft-llama3.2-1B-lora",
+      "created_at": "2026-11-28T22:54:02+00:00",
+      "last_modified": null,
+      "pipeline_tag": null,
+      "tags": [
+        "transformers",
+        "safetensors",
+        "arxiv:1910.09700",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "license": null,
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/ZHEN-04/gsm8ksft-llama3.2-1B-lora",
+      "description": null,
+      "languages": [],
+      "datasets": [],
+      "is_commercial": null,
+      "profile_match_reasons": [
+        "tag match: dpo"
+      ]
+    },
+    {
+      "id": "sidhrth/BI-1",
+      "author": "sidhrth",
+      "name": "BI-1",
+      "created_at": "2026-11-28T22:53:26+00:00",
       "last_modified": null,
       "pipeline_tag": null,
       "tags": [
         "gguf",
-        "noema",
-        "quantready",
-        "quantization",
+        "safetensors",
+        "bi-one",
+        "qwen3_5",
+        "llama-cpp",
+        "mobile",
+        "on-device",
+        "have-an-idea",
+        "en",
+        "ml",
+        "ta",
+        "hi",
+        "base_model:Qwen/Qwen3.5-4B",
+        "base_model:quantized:Qwen/Qwen3.5-4B",
+        "license:apache-2.0",
+        "endpoints_compatible",
+        "region:us",
+        "imatrix",
+        "conversational"
+      ],
+      "license": "apache-2.0",
+      "downloads": 0,
+      "likes": 1,
+      "params_billions": null,
+      "url": "https://huggingface.co/sidhrth/BI-1",
+      "description": null,
+      "languages": [
+        "en",
+        "ml",
+        "ta",
+        "hi"
+      ],
+      "datasets": [],
+      "is_commercial": true,
+      "profile_match_reasons": [
+        "tag match: dpo"
+      ]
+    },
+    {
+      "id": "Joosazuwa/gemma-4-e4b-abliterated-pruned-ru-en-Q4_K_M",
+      "author": "Joosazuwa",
+      "name": "gemma-4-e4b-abliterated-pruned-ru-en-Q4_K_M",
+      "created_at": "2026-11-28T22:51:27+00:00",
+      "last_modified": null,
+      "pipeline_tag": "text-generation",
+      "tags": [
         "llama.cpp",
+        "gguf",
+        "gemma4",
+        "abliterated",
+        "uncensored",
+        "tokenizer-pruning",
+        "speculative-decoding",
+        "russian",
+        "code",
+        "quantization",
+        "text-generation",
+        "base_model:google/gemma-4-E4B-it-assistant",
+        "base_model:quantized:google/gemma-4-E4B-it-assistant",
         "license:apache-2.0",
         "endpoints_compatible",
         "region:us",
@@ -1155,7 +906,7 @@
       "downloads": 0,
       "likes": 0,
       "params_billions": null,
-      "url": "https://huggingface.co/NoemaAI-labs/Qwen3.5-2B-Base-QuantReady-GGUF",
+      "url": "https://huggingface.co/Joosazuwa/gemma-4-e4b-abliterated-pruned-ru-en-Q4_K_M",
       "description": null,
       "languages": [],
       "datasets": [],
@@ -1165,75 +916,10 @@
       ]
     },
     {
-      "id": "qwwsad/MyAwesomeModel-TestRepo",
-      "author": "qwwsad",
-      "name": "MyAwesomeModel-TestRepo",
-      "created_at": "2026-11-28T17:04:30+00:00",
-      "last_modified": null,
-      "pipeline_tag": "feature-extraction",
-      "tags": [
-        "transformers",
-        "pytorch",
-        "bert",
-        "feature-extraction",
-        "license:mit",
-        "endpoints_compatible",
-        "region:us"
-      ],
-      "license": "mit",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/qwwsad/MyAwesomeModel-TestRepo",
-      "description": null,
-      "languages": [],
-      "datasets": [],
-      "is_commercial": true,
-      "profile_match_reasons": [
-        "tag match: dpo"
-      ]
-    },
-    {
-      "id": "stefanocarrera/kic_M_Qwen3-8B_python_t1.0_g4_0",
-      "author": "stefanocarrera",
-      "name": "kic_M_Qwen3-8B_python_t1.0_g4_0",
-      "created_at": "2026-11-28T17:04:22+00:00",
-      "last_modified": null,
-      "pipeline_tag": "text-generation",
-      "tags": [
-        "transformers",
-        "safetensors",
-        "qwen3",
-        "text-generation",
-        "text-generation-inference",
-        "unsloth",
-        "en",
-        "base_model:stefanocarrera/kic_M_Qwen3-8B_python_t1.0_g3_0",
-        "base_model:finetune:stefanocarrera/kic_M_Qwen3-8B_python_t1.0_g3_0",
-        "license:apache-2.0",
-        "endpoints_compatible",
-        "region:us"
-      ],
-      "license": "apache-2.0",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/stefanocarrera/kic_M_Qwen3-8B_python_t1.0_g4_0",
-      "description": null,
-      "languages": [
-        "en"
-      ],
-      "datasets": [],
-      "is_commercial": true,
-      "profile_match_reasons": [
-        "tag match: dpo"
-      ]
-    },
-    {
-      "id": "vagabond99/public-legal-clinic-qwen3-1.7b",
+      "id": "vagabond99/public-legal-clinic-qwen3-1.7b-v2",
       "author": "vagabond99",
-      "name": "public-legal-clinic-qwen3-1.7b",
-      "created_at": "2026-11-28T17:03:03+00:00",
+      "name": "public-legal-clinic-qwen3-1.7b-v2",
+      "created_at": "2026-11-28T22:50:15+00:00",
       "last_modified": null,
       "pipeline_tag": null,
       "tags": [
@@ -1247,6 +933,8 @@
         "urdu",
         "roman-urdu",
         "qlora",
+        "rag",
+        "raft",
         "en",
         "ur",
         "base_model:Qwen/Qwen3-1.7B",
@@ -1260,7 +948,7 @@
       "downloads": 0,
       "likes": 0,
       "params_billions": null,
-      "url": "https://huggingface.co/vagabond99/public-legal-clinic-qwen3-1.7b",
+      "url": "https://huggingface.co/vagabond99/public-legal-clinic-qwen3-1.7b-v2",
       "description": null,
       "languages": [
         "en",
@@ -1273,63 +961,27 @@
       ]
     },
     {
-      "id": "narias/fieldatlas-reader-soupk330b5",
-      "author": "narias",
-      "name": "fieldatlas-reader-soupk330b5",
-      "created_at": "2026-11-28T17:02:14+00:00",
-      "last_modified": null,
-      "pipeline_tag": null,
-      "tags": [
-        "gguf",
-        "llama.cpp",
-        "field-atlas",
-        "base_model:Qwen/Qwen3.5-4B",
-        "base_model:quantized:Qwen/Qwen3.5-4B",
-        "license:apache-2.0",
-        "endpoints_compatible",
-        "region:us",
-        "conversational"
-      ],
-      "license": "apache-2.0",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/narias/fieldatlas-reader-soupk330b5",
-      "description": null,
-      "languages": [],
-      "datasets": [],
-      "is_commercial": true,
-      "profile_match_reasons": [
-        "tag match: dpo"
-      ]
-    },
-    {
-      "id": "omniscry/linux-admin-copilot-0.5b",
-      "author": "omniscry",
-      "name": "linux-admin-copilot-0.5b",
-      "created_at": "2026-11-28T16:57:23+00:00",
+      "id": "thkim0305-SNU/Safety_Tuning-Qwen3.5-4B-Base-SFT365-GRPO-Mixture8-binary-lr1e-6-kl0.001-p15-k8-step560",
+      "author": "thkim0305-SNU",
+      "name": "Safety_Tuning-Qwen3.5-4B-Base-SFT365-GRPO-Mixture8-binary-lr1e-6-kl0.001-p15-k8-step560",
+      "created_at": "2026-11-28T22:48:25+00:00",
       "last_modified": null,
       "pipeline_tag": "text-generation",
       "tags": [
         "transformers",
         "safetensors",
-        "qwen2",
+        "qwen3_5",
+        "image-text-to-text",
+        "grpo",
+        "safety",
+        "qwen3.5",
+        "slime",
+        "megatron",
         "text-generation",
-        "bash",
-        "linux",
-        "shell",
-        "sysadmin",
-        "nl2bash",
-        "text-to-command",
         "conversational",
-        "en",
-        "dataset:mecha-org/linux-command-dataset",
-        "dataset:Edoigtrd/tldr-pages",
-        "dataset:AnishJoshi/nl2bash-custom",
-        "base_model:Qwen/Qwen2.5-Coder-0.5B",
-        "base_model:finetune:Qwen/Qwen2.5-Coder-0.5B",
+        "base_model:thkim0305-SNU/Safety_Tuning-Qwen3.5-4B-Base-SFT-Mixture8-genv2gp3-lr1e-5-step365",
+        "base_model:finetune:thkim0305-SNU/Safety_Tuning-Qwen3.5-4B-Base-SFT-Mixture8-genv2gp3-lr1e-5-step365",
         "license:apache-2.0",
-        "text-generation-inference",
         "endpoints_compatible",
         "region:us"
       ],
@@ -1337,144 +989,20 @@
       "downloads": 0,
       "likes": 0,
       "params_billions": null,
-      "url": "https://huggingface.co/omniscry/linux-admin-copilot-0.5b",
-      "description": null,
-      "languages": [
-        "en"
-      ],
-      "datasets": [],
-      "is_commercial": true,
-      "profile_match_reasons": [
-        "tag match: dpo"
-      ]
-    },
-    {
-      "id": "TassP0lar/Gemma-4.1-26B-A4B-NVFP4",
-      "author": "TassP0lar",
-      "name": "Gemma-4.1-26B-A4B-NVFP4",
-      "created_at": "2026-11-28T16:56:36+00:00",
-      "last_modified": null,
-      "pipeline_tag": "image-text-to-text",
-      "tags": [
-        "transformers",
-        "safetensors",
-        "gemma4",
-        "image-text-to-text",
-        "moe",
-        "nvfp4",
-        "modelopt",
-        "blackwell",
-        "apollo",
-        "coat",
-        "guard-rsi",
-        "hdl",
-        "mlir",
-        "conversational",
-        "base_model:nvidia/Gemma-4-26B-A4B-NVFP4",
-        "base_model:quantized:nvidia/Gemma-4-26B-A4B-NVFP4",
-        "license:gemma",
-        "endpoints_compatible",
-        "8-bit",
-        "region:us"
-      ],
-      "license": "gemma",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/TassP0lar/Gemma-4.1-26B-A4B-NVFP4",
+      "url": "https://huggingface.co/thkim0305-SNU/Safety_Tuning-Qwen3.5-4B-Base-SFT365-GRPO-Mixture8-binary-lr1e-6-kl0.001-p15-k8-step560",
       "description": null,
       "languages": [],
       "datasets": [],
       "is_commercial": true,
       "profile_match_reasons": [
-        "tag match: guard, dpo"
+        "tag match: safety, dpo"
       ]
     },
     {
-      "id": "sanqi2027/Argentis-27B",
-      "author": "sanqi2027",
-      "name": "Argentis-27B",
-      "created_at": "2026-11-28T16:55:51+00:00",
-      "last_modified": null,
-      "pipeline_tag": "image-text-to-text",
-      "tags": [
-        "transformers",
-        "safetensors",
-        "gguf",
-        "argentis",
-        "darkroom",
-        "film-photography",
-        "analog-photography",
-        "photographic-chemistry",
-        "multimodal",
-        "vision-language-model",
-        "domain-specific-ai",
-        "fine-tuned",
-        "image-text-to-text",
-        "en",
-        "zh",
-        "base_model:Qwen/Qwen3.8-27B",
-        "base_model:quantized:Qwen/Qwen3.8-27B",
-        "license:cc-by-nc-4.0",
-        "endpoints_compatible",
-        "region:us",
-        "conversational"
-      ],
-      "license": "cc-by-nc-4.0",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/sanqi2027/Argentis-27B",
-      "description": null,
-      "languages": [
-        "en",
-        "zh"
-      ],
-      "datasets": [],
-      "is_commercial": false,
-      "profile_match_reasons": [
-        "tag match: dpo"
-      ]
-    },
-    {
-      "id": "enrey/Qwen3-TTS-12Hz-1.7B-RU-Stress-CF-GGUF",
-      "author": "enrey",
-      "name": "Qwen3-TTS-12Hz-1.7B-RU-Stress-CF-GGUF",
-      "created_at": "2026-11-28T16:53:56+00:00",
-      "last_modified": null,
-      "pipeline_tag": "text-to-speech",
-      "tags": [
-        "gguf",
-        "llama.cpp",
-        "qwen3-tts",
-        "text-to-speech",
-        "ru",
-        "base_model:siriusfreak/qwen3-tts-12hz-1.7b-ru-stress-cf",
-        "base_model:quantized:siriusfreak/qwen3-tts-12hz-1.7b-ru-stress-cf",
-        "license:apache-2.0",
-        "endpoints_compatible",
-        "region:us"
-      ],
-      "license": "apache-2.0",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/enrey/Qwen3-TTS-12Hz-1.7B-RU-Stress-CF-GGUF",
-      "description": null,
-      "languages": [
-        "ru"
-      ],
-      "datasets": [],
-      "is_commercial": true,
-      "profile_match_reasons": [
-        "tag match: dpo"
-      ]
-    },
-    {
-      "id": "SOTAagi2030/MyAwesomeModel-TestRepo",
-      "author": "SOTAagi2030",
+      "id": "safaf3e23/MyAwesomeModel-TestRepo",
+      "author": "safaf3e23",
       "name": "MyAwesomeModel-TestRepo",
-      "created_at": "2026-11-28T16:53:49+00:00",
+      "created_at": "2026-11-28T22:45:53+00:00",
       "last_modified": null,
       "pipeline_tag": "feature-extraction",
       "tags": [
@@ -1490,7 +1018,7 @@
       "downloads": 0,
       "likes": 0,
       "params_billions": null,
-      "url": "https://huggingface.co/SOTAagi2030/MyAwesomeModel-TestRepo",
+      "url": "https://huggingface.co/safaf3e23/MyAwesomeModel-TestRepo",
       "description": null,
       "languages": [],
       "datasets": [],
@@ -1500,137 +1028,27 @@
       ]
     },
     {
-      "id": "MoriyaResearchInstitute/Miracle-1.5-FlashNano-Safety",
-      "author": "MoriyaResearchInstitute",
-      "name": "Miracle-1.5-FlashNano-Safety",
-      "created_at": "2026-11-28T16:53:36+00:00",
-      "last_modified": null,
-      "pipeline_tag": "text-classification",
-      "tags": [
-        "safetensors",
-        "miracle_flashnano_tpu",
-        "miracle-flashnano",
-        "causal-lm",
-        "safety-classification",
-        "text-classification",
-        "en",
-        "model-index",
-        "region:us"
-      ],
-      "license": null,
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/MoriyaResearchInstitute/Miracle-1.5-FlashNano-Safety",
-      "description": null,
-      "languages": [
-        "en"
-      ],
-      "datasets": [],
-      "is_commercial": null,
-      "profile_match_reasons": [
-        "task match: text-classification",
-        "tag match: safety"
-      ]
-    },
-    {
-      "id": "HungryDino/qwen_2.5_7b-panda_numbers-iterated_e5_r8-gen9",
-      "author": "HungryDino",
-      "name": "qwen_2.5_7b-panda_numbers-iterated_e5_r8-gen9",
-      "created_at": "2026-11-28T16:51:06+00:00",
+      "id": "AyyyyCn/gemma-4-E4B-it-latin-GGUF",
+      "author": "AyyyyCn",
+      "name": "gemma-4-E4B-it-latin-GGUF",
+      "created_at": "2026-11-28T22:45:41+00:00",
       "last_modified": null,
       "pipeline_tag": null,
       "tags": [
-        "transformers",
-        "safetensors",
-        "text-generation-inference",
-        "unsloth",
-        "qwen2",
-        "trl",
-        "en",
-        "base_model:unsloth/Qwen2.5-7B-Instruct",
-        "base_model:finetune:unsloth/Qwen2.5-7B-Instruct",
+        "gguf",
+        "llama.cpp",
+        "base_model:google/gemma-4-E4B-it",
+        "base_model:quantized:google/gemma-4-E4B-it",
         "license:apache-2.0",
         "endpoints_compatible",
-        "region:us"
+        "region:us",
+        "conversational"
       ],
       "license": "apache-2.0",
       "downloads": 0,
       "likes": 0,
       "params_billions": null,
-      "url": "https://huggingface.co/HungryDino/qwen_2.5_7b-panda_numbers-iterated_e5_r8-gen9",
-      "description": null,
-      "languages": [
-        "en"
-      ],
-      "datasets": [],
-      "is_commercial": true,
-      "profile_match_reasons": [
-        "tag match: dpo"
-      ]
-    },
-    {
-      "id": "MoriyaResearchInstitute/Miracle-1.5-FlashNano-Intent",
-      "author": "MoriyaResearchInstitute",
-      "name": "Miracle-1.5-FlashNano-Intent",
-      "created_at": "2026-11-28T16:50:41+00:00",
-      "last_modified": null,
-      "pipeline_tag": "text-classification",
-      "tags": [
-        "safetensors",
-        "miracle_flashnano_tpu",
-        "miracle-flashnano",
-        "causal-lm",
-        "intent-classification",
-        "text-classification",
-        "en",
-        "model-index",
-        "region:us"
-      ],
-      "license": null,
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/MoriyaResearchInstitute/Miracle-1.5-FlashNano-Intent",
-      "description": null,
-      "languages": [
-        "en"
-      ],
-      "datasets": [],
-      "is_commercial": null,
-      "profile_match_reasons": [
-        "task match: text-classification"
-      ]
-    },
-    {
-      "id": "huggingface12341/zsf-h27",
-      "author": "huggingface12341",
-      "name": "zsf-h27",
-      "created_at": "2026-11-28T16:47:03+00:00",
-      "last_modified": null,
-      "pipeline_tag": null,
-      "tags": [
-        "transformers",
-        "safetensors",
-        "decision-model",
-        "zils",
-        "d3-flash",
-        "merge",
-        "base_model:1lock/zils-flash-3006",
-        "base_model:merge:1lock/zils-flash-3006",
-        "base_model:apus-ailab/APUS-Reflex-9B",
-        "base_model:merge:apus-ailab/APUS-Reflex-9B",
-        "base_model:jwcwn/zl-flash-body-1",
-        "base_model:merge:jwcwn/zl-flash-body-1",
-        "license:apache-2.0",
-        "endpoints_compatible",
-        "region:us"
-      ],
-      "license": "apache-2.0",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/huggingface12341/zsf-h27",
+      "url": "https://huggingface.co/AyyyyCn/gemma-4-E4B-it-latin-GGUF",
       "description": null,
       "languages": [],
       "datasets": [],
@@ -1640,109 +1058,28 @@
       ]
     },
     {
-      "id": "OpenML-Research/Open-F1-Atlas-Qwen2.5-VL-3B-LoRA",
-      "author": "OpenML-Research",
-      "name": "Open-F1-Atlas-Qwen2.5-VL-3B-LoRA",
-      "created_at": "2026-11-28T16:46:15+00:00",
+      "id": "mcp-testing-jonli-nvidia/MyAwesomeModel-TestRepo",
+      "author": "mcp-testing-jonli-nvidia",
+      "name": "MyAwesomeModel-TestRepo",
+      "created_at": "2026-11-28T22:35:56+00:00",
       "last_modified": null,
-      "pipeline_tag": null,
+      "pipeline_tag": "feature-extraction",
       "tags": [
         "transformers",
-        "safetensors",
-        "text-generation-inference",
-        "unsloth",
-        "qwen2_5_vl",
-        "trl",
-        "en",
-        "base_model:unsloth/Qwen2.5-VL-3B-Instruct-unsloth-bnb-4bit",
-        "base_model:finetune:unsloth/Qwen2.5-VL-3B-Instruct-unsloth-bnb-4bit",
-        "license:apache-2.0",
+        "pytorch",
+        "bert",
+        "feature-extraction",
+        "license:mit",
         "endpoints_compatible",
         "region:us"
       ],
-      "license": "apache-2.0",
-      "downloads": 0,
-      "likes": 1,
-      "params_billions": null,
-      "url": "https://huggingface.co/OpenML-Research/Open-F1-Atlas-Qwen2.5-VL-3B-LoRA",
-      "description": null,
-      "languages": [
-        "en"
-      ],
-      "datasets": [],
-      "is_commercial": true,
-      "profile_match_reasons": [
-        "tag match: dpo"
-      ]
-    },
-    {
-      "id": "dfordebarati/email-urgency-roberta",
-      "author": "dfordebarati",
-      "name": "email-urgency-roberta",
-      "created_at": "2026-11-28T16:45:53+00:00",
-      "last_modified": null,
-      "pipeline_tag": "text-classification",
-      "tags": [
-        "transformers",
-        "safetensors",
-        "roberta",
-        "text-classification",
-        "email",
-        "urgency-detection",
-        "en",
-        "base_model:cardiffnlp/twitter-roberta-base-sentiment-latest",
-        "base_model:finetune:cardiffnlp/twitter-roberta-base-sentiment-latest",
-        "license:cc-by-4.0",
-        "text-embeddings-inference",
-        "endpoints_compatible",
-        "region:us"
-      ],
-      "license": "cc-by-4.0",
-      "downloads": 0,
-      "likes": 1,
-      "params_billions": null,
-      "url": "https://huggingface.co/dfordebarati/email-urgency-roberta",
-      "description": null,
-      "languages": [
-        "en"
-      ],
-      "datasets": [],
-      "is_commercial": true,
-      "profile_match_reasons": [
-        "task match: text-classification",
-        "tag match: dpo"
-      ]
-    },
-    {
-      "id": "stefanocarrera/kic_M_Qwen3-8B_python_t1.0_g3_0",
-      "author": "stefanocarrera",
-      "name": "kic_M_Qwen3-8B_python_t1.0_g3_0",
-      "created_at": "2026-11-28T16:45:24+00:00",
-      "last_modified": null,
-      "pipeline_tag": "text-generation",
-      "tags": [
-        "transformers",
-        "safetensors",
-        "qwen3",
-        "text-generation",
-        "text-generation-inference",
-        "unsloth",
-        "en",
-        "base_model:stefanocarrera/kic_M_Qwen3-8B_python_t1.0_g2_0",
-        "base_model:finetune:stefanocarrera/kic_M_Qwen3-8B_python_t1.0_g2_0",
-        "license:apache-2.0",
-        "endpoints_compatible",
-        "region:us"
-      ],
-      "license": "apache-2.0",
+      "license": "mit",
       "downloads": 0,
       "likes": 0,
       "params_billions": null,
-      "url": "https://huggingface.co/stefanocarrera/kic_M_Qwen3-8B_python_t1.0_g3_0",
+      "url": "https://huggingface.co/mcp-testing-jonli-nvidia/MyAwesomeModel-TestRepo",
       "description": null,
-      "languages": [
-        "en"
-      ],
+      "languages": [],
       "datasets": [],
       "is_commercial": true,
       "profile_match_reasons": [
