@@ -1,59 +1,18 @@
 # Model Tracker Digest — Vision & Edge Deployment
 
 **Date:** 2026-11-29  
-**Run timestamp:** 2026-11-29 06:50 UTC  
+**Run timestamp:** 2026-11-29 17:34 UTC  
 **Profile:** Vision & Edge Deployment  
 **Description:** Vision models (especially thermal/IR), offline-capable, RAG, time-series, document understanding  
 **License filter:** Commercial use only ✅  
-**New models found:** 78
+**New models found:** 77
 
 ---
 
 
 
-### [MOSSImageclora55/v23_nitocris_FGO](https://huggingface.co/MOSSImageclora55/v23_nitocris_FGO)
-**Author:** MOSSImageclora55  
-**Task:** general  
-**License:** `unspecified` ❓ license not confirmed  
-**Published:** 2026-11-29  
-**Popularity:** 0 downloads · 0 likes  
-
-**Why relevant:** Matched for **Vision & Edge Deployment** via license unknown (may not be commercial), tag match: ocr (name).
-
----
-
-
-
-### [Aziiizco/nabra-saudi-82m-sherpa-onnx](https://huggingface.co/Aziiizco/nabra-saudi-82m-sherpa-onnx)
-**Author:** Aziiizco  
-**Task:** text to speech  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-11-29  
-**Languages:** ar  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `sherpa-onnx`, `onnx`, `tts`, `arabic`, `saudi`, `kokoro`, `text-to-speech`, `ar`  
-
-**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: onnx, quantized. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [Soulfate24/d3-mini-Paretrix-GGUF](https://huggingface.co/Soulfate24/d3-mini-Paretrix-GGUF)
-**Author:** Soulfate24  
-**Task:** general  
-**License:** `unspecified` ❓ license not confirmed  
-**Published:** 2026-11-29  
-**Popularity:** 0 downloads · 0 likes  
-
-**Why relevant:** Matched for **Vision & Edge Deployment** via license unknown (may not be commercial), tag match: gguf (name).
-
----
-
-
-
-### [ZXC12EDSA/MyAwesomeModel-TestRepo](https://huggingface.co/ZXC12EDSA/MyAwesomeModel-TestRepo)
-**Author:** ZXC12EDSA  
+### [SAD123EDSA/MyAwesomeModel-TestRepo](https://huggingface.co/SAD123EDSA/MyAwesomeModel-TestRepo)
+**Author:** SAD123EDSA  
 **Task:** feature extraction / embedding generation  
 **License:** `mit` ✅ commercial use allowed  
 **Published:** 2026-11-29  
@@ -66,22 +25,78 @@
 
 
 
-### [Birju778/cleanmark-migan](https://huggingface.co/Birju778/cleanmark-migan)
-**Author:** Birju778  
+### [pranil00/ONIX-Phi-3-mini-4k-instruct-GGUF](https://huggingface.co/pranil00/ONIX-Phi-3-mini-4k-instruct-GGUF)
+**Author:** pranil00  
 **Task:** general  
-**License:** `mit` ✅ commercial use allowed  
+**License:** `unspecified` ❓ license not confirmed  
 **Published:** 2026-11-29  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `onnx`  
 
-**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: ir (name), onnx. Capabilities: available in quantized/offline-friendly formats.
+**Why relevant:** Matched for **Vision & Edge Deployment** via license unknown (may not be commercial), tag match: gguf (name).
 
 ---
 
 
 
-### [ASDZXBNMCXV/MyAwesomeModel-TestRepo](https://huggingface.co/ASDZXBNMCXV/MyAwesomeModel-TestRepo)
-**Author:** ASDZXBNMCXV  
+### [Rev3auth/IRIS-G1-HT-GGUF](https://huggingface.co/Rev3auth/IRIS-G1-HT-GGUF)
+**Author:** Rev3auth  
+**Task:** general  
+**License:** `unspecified` ❓ license not confirmed  
+**Published:** 2026-11-29  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `gguf`, `endpoints_compatible`  
+
+**Why relevant:** Matched for **Vision & Edge Deployment** via license unknown (may not be commercial), tag match: ir (name), gguf. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [p-sahas/Qwen2.5-7B-Instruct-AlpaCare-MedInstruct-QLoRA-r16-5k-GGUF](https://huggingface.co/p-sahas/Qwen2.5-7B-Instruct-AlpaCare-MedInstruct-QLoRA-r16-5k-GGUF)
+**Author:** p-sahas  
+**Task:** general  
+**License:** `unspecified` ❓ license not confirmed  
+**Size:** ~7B (from model name)  
+**Published:** 2026-11-29  
+**Popularity:** 0 downloads · 0 likes  
+
+**Why relevant:** Matched for **Vision & Edge Deployment** via license unknown (may not be commercial), tag match: gguf (name).
+
+---
+
+
+
+### [Thippeswammy/adas-indian-road-yolov8l-seg](https://huggingface.co/Thippeswammy/adas-indian-road-yolov8l-seg)
+**Author:** Thippeswammy  
+**Task:** image segmentation  
+**License:** `mit` ✅ commercial use allowed  
+**Published:** 2026-11-29  
+**Languages:** en  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `ultralytics`, `adas`, `road-segmentation`, `indian-roads`, `autonomous-driving`, `yolov8`, `yolov8-seg`, `instance-segmentation`  
+
+**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, task match: image-segmentation, tag match: vision.
+
+---
+
+
+
+### [jerheff/gemma-4-E2B-it-oQ4e](https://huggingface.co/jerheff/gemma-4-E2B-it-oQ4e)
+**Author:** jerheff  
+**Task:** any to any  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-11-29  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `mlx`, `gemma4`, `oq`, `quantized`, `any-to-any`, `4-bit`  
+
+**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: quantized. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [66glacierstory/MyAwesomeModel-Accuracy-Winner](https://huggingface.co/66glacierstory/MyAwesomeModel-Accuracy-Winner)
+**Author:** 66glacierstory  
 **Task:** feature extraction / embedding generation  
 **License:** `mit` ✅ commercial use allowed  
 **Published:** 2026-11-29  
@@ -94,36 +109,24 @@
 
 
 
-### [Kong27/KSC2026_VLA_position_tracking](https://huggingface.co/Kong27/KSC2026_VLA_position_tracking)
-**Author:** Kong27  
-**Task:** robotics  
+### [Atomic-Germ/Granite-4.2-3B](https://huggingface.co/Atomic-Germ/Granite-4.2-3B)
+**Author:** Atomic-Germ  
+**Task:** text generation / language modelling  
 **License:** `apache-2.0` ✅ commercial use allowed  
+**Size:** ~3B (from model name)  
 **Published:** 2026-11-29  
+**Languages:** en, de, es, fr, ja  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `robotics`, `vision-language-action`, `libero`, `lora`  
+**Tags:** `gguf`, `granite`, `text-generation`, `granite-4.2`, `reasoning`, `thinking`, `tool-calling`, `ibm`  
 
-**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: vision.
+**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: gguf, quantized. Capabilities: available in quantized/offline-friendly formats.
 
 ---
 
 
 
-### [clarkaaron95/ml-retrieval57](https://huggingface.co/clarkaaron95/ml-retrieval57)
-**Author:** clarkaaron95  
-**Task:** general  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-11-29  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `vit`, `retrieval`  
-
-**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: retrieval. Capabilities: designed for RAG / retrieval use cases.
-
----
-
-
-
-### [mradermacher/alder-1.6b-GGUF](https://huggingface.co/mradermacher/alder-1.6b-GGUF)
-**Author:** mradermacher  
+### [Scientist42/gemma-4-26B-A4B-it-mtp-dpace-Q4_0-GGUF](https://huggingface.co/Scientist42/gemma-4-26B-A4B-it-mtp-dpace-Q4_0-GGUF)
+**Author:** Scientist42  
 **Task:** general  
 **License:** `unspecified` ❓ license not confirmed  
 **Published:** 2026-11-29  
@@ -135,26 +138,69 @@
 
 
 
-### [daveancheta/fudge-gguf](https://huggingface.co/daveancheta/fudge-gguf)
-**Author:** daveancheta  
-**Task:** general  
-**License:** `unspecified` ❓ license not confirmed  
+### [Mihai-LeanZero/Hy4-flash-MLX-4bit-LeanZero](https://huggingface.co/Mihai-LeanZero/Hy4-flash-MLX-4bit-LeanZero)
+**Author:** Mihai-LeanZero  
+**Task:** text generation / language modelling  
+**License:** `other` ❓ license not confirmed  
 **Published:** 2026-11-29  
 **Popularity:** 0 downloads · 0 likes  
+**Tags:** `mlx`, `hy_v4_flash`, `apple-silicon`, `distributed`, `4-bit`, `text-generation`, `conversational`  
 
-**Why relevant:** Matched for **Vision & Edge Deployment** via license unknown (may not be commercial), tag match: gguf (name).
+**Why relevant:** Matched for **Vision & Edge Deployment** via license unknown (may not be commercial), tag match: quantized.
 
 ---
 
 
 
-### [mradermacher/Tiamat-8B-i1-GGUF](https://huggingface.co/mradermacher/Tiamat-8B-i1-GGUF)
-**Author:** mradermacher  
+### [vanch007/Inkling-2-Mini-3D-Coder-oQ8e](https://huggingface.co/vanch007/Inkling-2-Mini-3D-Coder-oQ8e)
+**Author:** vanch007  
+**Task:** text generation / language modelling  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-11-29  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `mlx`, `inkling2_loop`, `oq`, `oq8e`, `quantized`, `inkling2`, `3d-coder`, `threejs`  
+
+**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: quantized. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [Flickwire/sew-slm](https://huggingface.co/Flickwire/sew-slm)
+**Author:** Flickwire  
+**Task:** text generation / language modelling  
+**License:** `cc-by-sa-4.0` ✅ commercial use allowed  
+**Published:** 2026-11-29  
+**Languages:** en  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `onnx`, `llama`, `text-generation`, `tool-use`, `wikipedia`, `simple-english`, `small-language-model`, `from-scratch`  
+
+**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: ir (name), onnx. Capabilities: supports tool/function calling; available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [taglinetagline/MyAwesomeModel-Accuracy-Winner](https://huggingface.co/taglinetagline/MyAwesomeModel-Accuracy-Winner)
+**Author:** taglinetagline  
+**Task:** feature extraction / embedding generation  
+**License:** `mit` ✅ commercial use allowed  
+**Published:** 2026-11-29  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
+
+**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
+
+---
+
+
+
+### [SohaibBazaz/smollm2-360m-plushie-toy-gguf](https://huggingface.co/SohaibBazaz/smollm2-360m-plushie-toy-gguf)
+**Author:** SohaibBazaz  
 **Task:** general  
 **License:** `unspecified` ❓ license not confirmed  
-**Size:** ~8B (from model name)  
 **Published:** 2026-11-29  
-**Popularity:** 0 downloads · 1 likes  
+**Popularity:** 0 downloads · 0 likes  
 **Tags:** `gguf`, `endpoints_compatible`, `imatrix`, `conversational`  
 
 **Why relevant:** Matched for **Vision & Edge Deployment** via license unknown (may not be commercial), tag match: gguf. Capabilities: available in quantized/offline-friendly formats.
@@ -163,43 +209,26 @@
 
 
 
-### [ryutszy/openyumi-modernbert-ja-310m](https://huggingface.co/ryutszy/openyumi-modernbert-ja-310m)
-**Author:** ryutszy  
-**Task:** fill mask  
-**License:** `mit` ✅ commercial use allowed  
-**Published:** 2026-11-29  
-**Languages:** ja  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `onnx`, `modernbert`, `fill-mask`, `japanese`, `furigana`, `g2p`, `heteronym-disambiguation`, `standalone`  
-
-**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: onnx, quantized. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [itsmelissacox/simple-retrieval](https://huggingface.co/itsmelissacox/simple-retrieval)
-**Author:** itsmelissacox  
-**Task:** general  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-11-29  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `swin_t`, `swin-t`, `retrieval`  
-
-**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: retrieval. Capabilities: designed for RAG / retrieval use cases.
-
----
-
-
-
-### [mseo3/klear8b-planfmt-stepsft-v3bpaired-s600](https://huggingface.co/mseo3/klear8b-planfmt-stepsft-v3bpaired-s600)
-**Author:** mseo3  
+### [ihihihahai/gemma-e4b-500k-1k-Q4_K_M](https://huggingface.co/ihihihahai/gemma-e4b-500k-1k-Q4_K_M)
+**Author:** ihihihahai  
 **Task:** general  
 **License:** `unspecified` ❓ license not confirmed  
-**Size:** ~3B (from model name)  
 **Published:** 2026-11-29  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `qwen3`  
+**Tags:** `gguf`, `gemma4`, `llama.cpp`, `llama-cpp`, `unsloth`, `vision-language-model`, `endpoints_compatible`, `conversational`  
+
+**Why relevant:** Matched for **Vision & Edge Deployment** via license unknown (may not be commercial), tag match: vision, gguf. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [bloomsirenix/qwen3.8-bigbraincodeer](https://huggingface.co/bloomsirenix/qwen3.8-bigbraincodeer)
+**Author:** bloomsirenix  
+**Task:** general  
+**License:** `unspecified` ❓ license not confirmed  
+**Published:** 2026-11-29  
+**Popularity:** 0 downloads · 0 likes  
 
 **Why relevant:** Matched for **Vision & Edge Deployment** via license unknown (may not be commercial), tag match: ir (name).
 
@@ -207,63 +236,105 @@
 
 
 
-### [DaV1nchi/UTTT-LLM](https://huggingface.co/DaV1nchi/UTTT-LLM)
-**Author:** DaV1nchi  
-**Task:** general  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-11-29  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `llama.cpp`, `game-playing`, `ultimate-tic-tac-toe`, `lora`, `soup`, `endpoints_compatible`  
-
-**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: gguf. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [malh-otra/reading-robotics-vision-language](https://huggingface.co/malh-otra/reading-robotics-vision-language)
-**Author:** malh-otra  
-**Task:** general  
-**License:** `mit` ✅ commercial use allowed  
-**Published:** 2026-11-29  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `transformer`, `research-notes`, `robotics-vision-language`  
-
-**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: vision.
-
----
-
-
-
-### [meixiu/MyAwesomeModel-TestRepo](https://huggingface.co/meixiu/MyAwesomeModel-TestRepo)
-**Author:** meixiu  
-**Task:** feature extraction / embedding generation  
-**License:** `mit` ✅ commercial use allowed  
-**Published:** 2026-11-29  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
-
-**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
-
----
-
-
-
-### [mradermacher/Spire-9B-RL-i1-GGUF](https://huggingface.co/mradermacher/Spire-9B-RL-i1-GGUF)
-**Author:** mradermacher  
+### [bloomsirenix/qwenstar-3.8](https://huggingface.co/bloomsirenix/qwenstar-3.8)
+**Author:** bloomsirenix  
 **Task:** general  
 **License:** `unspecified` ❓ license not confirmed  
 **Published:** 2026-11-29  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `endpoints_compatible`, `imatrix`, `conversational`  
 
-**Why relevant:** Matched for **Vision & Edge Deployment** via license unknown (may not be commercial), tag match: ir (name), gguf. Capabilities: available in quantized/offline-friendly formats.
+**Why relevant:** Matched for **Vision & Edge Deployment** via license unknown (may not be commercial), tag match: ir (name).
 
 ---
 
 
 
-### [Rayyer220/hedgeschool-drill-1129-0723](https://huggingface.co/Rayyer220/hedgeschool-drill-1129-0723)
+### [bloomsirenix/qwensteer-3.8](https://huggingface.co/bloomsirenix/qwensteer-3.8)
+**Author:** bloomsirenix  
+**Task:** general  
+**License:** `unspecified` ❓ license not confirmed  
+**Published:** 2026-11-29  
+**Popularity:** 0 downloads · 0 likes  
+
+**Why relevant:** Matched for **Vision & Edge Deployment** via license unknown (may not be commercial), tag match: ir (name).
+
+---
+
+
+
+### [hoangbkit/onnxruntime](https://huggingface.co/hoangbkit/onnxruntime)
+**Author:** hoangbkit  
+**Task:** general  
+**License:** `mit` ✅ commercial use allowed  
+**Published:** 2026-11-29  
+**Popularity:** 0 downloads · 0 likes  
+
+**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: onnx (name).
+
+---
+
+
+
+### [textilelabs/Loom-Spark-4.5-XL](https://huggingface.co/textilelabs/Loom-Spark-4.5-XL)
+**Author:** textilelabs  
+**Task:** text generation / language modelling  
+**License:** `mit` ✅ commercial use allowed  
+**Published:** 2026-11-29  
+**Languages:** en  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `gguf`, `llama`, `text-generation`, `tiny-model`, `from-scratch`, `conversational`, `tool-use`, `calculator`  
+
+**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: gguf, quantized. Capabilities: supports tool/function calling; available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [geudrik/clairic-27b-nvfp4-sm120](https://huggingface.co/geudrik/clairic-27b-nvfp4-sm120)
+**Author:** geudrik  
+**Task:** image text to text  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Size:** ~7B (from model name)  
+**Published:** 2026-11-29  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `sglang`, `qwen3_5`, `nvfp4`, `fp4`, `fp8`, `modelopt`, `blackwell`, `sm120`  
+
+**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: ir, quantized. Capabilities: multimodal / vision capability.
+
+---
+
+
+
+### [geudrik/clairic-27b-fp8-sm120](https://huggingface.co/geudrik/clairic-27b-fp8-sm120)
+**Author:** geudrik  
+**Task:** image text to text  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Size:** ~7B (from model name)  
+**Published:** 2026-11-29  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `sglang`, `qwen3_5`, `fp8`, `blackwell`, `sm120`, `rtx-pro-6000`, `structured-extraction`, `multimodal`  
+
+**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: ir, quantized. Capabilities: multimodal / vision capability.
+
+---
+
+
+
+### [geudrik/clairic-sm120-serve](https://huggingface.co/geudrik/clairic-sm120-serve)
+**Author:** geudrik  
+**Task:** general  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-11-29  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `blackwell`, `sm120`, `rtx-pro-6000`, `sglang`, `triton`, `nvfp4`, `fp8`, `clairic`  
+
+**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: ir.
+
+---
+
+
+
+### [Rayyer220/hedgeschool-20261129-170913-6019](https://huggingface.co/Rayyer220/hedgeschool-20261129-170913-6019)
 **Author:** Rayyer220  
 **Task:** general  
 **License:** `unspecified` ❓ license not confirmed  
@@ -276,317 +347,8 @@
 
 
 
-### [andrewbobrov38/Viggle-Remake](https://huggingface.co/andrewbobrov38/Viggle-Remake)
-**Author:** andrewbobrov38  
-**Task:** video to video  
-**License:** `other` ❓ license not confirmed  
-**Published:** 2026-11-29  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `minimax-h3`, `gguf`, `video-editing`, `character-replacement`, `video-to-video`, `lora`  
-
-**Why relevant:** Matched for **Vision & Edge Deployment** via license unknown (may not be commercial), tag match: gguf. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [andrewbobrov38/MiniMax-H3](https://huggingface.co/andrewbobrov38/MiniMax-H3)
-**Author:** andrewbobrov38  
-**Task:** general  
-**License:** `unspecified` ❓ license not confirmed  
-**Published:** 2026-11-29  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `diffusion-single-file`, `onnx`, `gguf`  
-
-**Why relevant:** Matched for **Vision & Edge Deployment** via license unknown (may not be commercial), tag match: onnx, gguf. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [tablinum/Moon-Beam-2-8B-A1B-MLX-8bit-Research-Preview](https://huggingface.co/tablinum/Moon-Beam-2-8B-A1B-MLX-8bit-Research-Preview)
-**Author:** tablinum  
-**Task:** text generation / language modelling  
-**License:** `mit` ✅ commercial use allowed  
-**Size:** ~1B (from model name)  
-**Published:** 2026-11-29  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `mlx`, `bailing_hybrid`, `tablinum`, `moon-beam`, `moon-beam-2`, `moe`, `research-preview`, `apple-silicon`  
-
-**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: quantized.
-
----
-
-
-
-### [mradermacher/Tiamat-8B-GGUF](https://huggingface.co/mradermacher/Tiamat-8B-GGUF)
-**Author:** mradermacher  
-**Task:** general  
-**License:** `unspecified` ❓ license not confirmed  
-**Size:** ~8B (from model name)  
-**Published:** 2026-11-29  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `endpoints_compatible`, `conversational`  
-
-**Why relevant:** Matched for **Vision & Edge Deployment** via license unknown (may not be commercial), tag match: gguf, quantized. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [woahdae/s1-mini-minidictate-01-GGUF](https://huggingface.co/woahdae/s1-mini-minidictate-01-GGUF)
-**Author:** woahdae  
-**Task:** general  
-**License:** `other` ❓ license not confirmed  
-**Published:** 2026-11-29  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `dictation`, `text-cleanup`, `qwen3`, `endpoints_compatible`, `conversational`  
-
-**Why relevant:** Matched for **Vision & Edge Deployment** via license unknown (may not be commercial), tag match: gguf. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [Soulfate24/LFM3-Audio-2B-Paretrix-GGUF](https://huggingface.co/Soulfate24/LFM3-Audio-2B-Paretrix-GGUF)
-**Author:** Soulfate24  
-**Task:** any to any  
-**License:** `other` ❓ license not confirmed  
-**Published:** 2026-11-29  
-**Languages:** en, ar, da, de, el  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `liquid`, `lfm3`, `audio`, `speech`, `edge`, `conversational`, `multilingual`  
-
-**Why relevant:** Matched for **Vision & Edge Deployment** via license unknown (may not be commercial), tag match: edge, gguf, quantized. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [chomeed/task2_foveavla_insert_rel_chunk30_cropdrop0.3_sirius_bs64_1129_5k](https://huggingface.co/chomeed/task2_foveavla_insert_rel_chunk30_cropdrop0.3_sirius_bs64_1129_5k)
-**Author:** chomeed  
-**Task:** robotics  
-**License:** `unspecified` ❓ license not confirmed  
-**Published:** 2026-11-29  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `lerobot`, `pi05`, `foveavla`, `subtask`, `robotics`, `hyundai_duet`, `dataset:HDR-AI-tmp/hyundai_duet_task2`, `dataset:HDR-AI-tmp/hyundai_duet_task2_subtask2_dagger_r1`  
-
-**Why relevant:** Matched for **Vision & Edge Deployment** via license unknown (may not be commercial), tag match: ir (name).
-
----
-
-
-
-### [anusoft/OpenThai2.2-OCR-Markdown-20261127-mlx-rocm-pascal](https://huggingface.co/anusoft/OpenThai2.2-OCR-Markdown-20261127-mlx-rocm-pascal)
-**Author:** anusoft  
-**Task:** image text to text  
-**License:** `other` ❓ license not confirmed  
-**Published:** 2026-11-29  
-**Languages:** th, en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `mlx`, `ocr`, `document-parsing`, `markdown`, `pascal`, `rocm`, `image-text-to-text`, `th`  
-
-**Why relevant:** Matched for **Vision & Edge Deployment** via license unknown (may not be commercial), tag match: document, ocr, quantized.
-
----
-
-
-
-### [tablinum/Moon-Beam-2-8B-A1B-MLX-Research-Preview](https://huggingface.co/tablinum/Moon-Beam-2-8B-A1B-MLX-Research-Preview)
-**Author:** tablinum  
-**Task:** text generation / language modelling  
-**License:** `mit` ✅ commercial use allowed  
-**Size:** ~1B (from model name)  
-**Published:** 2026-11-29  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `mlx`, `bailing_hybrid`, `tablinum`, `moon-beam`, `moon-beam-2`, `moe`, `research-preview`, `apple-silicon`  
-
-**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: quantized.
-
----
-
-
-
-### [Emjordan7/retrieval](https://huggingface.co/Emjordan7/retrieval)
-**Author:** Emjordan7  
-**Task:** general  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-11-29  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `dino`, `retrieval`  
-
-**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: retrieval. Capabilities: designed for RAG / retrieval use cases.
-
----
-
-
-
-### [itslenoid/llama3.2-3b-ninjutsu-fused](https://huggingface.co/itslenoid/llama3.2-3b-ninjutsu-fused)
-**Author:** itslenoid  
-**Task:** general  
-**License:** `llama3.2` ✅ commercial use allowed  
-**Size:** ~3B (from model name)  
-**Published:** 2026-11-29  
-**Popularity:** 0 downloads · 1 likes  
-**Tags:** `mlx`, `llama`, `loRa`, `fine-tune`, `llama-3.2`, `coaching`, `skill-acquisition`, `ninjutsu`  
-
-**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: gguf. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [clairez123/gsm8ksft-llama3.2-1B-lora](https://huggingface.co/clairez123/gsm8ksft-llama3.2-1B-lora)
-**Author:** clairez123  
-**Task:** general  
-**License:** `unspecified` ❓ license not confirmed  
-**Size:** ~1B (from model name)  
-**Published:** 2026-11-29  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `endpoints_compatible`  
-
-**Why relevant:** Matched for **Vision & Edge Deployment** via license unknown (may not be commercial), tag match: ir (name).
-
----
-
-
-
-### [mradermacher/Tenet-125B-A6B-Qwen3.8-Unslop-v3-GGUF](https://huggingface.co/mradermacher/Tenet-125B-A6B-Qwen3.8-Unslop-v3-GGUF)
-**Author:** mradermacher  
-**Task:** general  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-11-29  
-**Languages:** en, zh, ru  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `tenet`, `lancet`, `unslop`, `fp8`, `vllm`, `openrouter`, `grpo`  
-
-**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: gguf, quantized. Capabilities: supports tool/function calling; available in quantized/offline-friendly formats.
-
----
-
-
-
-### [prasannareddyp/SPM](https://huggingface.co/prasannareddyp/SPM)
-**Author:** prasannareddyp  
-**Task:** image classification  
-**License:** `mit` ✅ commercial use allowed  
-**Published:** 2026-11-29  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `image-classification`  
-
-**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, task match: image-classification.
-
----
-
-
-
-### [AI-KSK/fasth3-omniref-r2v-322](https://huggingface.co/AI-KSK/fasth3-omniref-r2v-322)
-**Author:** AI-KSK  
-**Task:** general  
-**License:** `mit` ✅ commercial use allowed  
-**Published:** 2026-11-29  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `minimax-h3`, `comfyui`, `workflow`, `fastvideo`, `fasth3`, `omniref`, `reference-to-video`, `video-generation`  
-
-**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: ir.
-
----
-
-
-
-### [NisargRhino/pharmacophore-pocket2fragments](https://huggingface.co/NisargRhino/pharmacophore-pocket2fragments)
-**Author:** NisargRhino  
-**Task:** tabular classification  
-**License:** `mit` ✅ commercial use allowed  
-**Published:** 2026-11-29  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `chemistry`, `drug-discovery`, `fragment-based-drug-discovery`, `protein-ligand-interaction`, `tabular-classification`  
-
-**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: rag.
-
----
-
-
-
-### [reah74/Gemma-4-26B-A4B-it-ultra-uncensored-heretic-Basalt](https://huggingface.co/reah74/Gemma-4-26B-A4B-it-ultra-uncensored-heretic-Basalt)
-**Author:** reah74  
-**Task:** image text to text  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-11-29  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `basalt`, `nvfp4`, `fp8`, `gemma4`, `moe`, `vision`, `heretic`, `uncensored`  
-
-**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: vision, quantized. Capabilities: multimodal / vision capability.
-
----
-
-
-
-### [mradermacher/LetsVoice-Privacy-1.7B-GGUF](https://huggingface.co/mradermacher/LetsVoice-Privacy-1.7B-GGUF)
-**Author:** mradermacher  
-**Task:** general  
-**License:** `unspecified` ❓ license not confirmed  
-**Size:** ~7B (from model name)  
-**Published:** 2026-11-29  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `endpoints_compatible`, `conversational`  
-
-**Why relevant:** Matched for **Vision & Edge Deployment** via license unknown (may not be commercial), tag match: gguf. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [mradermacher/Zoria-GGUF](https://huggingface.co/mradermacher/Zoria-GGUF)
-**Author:** mradermacher  
-**Task:** general  
-**License:** `unspecified` ❓ license not confirmed  
-**Published:** 2026-11-29  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `endpoints_compatible`, `conversational`  
-
-**Why relevant:** Matched for **Vision & Edge Deployment** via license unknown (may not be commercial), tag match: gguf. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [mradermacher/Spire-9B-RL-GGUF](https://huggingface.co/mradermacher/Spire-9B-RL-GGUF)
-**Author:** mradermacher  
-**Task:** reinforcement learning  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-11-29  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `vulkan`, `spir-v`, `glsl`, `wgsl`, `webgpu`, `gpu-compute`, `shaders`  
-
-**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: ir, gguf, quantized. Capabilities: strong code generation capability; available in quantized/offline-friendly formats.
-
----
-
-
-
-### [netprojects/gemma-4-31B-it-LayerFit-MLX-2.5bit](https://huggingface.co/netprojects/gemma-4-31B-it-LayerFit-MLX-2.5bit)
-**Author:** netprojects  
-**Task:** image text to text  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Size:** ~1B (from model name)  
-**Published:** 2026-11-29  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `mlx`, `gemma4`, `mlx-vlm`, `layerfit`, `image-text-to-text`, `conversational`  
-
-**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: quantized.
-
----
-
-
-
-### [KiwiBridget/MyAwesomeModel-TestRepo](https://huggingface.co/KiwiBridget/MyAwesomeModel-TestRepo)
-**Author:** KiwiBridget  
+### [hauls01/MyAwesomeModel-Selected-Weights](https://huggingface.co/hauls01/MyAwesomeModel-Selected-Weights)
+**Author:** hauls01  
 **Task:** feature extraction / embedding generation  
 **License:** `mit` ✅ commercial use allowed  
 **Published:** 2026-11-29  
@@ -599,220 +361,12 @@
 
 
 
-### [xeditai/laiaric-open-GGUF](https://huggingface.co/xeditai/laiaric-open-GGUF)
-**Author:** xeditai  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-11-29  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `llama.cpp`, `text-to-json`, `structured-extraction`, `system-1`, `text-generation`, `endpoints_compatible`, `conversational`  
-
-**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: gguf, quantized. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [xeditai/laiaric-open](https://huggingface.co/xeditai/laiaric-open)
-**Author:** xeditai  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-11-29  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `qwen3_5`, `structured-extraction`, `text-to-json`, `information-extraction`, `system-1`, `coding`, `agentic`, `agents`  
-
-**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: gguf. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [Xylolabs/gemma-4-26B-A4B-it-Tenstorrent-Tensix](https://huggingface.co/Xylolabs/gemma-4-26B-A4B-it-Tenstorrent-Tensix)
-**Author:** Xylolabs  
-**Task:** image text to text  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-11-29  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `tenstorrent`, `tensix`, `tt-metal`, `ttnn`, `tt-forge`, `block-floating-point`, `bfloat4_b`, `bfloat8_b`  
-
-**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: quantized. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [netprojects/gemma-4-31B-it-LayerFit-MLX-3bit](https://huggingface.co/netprojects/gemma-4-31B-it-LayerFit-MLX-3bit)
-**Author:** netprojects  
-**Task:** image text to text  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Size:** ~1B (from model name)  
-**Published:** 2026-11-29  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `mlx`, `gemma4`, `mlx-vlm`, `layerfit`, `image-text-to-text`, `conversational`  
-
-**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: quantized.
-
----
-
-
-
-### [mradermacher/uCoder-v2-MoE-26B-GGUF](https://huggingface.co/mradermacher/uCoder-v2-MoE-26B-GGUF)
-**Author:** mradermacher  
-**Task:** image text to text  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-11-29  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `multimodal`, `moe`, `looped-transformer`, `image-text-to-text`, `conversational`, `code`, `security`  
-
-**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: gguf, quantized. Capabilities: supports tool/function calling; strong code generation capability; multimodal / vision capability; available in quantized/offline-friendly formats.
-
----
-
-
-
-### [mradermacher/Tenet-106B-A12B-GLM4.5-Unslop-v3-GGUF](https://huggingface.co/mradermacher/Tenet-106B-A12B-GLM4.5-Unslop-v3-GGUF)
-**Author:** mradermacher  
-**Task:** general  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-11-29  
-**Languages:** en, zh, ru  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `tenet`, `lancet`, `unslop`, `fp8`, `vllm`, `openrouter`, `grpo`  
-
-**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: gguf, quantized. Capabilities: supports tool/function calling; available in quantized/offline-friendly formats.
-
----
-
-
-
-### [netprojects/gemma-4-31B-it-LayerFit-MLX-4bit](https://huggingface.co/netprojects/gemma-4-31B-it-LayerFit-MLX-4bit)
-**Author:** netprojects  
-**Task:** image text to text  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Size:** ~1B (from model name)  
-**Published:** 2026-11-29  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `mlx`, `gemma4`, `mlx-vlm`, `layerfit`, `image-text-to-text`, `conversational`  
-
-**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: quantized.
-
----
-
-
-
-### [netprojects/gemma-4-26B-A4B-it-LayerFit-MLX-2.5bit](https://huggingface.co/netprojects/gemma-4-26B-A4B-it-LayerFit-MLX-2.5bit)
-**Author:** netprojects  
-**Task:** image text to text  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-11-29  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `mlx`, `gemma4`, `mlx-vlm`, `layerfit`, `image-text-to-text`, `conversational`  
-
-**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: quantized.
-
----
-
-
-
-### [MinTTTTT/omnishim](https://huggingface.co/MinTTTTT/omnishim)
-**Author:** MinTTTTT  
-**Task:** image segmentation  
-**License:** `unspecified` ❓ license not confirmed  
-**Published:** 2026-11-29  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `omnishim`, `microscopy`, `instance-segmentation`, `mother-machine`, `dinov3`, `cellpose`, `omnipose`, `image-segmentation`  
-
-**Why relevant:** Matched for **Vision & Edge Deployment** via license unknown (may not be commercial), task match: image-segmentation.
-
----
-
-
-
-### [s2naito/qwen3.5-0.8b-rag-sft-v4j-p2-dpo-b30](https://huggingface.co/s2naito/qwen3.5-0.8b-rag-sft-v4j-p2-dpo-b30)
-**Author:** s2naito  
-**Task:** general  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Size:** ~8B (from model name)  
-**Published:** 2026-11-29  
-**Languages:** ja  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `qwen3_5`, `ja`  
-
-**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: rag (name).
-
----
-
-
-
-### [mr-andrey-isachenko/Tenet-Qwen3.8-Flash-Next-125B-A6B-Abliterated-Unslop-v3-GGUF](https://huggingface.co/mr-andrey-isachenko/Tenet-Qwen3.8-Flash-Next-125B-A6B-Abliterated-Unslop-v3-GGUF)
-**Author:** mr-andrey-isachenko  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-11-29  
-**Languages:** en, zh, ru  
-**Popularity:** 0 downloads · 1 likes  
-**Tags:** `gguf`, `llama.cpp`, `ollama`, `lmstudio`, `jan`, `abliterated`, `uncensored`, `unslop`  
-
-**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: gguf, quantized. Capabilities: supports tool/function calling; available in quantized/offline-friendly formats.
-
----
-
-
-
-### [netprojects/gemma-4-26B-A4B-it-LayerFit-MLX-3bit](https://huggingface.co/netprojects/gemma-4-26B-A4B-it-LayerFit-MLX-3bit)
-**Author:** netprojects  
-**Task:** image text to text  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Size:** ~3B (from model name)  
-**Published:** 2026-11-29  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `mlx`, `gemma4`, `mlx-vlm`, `layerfit`, `image-text-to-text`, `conversational`  
-
-**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: quantized.
-
----
-
-
-
-### [abcsnoobai/Noobie-1-GGUF](https://huggingface.co/abcsnoobai/Noobie-1-GGUF)
-**Author:** abcsnoobai  
+### [klungkunboy/thirza](https://huggingface.co/klungkunboy/thirza)
+**Author:** klungkunboy  
 **Task:** general  
 **License:** `unspecified` ❓ license not confirmed  
 **Published:** 2026-11-29  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `quantized`, `llama.cpp`, `endpoints_compatible`, `imatrix`, `conversational`  
-
-**Why relevant:** Matched for **Vision & Edge Deployment** via license unknown (may not be commercial), tag match: gguf, quantized. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [netprojects/gemma-4-26B-A4B-it-LayerFit-MLX-4bit](https://huggingface.co/netprojects/gemma-4-26B-A4B-it-LayerFit-MLX-4bit)
-**Author:** netprojects  
-**Task:** image text to text  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-11-29  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `mlx`, `gemma4`, `mlx-vlm`, `layerfit`, `image-text-to-text`, `conversational`  
-
-**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: quantized.
-
----
-
-
-
-### [mseo3/klear8b-planfmt-stepsft-v3bpaired-s400](https://huggingface.co/mseo3/klear8b-planfmt-stepsft-v3bpaired-s400)
-**Author:** mseo3  
-**Task:** general  
-**License:** `unspecified` ❓ license not confirmed  
-**Size:** ~3B (from model name)  
-**Published:** 2026-11-29  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `qwen3`  
 
 **Why relevant:** Matched for **Vision & Edge Deployment** via license unknown (may not be commercial), tag match: ir (name).
 
@@ -820,28 +374,14 @@
 
 
 
-### [KieloTony/MyAwesomeModel-TestRepo](https://huggingface.co/KieloTony/MyAwesomeModel-TestRepo)
-**Author:** KieloTony  
-**Task:** feature extraction / embedding generation  
-**License:** `mit` ✅ commercial use allowed  
-**Published:** 2026-11-29  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
-
-**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
-
----
-
-
-
-### [samkslin/qwen3-1.7b-25k-two-pass-q4-0](https://huggingface.co/samkslin/qwen3-1.7b-25k-two-pass-q4-0)
-**Author:** samkslin  
-**Task:** general  
+### [arunachala-ai/thuli-arunachala-ai-gguf](https://huggingface.co/arunachala-ai/thuli-arunachala-ai-gguf)
+**Author:** arunachala-ai  
+**Task:** text generation / language modelling  
 **License:** `apache-2.0` ✅ commercial use allowed  
-**Size:** ~7B (from model name)  
 **Published:** 2026-11-29  
+**Languages:** en, ta  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `endpoints_compatible`, `imatrix`, `conversational`  
+**Tags:** `gguf`, `education`, `tutor`, `anna-university`, `engineering`, `india`, `tanglish`, `llama-cpp`  
 
 **Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: gguf, quantized. Capabilities: available in quantized/offline-friendly formats.
 
@@ -849,194 +389,29 @@
 
 
 
-### [Xylolabs/gemma-4-12B-it-qat-q4_0-unquantized-Tenstorrent-Tensix](https://huggingface.co/Xylolabs/gemma-4-12B-it-qat-q4_0-unquantized-Tenstorrent-Tensix)
-**Author:** Xylolabs  
-**Task:** any to any  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-11-29  
-**Languages:** en, ko  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `tenstorrent`, `tensix`, `tt-metal`, `ttnn`, `tt-forge`, `block-floating-point`, `bfloat4_b`, `bfloat8_b`  
-
-**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: quantized. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [mradermacher/alder-1.6b-base-GGUF](https://huggingface.co/mradermacher/alder-1.6b-base-GGUF)
-**Author:** mradermacher  
-**Task:** general  
-**License:** `apache-2.0` ✅ commercial use allowed  
+### [textilelabs/Loom-Spark-4.5](https://huggingface.co/textilelabs/Loom-Spark-4.5)
+**Author:** textilelabs  
+**Task:** text generation / language modelling  
+**License:** `mit` ✅ commercial use allowed  
 **Published:** 2026-11-29  
 **Languages:** en  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `alder`, `udgamlabs`, `qwen3`, `base-model`, `pretrained`, `from-scratch`, `endpoints_compatible`  
+**Tags:** `gguf`, `llama`, `text-generation`, `tiny-model`, `from-scratch`, `conversational`, `tool-use`, `calculator`  
 
-**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: gguf, quantized. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [mseo3/klear8b-planfmt-stepsft-v3bpaired-s394](https://huggingface.co/mseo3/klear8b-planfmt-stepsft-v3bpaired-s394)
-**Author:** mseo3  
-**Task:** general  
-**License:** `unspecified` ❓ license not confirmed  
-**Size:** ~3B (from model name)  
-**Published:** 2026-11-29  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `qwen3`  
-
-**Why relevant:** Matched for **Vision & Edge Deployment** via license unknown (may not be commercial), tag match: ir (name).
+**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: gguf, quantized. Capabilities: supports tool/function calling; available in quantized/offline-friendly formats.
 
 ---
 
 
 
-### [SueJireh/MyAwesomeModel-TestRepo](https://huggingface.co/SueJireh/MyAwesomeModel-TestRepo)
-**Author:** SueJireh  
-**Task:** feature extraction / embedding generation  
-**License:** `mit` ✅ commercial use allowed  
-**Published:** 2026-11-29  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
-
-**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, task match: feature-extraction, tag match: ir (name). Capabilities: produces dense embeddings for semantic search.
-
----
-
-
-
-### [nandai-org/Destiny-Analyst-Qwen3.8-27B-GGUF](https://huggingface.co/nandai-org/Destiny-Analyst-Qwen3.8-27B-GGUF)
-**Author:** nandai-org  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Size:** ~7B (from model name)  
-**Published:** 2026-11-29  
-**Languages:** en, zh  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `qwen`, `qwen3.8`, `reasoning`, `coding`, `long-context`, `apple-silicon`, `macos`  
-
-**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: gguf, quantized. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [nandai-org/Destiny-Pro-Thinker-Inkling-2-Mini-GGUF](https://huggingface.co/nandai-org/Destiny-Pro-Thinker-Inkling-2-Mini-GGUF)
-**Author:** nandai-org  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-11-29  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `inkling`, `moe`, `reasoning`, `long-context`, `apple-silicon`, `macos`, `local-ai`  
-
-**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: gguf, quantized. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [nandai-org/Destiny-Swift-LFM2-8B-A1B-GGUF](https://huggingface.co/nandai-org/Destiny-Swift-LFM2-8B-A1B-GGUF)
-**Author:** nandai-org  
-**Task:** text generation / language modelling  
-**License:** `other` ❓ license not confirmed  
-**Size:** ~1B (from model name)  
-**Published:** 2026-11-29  
-**Languages:** en, ar, zh, fr, de  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `liquid`, `lfm2`, `moe`, `apple-silicon`, `macos`, `local-ai`, `conversational`  
-
-**Why relevant:** Matched for **Vision & Edge Deployment** via license unknown (may not be commercial), tag match: gguf, quantized. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [Lernex/Metis-1.7-Logos-Research-Preview-FP8](https://huggingface.co/Lernex/Metis-1.7-Logos-Research-Preview-FP8)
-**Author:** Lernex  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-11-29  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `metis17`, `metis`, `preview`, `fp8`, `dromos`, `vllm`, `sglang`, `reasoning`  
-
-**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: quantized.
-
----
-
-
-
-### [mradermacher/TinyCode1.1-164M-Python-GGUF](https://huggingface.co/mradermacher/TinyCode1.1-164M-Python-GGUF)
-**Author:** mradermacher  
-**Task:** general  
-**License:** `bigcode-openrail-m` ✅ commercial use allowed  
-**Published:** 2026-11-29  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `code`, `python`, `endpoints_compatible`  
-
-**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: gguf, quantized. Capabilities: strong code generation capability; available in quantized/offline-friendly formats.
-
----
-
-
-
-### [s2naito/qwen3.5-0.8b-rag-sft-v4j-p2-dpo-b10](https://huggingface.co/s2naito/qwen3.5-0.8b-rag-sft-v4j-p2-dpo-b10)
-**Author:** s2naito  
+### [Suarify/kucing-tts-danial-expression-0.2](https://huggingface.co/Suarify/kucing-tts-danial-expression-0.2)
+**Author:** Suarify  
 **Task:** general  
 **License:** `apache-2.0` ✅ commercial use allowed  
-**Size:** ~8B (from model name)  
 **Published:** 2026-11-29  
-**Languages:** ja  
+**Languages:** ms  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `qwen3_5`, `ja`  
-
-**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: rag (name).
-
----
-
-
-
-### [2chan/beverage-smolvla-progress-20261129-best](https://huggingface.co/2chan/beverage-smolvla-progress-20261129-best)
-**Author:** 2chan  
-**Task:** robotics  
-**License:** `unspecified` ❓ license not confirmed  
-**Published:** 2026-11-29  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `lerobot`, `smolvla`, `progress-estimation`, `robotics`, `custom-policy`  
-
-**Why relevant:** Matched for **Vision & Edge Deployment** via license unknown (may not be commercial), tag match: rag (name).
-
----
-
-
-
-### [yagyu77/Omni-Core-Agent-8bit](https://huggingface.co/yagyu77/Omni-Core-Agent-8bit)
-**Author:** yagyu77  
-**Task:** text generation / language modelling  
-**License:** `unspecified` ❓ license not confirmed  
-**Size:** ~8B (from model name)  
-**Published:** 2026-11-29  
-**Languages:** ja, en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `qwen3_5_text`, `text-generation`, `agent`, `bitsandbytes`, `8-bit`, `conversational`, `ja`, `endpoints_compatible`  
-
-**Why relevant:** Matched for **Vision & Edge Deployment** via license unknown (may not be commercial), tag match: quantized.
-
----
-
-
-
-### [GHRecomp/htdemucs-6s-onnx](https://huggingface.co/GHRecomp/htdemucs-6s-onnx)
-**Author:** GHRecomp  
-**Task:** general  
-**License:** `mit` ✅ commercial use allowed  
-**Published:** 2026-11-29  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `onnx`  
+**Tags:** `onnx`, `style_text_to_speech_2`, `malay`, `tts`, `kucing-tts`, `seri`, `expression`, `ms`  
 
 **Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: onnx. Capabilities: available in quantized/offline-friendly formats.
 
@@ -1044,22 +419,8 @@
 
 
 
-### [Lernex/Metis-1.7-Logos-Research-Preview-NVFP4](https://huggingface.co/Lernex/Metis-1.7-Logos-Research-Preview-NVFP4)
-**Author:** Lernex  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-11-29  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `metis17`, `metis`, `preview`, `nvfp4`, `dromos`, `vllm`, `sglang`, `reasoning`  
-
-**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: quantized.
-
----
-
-
-
-### [swampfire/3df222565a](https://huggingface.co/swampfire/3df222565a)
-**Author:** swampfire  
+### [Koskinen2004/saving_dir](https://huggingface.co/Koskinen2004/saving_dir)
+**Author:** Koskinen2004  
 **Task:** general  
 **License:** `unspecified` ❓ license not confirmed  
 **Published:** 2026-11-29  
@@ -1071,51 +432,290 @@
 
 
 
-### [Nnmurphy87/text-image-retrieval-checkpoint](https://huggingface.co/Nnmurphy87/text-image-retrieval-checkpoint)
-**Author:** Nnmurphy87  
+### [Suarify/kucing-tts-danial-0.2](https://huggingface.co/Suarify/kucing-tts-danial-0.2)
+**Author:** Suarify  
 **Task:** general  
-**License:** `cc-by-4.0` ✅ commercial use allowed  
-**Published:** 2026-11-29  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `transformer`, `research-notes`, `text-image-retrieval`  
-
-**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: retrieval.
-
----
-
-
-
-### [ai-launchpad/whispy-cleanup-v2-gguf](https://huggingface.co/ai-launchpad/whispy-cleanup-v2-gguf)
-**Author:** ai-launchpad  
-**Task:** text generation / language modelling  
 **License:** `apache-2.0` ✅ commercial use allowed  
 **Published:** 2026-11-29  
-**Languages:** en  
+**Languages:** ms  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `llama.cpp`, `speech-cleanup`, `dictation`, `whispy`, `text-generation`, `endpoints_compatible`, `conversational`  
+**Tags:** `onnx`, `style_text_to_speech_2`, `malay`, `tts`, `kitten-tts`, `elena`, `ms`  
 
-**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: gguf. Capabilities: available in quantized/offline-friendly formats.
+**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: onnx. Capabilities: available in quantized/offline-friendly formats.
 
 ---
 
 
 
-### [charlesapetersen/archive-suite-seg-qwen3.5-2b-8bit](https://huggingface.co/charlesapetersen/archive-suite-seg-qwen3.5-2b-8bit)
-**Author:** charlesapetersen  
-**Task:** image text to text  
+### [Suarify/kucing-tts-seri-expression-0.2](https://huggingface.co/Suarify/kucing-tts-seri-expression-0.2)
+**Author:** Suarify  
+**Task:** general  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-11-29  
+**Languages:** ms  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `onnx`, `style_text_to_speech_2`, `malay`, `tts`, `kucing-tts`, `seri`, `expression`, `ms`  
+
+**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: onnx. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [Suarify/kucing-tts-seri-0.2](https://huggingface.co/Suarify/kucing-tts-seri-0.2)
+**Author:** Suarify  
+**Task:** general  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-11-29  
+**Languages:** ms  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `onnx`, `style_text_to_speech_2`, `malay`, `tts`, `kitten-tts`, `elena`, `ms`  
+
+**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: onnx. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [Suarify/kucing-tts-arif-expression-0.2](https://huggingface.co/Suarify/kucing-tts-arif-expression-0.2)
+**Author:** Suarify  
+**Task:** general  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-11-29  
+**Languages:** ms  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `onnx`, `style_text_to_speech_2`, `malay`, `tts`, `kucing-tts`, `seri`, `expression`, `ms`  
+
+**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: onnx. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [Suarify/kucing-tts-arif-0.2](https://huggingface.co/Suarify/kucing-tts-arif-0.2)
+**Author:** Suarify  
+**Task:** general  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-11-29  
+**Languages:** ms  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `onnx`, `style_text_to_speech_2`, `malay`, `tts`, `kitten-tts`, `elena`, `ms`  
+
+**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: onnx. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [Suarify/kucing-tts-gita-expression-0.2](https://huggingface.co/Suarify/kucing-tts-gita-expression-0.2)
+**Author:** Suarify  
+**Task:** general  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-11-29  
+**Languages:** ms  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `onnx`, `style_text_to_speech_2`, `malay`, `tts`, `kucing-tts`, `seri`, `expression`, `ms`  
+
+**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: onnx. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [Suarify/kucing-tts-gita-0.2](https://huggingface.co/Suarify/kucing-tts-gita-0.2)
+**Author:** Suarify  
+**Task:** general  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-11-29  
+**Languages:** ms  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `onnx`, `style_text_to_speech_2`, `malay`, `tts`, `kitten-tts`, `elena`, `ms`  
+
+**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: onnx. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [Kreb1907/turkish-proverb-retriever](https://huggingface.co/Kreb1907/turkish-proverb-retriever)
+**Author:** Kreb1907  
+**Task:** sentence similarity and semantic search  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-11-29  
+**Languages:** tr  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `sentence-transformers`, `onnx`, `bert`, `feature-extraction`, `sentence-similarity`, `turkish`, `proverbs`, `idioms`  
+
+**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: onnx, quantized. Capabilities: available in quantized/offline-friendly formats; produces dense embeddings for semantic search.
+
+---
+
+
+
+### [Suarify/kucing-tts-eda-expression-0.2](https://huggingface.co/Suarify/kucing-tts-eda-expression-0.2)
+**Author:** Suarify  
+**Task:** general  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-11-29  
+**Languages:** ms  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `onnx`, `style_text_to_speech_2`, `malay`, `tts`, `kucing-tts`, `seri`, `expression`, `ms`  
+
+**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: onnx. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [Suarify/kucing-tts-eda-0.2](https://huggingface.co/Suarify/kucing-tts-eda-0.2)
+**Author:** Suarify  
+**Task:** general  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-11-29  
+**Languages:** ms  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `onnx`, `style_text_to_speech_2`, `malay`, `tts`, `kitten-tts`, `elena`, `ms`  
+
+**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: onnx. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [Suarify/kucing-tts-gary-expression-0.2](https://huggingface.co/Suarify/kucing-tts-gary-expression-0.2)
+**Author:** Suarify  
+**Task:** general  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-11-29  
+**Languages:** ms  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `onnx`, `style_text_to_speech_2`, `malay`, `tts`, `kucing-tts`, `seri`, `expression`, `ms`  
+
+**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: onnx. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [Suarify/kucing-tts-gary-0.2](https://huggingface.co/Suarify/kucing-tts-gary-0.2)
+**Author:** Suarify  
+**Task:** general  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-11-29  
+**Languages:** ms  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `onnx`, `style_text_to_speech_2`, `malay`, `tts`, `kitten-tts`, `elena`, `ms`  
+
+**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: onnx. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [Suarify/kucing-tts-omar-expression-0.2](https://huggingface.co/Suarify/kucing-tts-omar-expression-0.2)
+**Author:** Suarify  
+**Task:** general  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-11-29  
+**Languages:** ms  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `onnx`, `style_text_to_speech_2`, `malay`, `tts`, `kucing-tts`, `seri`, `expression`, `ms`  
+
+**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: onnx. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [Suarify/kucing-tts-omar-0.2](https://huggingface.co/Suarify/kucing-tts-omar-0.2)
+**Author:** Suarify  
+**Task:** general  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-11-29  
+**Languages:** ms  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `onnx`, `style_text_to_speech_2`, `malay`, `tts`, `kitten-tts`, `elena`, `ms`  
+
+**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: onnx. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [Suarify/kucing-tts-elena-expression-0.2](https://huggingface.co/Suarify/kucing-tts-elena-expression-0.2)
+**Author:** Suarify  
+**Task:** general  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-11-29  
+**Languages:** ms  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `onnx`, `style_text_to_speech_2`, `malay`, `tts`, `kucing-tts`, `seri`, `expression`, `ms`  
+
+**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: onnx. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [Suarify/kucing-tts-elena-0.2](https://huggingface.co/Suarify/kucing-tts-elena-0.2)
+**Author:** Suarify  
+**Task:** general  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-11-29  
+**Languages:** ms  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `onnx`, `style_text_to_speech_2`, `malay`, `tts`, `kitten-tts`, `elena`, `ms`  
+
+**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: onnx. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [proxiesspears2c/MyAwesomeModel-Accuracy-Winner](https://huggingface.co/proxiesspears2c/MyAwesomeModel-Accuracy-Winner)
+**Author:** proxiesspears2c  
+**Task:** feature extraction / embedding generation  
+**License:** `mit` ✅ commercial use allowed  
+**Published:** 2026-11-29  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
+
+**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
+
+---
+
+
+
+### [Jayyytech/qdepot-llm-gguf](https://huggingface.co/Jayyytech/qdepot-llm-gguf)
+**Author:** Jayyytech  
+**Task:** general  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-11-29  
+**Popularity:** 0 downloads · 0 likes  
+
+**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: gguf (name).
+
+---
+
+
+
+### [Johannesjonno/DAN-L3-R1-8B](https://huggingface.co/Johannesjonno/DAN-L3-R1-8B)
+**Author:** Johannesjonno  
+**Task:** text generation / language modelling  
 **License:** `apache-2.0` ✅ commercial use allowed  
 **Size:** ~8B (from model name)  
 **Published:** 2026-11-29  
+**Languages:** en  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `mlx`, `qwen3_5`, `document-segmentation`, `archives`, `image-text-to-text`, `conversational`, `8-bit`  
+**Tags:** `gguf`, `llama`, `text-generation`, `UnfilteredAI`, `DAN`, `NSFW`, `Unfiltered`, `Toxic-AI`  
 
-**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: document, quantized.
+**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: gguf, quantized. Capabilities: available in quantized/offline-friendly formats.
 
 ---
 
 
 
-### [Superstar111/pour_videoprior_limits_early_1cmd_zedaug_10k](https://huggingface.co/Superstar111/pour_videoprior_limits_early_1cmd_zedaug_10k)
+### [Superstar111/pour_clean_meascam_1cmd_zedaug_10k](https://huggingface.co/Superstar111/pour_clean_meascam_1cmd_zedaug_10k)
 **Author:** Superstar111  
 **Task:** robotics  
 **License:** `unspecified` ❓ license not confirmed  
@@ -1129,15 +729,386 @@
 
 
 
-### [Xylolabs/gemma-4-12B-it-Tenstorrent-Tensix](https://huggingface.co/Xylolabs/gemma-4-12B-it-Tenstorrent-Tensix)
-**Author:** Xylolabs  
-**Task:** any to any  
+### [cuongdk253/img-classifier](https://huggingface.co/cuongdk253/img-classifier)
+**Author:** cuongdk253  
+**Task:** zero shot image classification  
+**License:** `unspecified` ❓ license not confirmed  
+**Published:** 2026-11-29  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `peft`, `qwen3-vl`, `lora`, `document-classification`, `vietnamese`, `medical`, `insurance`, `ocr`  
+
+**Why relevant:** Matched for **Vision & Edge Deployment** via license unknown (may not be commercial), task match: zero-shot-image-classification, tag match: document, ocr.
+
+---
+
+
+
+### [cuongdk253/text-classifier](https://huggingface.co/cuongdk253/text-classifier)
+**Author:** cuongdk253  
+**Task:** fill mask  
+**License:** `unspecified` ❓ license not confirmed  
+**Published:** 2026-11-29  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `peft`, `qwen3`, `lora`, `document-classification`, `vietnamese`, `medical`, `insurance`, `fill-mask`  
+
+**Why relevant:** Matched for **Vision & Edge Deployment** via license unknown (may not be commercial), tag match: document.
+
+---
+
+
+
+### [rumezhak/microduck-sock-heist-composite-v14h](https://huggingface.co/rumezhak/microduck-sock-heist-composite-v14h)
+**Author:** rumezhak  
+**Task:** robotics  
+**License:** `unspecified` ❓ license not confirmed  
+**Published:** 2026-11-29  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `microduck`, `onnx`, `microduck-arena`, `robotics`  
+
+**Why relevant:** Matched for **Vision & Edge Deployment** via license unknown (may not be commercial), tag match: onnx. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [rumezhak/microduck-sock-heist-composite-v14g](https://huggingface.co/rumezhak/microduck-sock-heist-composite-v14g)
+**Author:** rumezhak  
+**Task:** robotics  
+**License:** `unspecified` ❓ license not confirmed  
+**Published:** 2026-11-29  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `microduck`, `onnx`, `microduck-arena`, `robotics`  
+
+**Why relevant:** Matched for **Vision & Edge Deployment** via license unknown (may not be commercial), tag match: onnx. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [ljupco/klm-1.6-plan5-v11](https://huggingface.co/ljupco/klm-1.6-plan5-v11)
+**Author:** ljupco  
+**Task:** text generation / language modelling  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-11-29  
+**Languages:** en  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `hermes`, `klm`, `small-language-model`, `mobile`, `android`, `termux`, `zig`, `coding-agent`  
+
+**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: ir.
+
+---
+
+
+
+### [rumezhak/microduck-sock-heist-composite-v14f](https://huggingface.co/rumezhak/microduck-sock-heist-composite-v14f)
+**Author:** rumezhak  
+**Task:** robotics  
+**License:** `unspecified` ❓ license not confirmed  
+**Published:** 2026-11-29  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `microduck`, `onnx`, `microduck-arena`, `robotics`  
+
+**Why relevant:** Matched for **Vision & Edge Deployment** via license unknown (may not be commercial), tag match: onnx. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [pranil00/ONIX-Seed-Coder-8B-Instruct-GGUF](https://huggingface.co/pranil00/ONIX-Seed-Coder-8B-Instruct-GGUF)
+**Author:** pranil00  
+**Task:** text generation / language modelling  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Size:** ~8B (from model name)  
+**Published:** 2026-11-29  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `gguf`, `onix`, `quantized`, `q4_k_m`, `text-generation`, `endpoints_compatible`, `conversational`  
+
+**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: gguf, quantized. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [Yiruama/qwen3-0.6b-guard-lora](https://huggingface.co/Yiruama/qwen3-0.6b-guard-lora)
+**Author:** Yiruama  
+**Task:** general  
 **License:** `apache-2.0` ✅ commercial use allowed  
 **Published:** 2026-11-29  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `tenstorrent`, `tensix`, `tt-metal`, `ttnn`, `tt-forge`, `block-floating-point`, `bfloat4_b`, `bfloat8_b`  
+**Tags:** `peft`, `lora`, `sft`, `safety`, `guard`, `prompt-injection`, `jailbreak`, `dataset:deepset/prompt-injections`  
 
-**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: quantized. Capabilities: available in quantized/offline-friendly formats.
+**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: ir (name).
+
+---
+
+
+
+### [Xeven7/Paradee-MyVoice](https://huggingface.co/Xeven7/Paradee-MyVoice)
+**Author:** Xeven7  
+**Task:** text to speech  
+**License:** `unspecified` ❓ license not confirmed  
+**Published:** 2026-11-29  
+**Languages:** en  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `onnxruntime`, `onnx`, `text-to-speech`, `tts`, `speech-synthesis`, `int8`, `quantized`, `paradee`  
+
+**Why relevant:** Matched for **Vision & Edge Deployment** via license unknown (may not be commercial), tag match: edge, onnx, quantized. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [Angais/NibblitSeg-v1](https://huggingface.co/Angais/NibblitSeg-v1)
+**Author:** Angais  
+**Task:** image segmentation  
+**License:** `cc0-1.0` ❓ license not confirmed  
+**Published:** 2026-11-29  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `nibblitseg`, `pixel-art`, `open-vocabulary`, `part-segmentation`, `sprites`, `image-segmentation`  
+
+**Why relevant:** Matched for **Vision & Edge Deployment** via license unknown (may not be commercial), task match: image-segmentation.
+
+---
+
+
+
+### [kamiuuu/my-pizza-model](https://huggingface.co/kamiuuu/my-pizza-model)
+**Author:** kamiuuu  
+**Task:** general  
+**License:** `unspecified` ❓ license not confirmed  
+**Published:** 2026-11-29  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `gguf`, `qwen2`, `llama.cpp`, `llama-cpp`, `unsloth`, `endpoints_compatible`, `conversational`  
+
+**Why relevant:** Matched for **Vision & Edge Deployment** via license unknown (may not be commercial), tag match: gguf. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [huzairuje/whisper-base-ar-quran-ggml](https://huggingface.co/huzairuje/whisper-base-ar-quran-ggml)
+**Author:** huzairuje  
+**Task:** general  
+**License:** `unspecified` ❓ license not confirmed  
+**Published:** 2026-11-29  
+**Popularity:** 0 downloads · 0 likes  
+
+**Why relevant:** Matched for **Vision & Edge Deployment** via license unknown (may not be commercial), tag match: ir (name).
+
+---
+
+
+
+### [MECHUK/Tideglass-OrcaRouter-Qwen3.8-Flash-Next-GGUF](https://huggingface.co/MECHUK/Tideglass-OrcaRouter-Qwen3.8-Flash-Next-GGUF)
+**Author:** MECHUK  
+**Task:** general  
+**License:** `unspecified` ❓ license not confirmed  
+**Published:** 2026-11-29  
+**Popularity:** 0 downloads · 0 likes  
+
+**Why relevant:** Matched for **Vision & Edge Deployment** via license unknown (may not be commercial), tag match: gguf (name).
+
+---
+
+
+
+### [Drakon7008/Drama-3-EN-RU-LoRA-GGUF](https://huggingface.co/Drakon7008/Drama-3-EN-RU-LoRA-GGUF)
+**Author:** Drakon7008  
+**Task:** text to speech  
+**License:** `other` ❓ license not confirmed  
+**Published:** 2026-11-29  
+**Languages:** en, ru  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `gguf`, `lora`, `audio.cpp`, `voice-cloning`, `dubbing`, `text-to-speech`, `ru`  
+
+**Why relevant:** Matched for **Vision & Edge Deployment** via license unknown (may not be commercial), tag match: gguf. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [vitalyff/Qwen3-Reranker-4B-GGUF](https://huggingface.co/vitalyff/Qwen3-Reranker-4B-GGUF)
+**Author:** vitalyff  
+**Task:** text ranking and reranking  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-11-29  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `gguf`, `llama.cpp`, `reranker`, `text-ranking`, `endpoints_compatible`, `conversational`  
+
+**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: gguf, quantized. Capabilities: available in quantized/offline-friendly formats; cross-encoder reranker for improved retrieval quality.
+
+---
+
+
+
+### [NomaDamas/embeddinggemma-2-audio-ane](https://huggingface.co/NomaDamas/embeddinggemma-2-audio-ane)
+**Author:** NomaDamas  
+**Task:** feature extraction / embedding generation  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-11-29  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `coreml`, `apple-neural-engine`, `embeddings`, `audio`, `embeddinggemma`, `feature-extraction`  
+
+**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, task match: feature-extraction, tag match: quantized. Capabilities: produces dense embeddings for semantic search.
+
+---
+
+
+
+### [Mihai-LeanZero/Hy4-flash-MLX-6bit-LeanZero](https://huggingface.co/Mihai-LeanZero/Hy4-flash-MLX-6bit-LeanZero)
+**Author:** Mihai-LeanZero  
+**Task:** text generation / language modelling  
+**License:** `other` ❓ license not confirmed  
+**Published:** 2026-11-29  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `mlx`, `hy_v4_flash`, `apple-silicon`, `distributed`, `6-bit`, `text-generation`, `conversational`  
+
+**Why relevant:** Matched for **Vision & Edge Deployment** via license unknown (may not be commercial), tag match: quantized.
+
+---
+
+
+
+### [cxmplex/gemma-4-31B-it-heretic-NVFP4](https://huggingface.co/cxmplex/gemma-4-31B-it-heretic-NVFP4)
+**Author:** cxmplex  
+**Task:** image text to text  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Size:** ~1B (from model name)  
+**Published:** 2026-11-29  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `gemma4`, `image-text-to-text`, `nvfp4`, `compressed-tensors`, `heretic`, `uncensored`, `conversational`, `endpoints_compatible`  
+
+**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: quantized.
+
+---
+
+
+
+### [mike2307/Inkling-2-Mini-Prime-oQ4e-mtp](https://huggingface.co/mike2307/Inkling-2-Mini-Prime-oQ4e-mtp)
+**Author:** mike2307  
+**Task:** general  
+**License:** `unspecified` ❓ license not confirmed  
+**Published:** 2026-11-29  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `mlx`, `inkling2_loop`, `oq`, `quantized`, `4-bit`  
+
+**Why relevant:** Matched for **Vision & Edge Deployment** via license unknown (may not be commercial), tag match: quantized. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [alexpro100/Qwen3.8-Flash-Next-Avalon-UD-IQ3XXS](https://huggingface.co/alexpro100/Qwen3.8-Flash-Next-Avalon-UD-IQ3XXS)
+**Author:** alexpro100  
+**Task:** text generation / language modelling  
+**License:** `other` ❓ license not confirmed  
+**Published:** 2026-11-29  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `gguf`, `avalon`, `iq3_xxs`, `unsloth`, `qwen4exp`, `ai-generated-content`, `text-generation`, `endpoints_compatible`  
+
+**Why relevant:** Matched for **Vision & Edge Deployment** via license unknown (may not be commercial), tag match: gguf, quantized. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [parabol123654/odoo-coder-14b-GGUF](https://huggingface.co/parabol123654/odoo-coder-14b-GGUF)
+**Author:** parabol123654  
+**Task:** text generation / language modelling  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Size:** ~14B (from model name)  
+**Published:** 2026-11-29  
+**Languages:** en, vi  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `gguf`, `odoo`, `llama.cpp`, `ollama`, `code`, `qwen2.5-coder`, `text-generation`, `vi`  
+
+**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: gguf, quantized. Capabilities: strong code generation capability; available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [nemurubaka/hotori-qwen3.5-4b-dpo-think-mlx-mixed4](https://huggingface.co/nemurubaka/hotori-qwen3.5-4b-dpo-think-mlx-mixed4)
+**Author:** nemurubaka  
+**Task:** text generation / language modelling  
+**License:** `unspecified` ❓ license not confirmed  
+**Published:** 2026-11-29  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `mlx`, `qwen3_5`, `hotori`, `qwen3.5`, `4bit`, `mixed-precision`, `thinking`, `text-generation`  
+
+**Why relevant:** Matched for **Vision & Edge Deployment** via license unknown (may not be commercial), tag match: quantized.
+
+---
+
+
+
+### [litert-community/hs-rerank-1](https://huggingface.co/litert-community/hs-rerank-1)
+**Author:** litert-community  
+**Task:** text ranking and reranking  
+**License:** `mit` ✅ commercial use allowed  
+**Published:** 2026-11-29  
+**Languages:** en, es, fr, de, pt  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `litert`, `tflite`, `android`, `reranker`, `multilingual`, `text-ranking`, `es`, `fr`  
+
+**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: quantized. Capabilities: cross-encoder reranker for improved retrieval quality.
+
+---
+
+
+
+### [jancirnodziewiaty/Spectre-37B-v1-oQ4e-mtp](https://huggingface.co/jancirnodziewiaty/Spectre-37B-v1-oQ4e-mtp)
+**Author:** jancirnodziewiaty  
+**Task:** general  
+**License:** `unspecified` ❓ license not confirmed  
+**Size:** ~7B (from model name)  
+**Published:** 2026-11-29  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `mlx`, `gemma4`, `oq`, `quantized`, `mtp`, `4-bit`  
+
+**Why relevant:** Matched for **Vision & Edge Deployment** via license unknown (may not be commercial), tag match: ir (name), quantized. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [Franklalalala/rudra-expiry-1129-rest-groot-ema](https://huggingface.co/Franklalalala/rudra-expiry-1129-rest-groot-ema)
+**Author:** Franklalalala  
+**Task:** general  
+**License:** `unspecified` ❓ license not confirmed  
+**Published:** 2026-11-29  
+**Popularity:** 0 downloads · 0 likes  
+
+**Why relevant:** Matched for **Vision & Edge Deployment** via license unknown (may not be commercial), tag match: ir (name).
+
+---
+
+
+
+### [ahpah/Nanbeige4.3-33B-RVN-Heretic-GPTQuant-12GB-MTP-GGUF](https://huggingface.co/ahpah/Nanbeige4.3-33B-RVN-Heretic-GPTQuant-12GB-MTP-GGUF)
+**Author:** ahpah  
+**Task:** text generation / language modelling  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Size:** ~3B (from model name)  
+**Published:** 2026-11-29  
+**Languages:** en, zh  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `gguf`, `llama-cpp`, `nanbeige`, `gptquant`, `mtp`, `speculative-decoding`, `mixed-precision`, `12gb-vram`  
+
+**Why relevant:** Matched for **Vision & Edge Deployment** via commercial license, tag match: gguf, quantized. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [Franklalalala/rudra-expiry-1129-rest-unitb-wave](https://huggingface.co/Franklalalala/rudra-expiry-1129-rest-unitb-wave)
+**Author:** Franklalalala  
+**Task:** general  
+**License:** `unspecified` ❓ license not confirmed  
+**Published:** 2026-11-29  
+**Popularity:** 0 downloads · 0 likes  
+
+**Why relevant:** Matched for **Vision & Edge Deployment** via license unknown (may not be commercial), tag match: ir (name).
 
 
 
@@ -1145,4 +1116,4 @@
 
 ---
 
-*Generated by [model-tracker](https://github.com/busebircan/model-tracker) · 2026-11-29 06:50 UTC*
+*Generated by [model-tracker](https://github.com/busebircan/model-tracker) · 2026-11-29 17:34 UTC*

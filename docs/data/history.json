@@ -40309,6 +40309,101 @@
           ]
         }
       }
+    },
+    {
+      "run_at": "2026-11-29T17:34:42.557058+00:00",
+      "profiles": {
+        "agent_and_tool": {
+          "model_count": 78,
+          "top_tags": [
+            "region:us",
+            "safetensors",
+            "text-generation",
+            "endpoints_compatible",
+            "conversational",
+            "transformers",
+            "en",
+            "gguf",
+            "unsloth",
+            "text-generation-inference"
+          ]
+        },
+        "vision_and_edge": {
+          "model_count": 77,
+          "top_tags": [
+            "region:us",
+            "onnx",
+            "safetensors",
+            "conversational",
+            "endpoints_compatible",
+            "tts",
+            "style_text_to_speech_2",
+            "malay",
+            "ms",
+            "gguf"
+          ]
+        },
+        "ie_supply_chain": {
+          "model_count": 47,
+          "top_tags": [
+            "region:us",
+            "safetensors",
+            "text-generation",
+            "transformers",
+            "conversational",
+            "en",
+            "endpoints_compatible",
+            "text-generation-inference",
+            "gguf",
+            "unsloth"
+          ]
+        },
+        "rag_general": {
+          "model_count": 12,
+          "top_tags": [
+            "region:us",
+            "feature-extraction",
+            "bert",
+            "endpoints_compatible",
+            "transformers",
+            "pytorch",
+            "reranker",
+            "text-ranking",
+            "memochain",
+            "memory"
+          ]
+        },
+        "personal_research": {
+          "model_count": 51,
+          "top_tags": [
+            "region:us",
+            "safetensors",
+            "text-generation",
+            "transformers",
+            "conversational",
+            "endpoints_compatible",
+            "en",
+            "unsloth",
+            "text-generation-inference",
+            "gguf"
+          ]
+        },
+        "safety_security": {
+          "model_count": 51,
+          "top_tags": [
+            "region:us",
+            "endpoints_compatible",
+            "transformers",
+            "safetensors",
+            "text-generation",
+            "conversational",
+            "en",
+            "gguf",
+            "unsloth",
+            "text-generation-inference"
+          ]
+        }
+      }
     }
   ]
 }
