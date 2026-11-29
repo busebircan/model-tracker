@@ -1,181 +1,113 @@
 # Model Tracker Digest — Retrieval & Embeddings
 
 **Date:** 2026-11-29  
-**Run timestamp:** 2026-11-29 17:34 UTC  
+**Run timestamp:** 2026-11-29 23:53 UTC  
 **Profile:** Retrieval & Embeddings  
 **Description:** Embeddings, rerankers, long-context, chunking-friendly models for RAG pipelines  
 **License filter:** All licenses (no restriction)  
-**New models found:** 12
+**New models found:** 7
 
 ---
 
 
 
-### [SAD123EDSA/MyAwesomeModel-TestRepo](https://huggingface.co/SAD123EDSA/MyAwesomeModel-TestRepo)
-**Author:** SAD123EDSA  
-**Task:** feature extraction / embedding generation  
-**License:** `mit` ✅ commercial use allowed  
+### [Project-Bastion/url-phishing-classifier](https://huggingface.co/Project-Bastion/url-phishing-classifier)
+**Author:** Project-Bastion  
+**Task:** text classification  
+**License:** `apache-2.0` ✅ commercial use allowed  
 **Published:** 2026-11-29  
+**Languages:** en  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
+**Tags:** `onnx`, `roberta`, `text-classification`, `phishing`, `url`, `phishing-detection`, `malicious-url`, `security`  
 
-**Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
+**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embeddings, embedding. Capabilities: available in quantized/offline-friendly formats.
 
 ---
 
 
 
-### [66glacierstory/MyAwesomeModel-Accuracy-Winner](https://huggingface.co/66glacierstory/MyAwesomeModel-Accuracy-Winner)
-**Author:** 66glacierstory  
-**Task:** feature extraction / embedding generation  
-**License:** `mit` ✅ commercial use allowed  
+### [mmatthewkaya/lakeshore-ticket-sorter](https://huggingface.co/mmatthewkaya/lakeshore-ticket-sorter)
+**Author:** mmatthewkaya  
+**Task:** text classification  
+**License:** `apache-2.0` ✅ commercial use allowed  
 **Published:** 2026-11-29  
+**Languages:** en  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
+**Tags:** `distilbert`, `text-classification`, `ticket-routing`, `synthetic-data`, `text-embeddings-inference`, `endpoints_compatible`  
 
-**Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
+**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embeddings, embedding.
 
 ---
 
 
 
-### [Interlooper/memochain-q14-writer](https://huggingface.co/Interlooper/memochain-q14-writer)
-**Author:** Interlooper  
+### [zoarag/dmaster3219001](https://huggingface.co/zoarag/dmaster3219001)
+**Author:** zoarag  
 **Task:** general  
-**License:** `apache-2.0` ✅ commercial use allowed  
+**License:** `unspecified` ❓ license not confirmed  
 **Published:** 2026-11-29  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `memochain`, `memory`, `llm-agents`, `long-context`, `verifiable`  
 
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: long-context.
+**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: rag (name).
 
 ---
 
 
 
-### [taglinetagline/MyAwesomeModel-Accuracy-Winner](https://huggingface.co/taglinetagline/MyAwesomeModel-Accuracy-Winner)
-**Author:** taglinetagline  
-**Task:** feature extraction / embedding generation  
-**License:** `mit` ✅ commercial use allowed  
-**Published:** 2026-11-29  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
-
----
-
-
-
-### [isfs/plato-wan-key-qwen3-0.6B-8-layer](https://huggingface.co/isfs/plato-wan-key-qwen3-0.6B-8-layer)
-**Author:** isfs  
+### [zoarag/_CreAi_](https://huggingface.co/zoarag/_CreAi_)
+**Author:** zoarag  
 **Task:** general  
+**License:** `unspecified` ❓ license not confirmed  
+**Published:** 2026-11-29  
+**Popularity:** 0 downloads · 0 likes  
+
+**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: rag (name).
+
+---
+
+
+
+### [coin0des/qwen3.5-0.8b-rag-ft](https://huggingface.co/coin0des/qwen3.5-0.8b-rag-ft)
+**Author:** coin0des  
+**Task:** general  
+**License:** `unspecified` ❓ license not confirmed  
+**Size:** ~8B (from model name)  
+**Published:** 2026-11-29  
+**Languages:** ja  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `qwen3_5`, `qwen3.5`, `lora-merged`, `rag`, `japanese`, `ja`  
+
+**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: rag. Capabilities: designed for RAG / retrieval use cases.
+
+---
+
+
+
+### [Project-Bastion/prompt-injection-guard-promptshield](https://huggingface.co/Project-Bastion/prompt-injection-guard-promptshield)
+**Author:** Project-Bastion  
+**Task:** text classification  
 **License:** `apache-2.0` ✅ commercial use allowed  
 **Published:** 2026-11-29  
+**Languages:** en  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `wan2.2`, `plato-keys`, `comfyui`, `qwen3`, `cross-encoder`  
+**Tags:** `roberta`, `text-classification`, `prompt-injection`, `llm-security`, `guardrails`, `security`, `classification`, `promptshield`  
 
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: cross-encoder.
+**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embeddings, embedding.
 
 ---
 
 
 
-### [hauls01/MyAwesomeModel-Selected-Weights](https://huggingface.co/hauls01/MyAwesomeModel-Selected-Weights)
-**Author:** hauls01  
-**Task:** feature extraction / embedding generation  
-**License:** `mit` ✅ commercial use allowed  
-**Published:** 2026-11-29  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
-
----
-
-
-
-### [Kreb1907/turkish-proverb-retriever](https://huggingface.co/Kreb1907/turkish-proverb-retriever)
-**Author:** Kreb1907  
-**Task:** sentence similarity and semantic search  
+### [Project-Bastion/prompt-injection-guard-roberta-base](https://huggingface.co/Project-Bastion/prompt-injection-guard-roberta-base)
+**Author:** Project-Bastion  
+**Task:** text classification  
 **License:** `apache-2.0` ✅ commercial use allowed  
 **Published:** 2026-11-29  
-**Languages:** tr  
+**Languages:** en  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `sentence-transformers`, `onnx`, `bert`, `feature-extraction`, `sentence-similarity`, `turkish`, `proverbs`, `idioms`  
+**Tags:** `onnx`, `roberta`, `text-classification`, `prompt-injection`, `llm-security`, `guardrails`, `security`, `classification`  
 
-**Why relevant:** Matched for **Retrieval & Embeddings** via task match: sentence-similarity, tag match: embeddings, embedding, sentence-transformers, semantic-search. Capabilities: available in quantized/offline-friendly formats; produces dense embeddings for semantic search.
-
----
-
-
-
-### [proxiesspears2c/MyAwesomeModel-Accuracy-Winner](https://huggingface.co/proxiesspears2c/MyAwesomeModel-Accuracy-Winner)
-**Author:** proxiesspears2c  
-**Task:** feature extraction / embedding generation  
-**License:** `mit` ✅ commercial use allowed  
-**Published:** 2026-11-29  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
-
----
-
-
-
-### [vitalyff/Qwen3-Reranker-4B-GGUF](https://huggingface.co/vitalyff/Qwen3-Reranker-4B-GGUF)
-**Author:** vitalyff  
-**Task:** text ranking and reranking  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-11-29  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `llama.cpp`, `reranker`, `text-ranking`, `endpoints_compatible`, `conversational`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via task match: text-ranking, tag match: reranker. Capabilities: available in quantized/offline-friendly formats; cross-encoder reranker for improved retrieval quality.
-
----
-
-
-
-### [NomaDamas/embeddinggemma-2-audio-ane](https://huggingface.co/NomaDamas/embeddinggemma-2-audio-ane)
-**Author:** NomaDamas  
-**Task:** feature extraction / embedding generation  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-11-29  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `coreml`, `apple-neural-engine`, `embeddings`, `audio`, `embeddinggemma`, `feature-extraction`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction, tag match: embeddings, embedding. Capabilities: produces dense embeddings for semantic search.
-
----
-
-
-
-### [jaygensi/cyberrealistic-xl-dmd2-npu](https://huggingface.co/jaygensi/cyberrealistic-xl-dmd2-npu)
-**Author:** jaygensi  
-**Task:** text to image  
-**License:** `cc-by-nc-4.0` ⚠️ non-commercial  
-**Published:** 2026-11-29  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `stable-diffusion-xl`, `qualcomm`, `qnn`, `snapdragon`, `npu`, `lora-merged`, `dmd2`, `text-to-image`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: rag.
-
----
-
-
-
-### [litert-community/hs-rerank-1](https://huggingface.co/litert-community/hs-rerank-1)
-**Author:** litert-community  
-**Task:** text ranking and reranking  
-**License:** `mit` ✅ commercial use allowed  
-**Published:** 2026-11-29  
-**Languages:** en, es, fr, de, pt  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `litert`, `tflite`, `android`, `reranker`, `multilingual`, `text-ranking`, `es`, `fr`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via task match: text-ranking, tag match: reranker. Capabilities: cross-encoder reranker for improved retrieval quality.
+**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embeddings, embedding. Capabilities: available in quantized/offline-friendly formats.
 
 
 
@@ -183,4 +115,4 @@
 
 ---
 
-*Generated by [model-tracker](https://github.com/busebircan/model-tracker) · 2026-11-29 17:34 UTC*
+*Generated by [model-tracker](https://github.com/busebircan/model-tracker) · 2026-11-29 23:53 UTC*
