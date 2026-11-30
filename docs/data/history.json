@@ -1,101 +1,6 @@
 {
   "runs": [
     {
-      "run_at": "2026-09-01T00:29:40.930357+00:00",
-      "profiles": {
-        "agent_and_tool": {
-          "model_count": 53,
-          "top_tags": [
-            "region:us",
-            "safetensors",
-            "text-generation",
-            "transformers",
-            "conversational",
-            "endpoints_compatible",
-            "pytorch",
-            "gguf",
-            "mergekit",
-            "merge"
-          ]
-        },
-        "vision_and_edge": {
-          "model_count": 41,
-          "top_tags": [
-            "region:us",
-            "safetensors",
-            "endpoints_compatible",
-            "conversational",
-            "pytorch",
-            "transformers",
-            "gguf",
-            "text-generation",
-            "bert",
-            "feature-extraction"
-          ]
-        },
-        "ie_supply_chain": {
-          "model_count": 32,
-          "top_tags": [
-            "region:us",
-            "text-generation",
-            "safetensors",
-            "conversational",
-            "transformers",
-            "endpoints_compatible",
-            "text-generation-inference",
-            "gpt_neox",
-            "mergekit",
-            "merge"
-          ]
-        },
-        "rag_general": {
-          "model_count": 9,
-          "top_tags": [
-            "region:us",
-            "transformers",
-            "endpoints_compatible",
-            "pytorch",
-            "bert",
-            "feature-extraction",
-            "safetensors",
-            "camembert",
-            "medical",
-            "reranking"
-          ]
-        },
-        "personal_research": {
-          "model_count": 39,
-          "top_tags": [
-            "region:us",
-            "safetensors",
-            "text-generation",
-            "transformers",
-            "conversational",
-            "endpoints_compatible",
-            "text-generation-inference",
-            "gpt_neox",
-            "mergekit",
-            "merge"
-          ]
-        },
-        "safety_security": {
-          "model_count": 32,
-          "top_tags": [
-            "region:us",
-            "endpoints_compatible",
-            "transformers",
-            "safetensors",
-            "conversational",
-            "text-generation",
-            "text-generation-inference",
-            "pytorch",
-            "gpt_neox",
-            "mergekit"
-          ]
-        }
-      }
-    },
-    {
       "run_at": "2026-09-01T08:29:56.324437+00:00",
       "profiles": {
         "agent_and_tool": {
@@ -40401,6 +40306,101 @@
             "unsloth",
             "text-generation",
             "text-generation-inference"
+          ]
+        }
+      }
+    },
+    {
+      "run_at": "2026-11-30T07:34:38.917787+00:00",
+      "profiles": {
+        "agent_and_tool": {
+          "model_count": 65,
+          "top_tags": [
+            "region:us",
+            "safetensors",
+            "transformers",
+            "endpoints_compatible",
+            "text-generation",
+            "conversational",
+            "text-generation-inference",
+            "en",
+            "qwen3",
+            "gguf"
+          ]
+        },
+        "vision_and_edge": {
+          "model_count": 49,
+          "top_tags": [
+            "region:us",
+            "safetensors",
+            "transformers",
+            "endpoints_compatible",
+            "pytorch",
+            "en",
+            "gguf",
+            "conversational",
+            "chronos-2",
+            "finance"
+          ]
+        },
+        "ie_supply_chain": {
+          "model_count": 38,
+          "top_tags": [
+            "region:us",
+            "safetensors",
+            "transformers",
+            "text-generation",
+            "endpoints_compatible",
+            "text-generation-inference",
+            "conversational",
+            "qwen3",
+            "en",
+            "custom_code"
+          ]
+        },
+        "rag_general": {
+          "model_count": 8,
+          "top_tags": [
+            "region:us",
+            "pytorch",
+            "transformers",
+            "bert",
+            "feature-extraction",
+            "endpoints_compatible",
+            "safetensors",
+            "swin_t",
+            "swin-t",
+            "retrieval"
+          ]
+        },
+        "personal_research": {
+          "model_count": 61,
+          "top_tags": [
+            "region:us",
+            "safetensors",
+            "transformers",
+            "endpoints_compatible",
+            "text-generation",
+            "text-generation-inference",
+            "conversational",
+            "qwen3",
+            "en",
+            "unsloth"
+          ]
+        },
+        "safety_security": {
+          "model_count": 69,
+          "top_tags": [
+            "region:us",
+            "transformers",
+            "endpoints_compatible",
+            "safetensors",
+            "text-generation",
+            "conversational",
+            "text-generation-inference",
+            "qwen3",
+            "en",
+            "gguf"
           ]
         }
       }
