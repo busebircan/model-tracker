@@ -1,14 +1,14 @@
 {
   "profile": "rag_general",
   "display_name": "Retrieval & Embeddings",
-  "run_at": "2026-11-30T07:34:38.286551+00:00",
-  "model_count": 8,
+  "run_at": "2026-11-30T22:14:59.384544+00:00",
+  "model_count": 12,
   "models": [
     {
-      "id": "MalaniAro/MyAwesomeModel-TestRepo",
-      "author": "MalaniAro",
+      "id": "mcp-testing-jonli-nvidia/MyAwesomeModel-TestRepo",
+      "author": "mcp-testing-jonli-nvidia",
       "name": "MyAwesomeModel-TestRepo",
-      "created_at": "2026-11-30T07:33:34+00:00",
+      "created_at": "2026-11-30T22:13:32+00:00",
       "last_modified": null,
       "pipeline_tag": "feature-extraction",
       "tags": [
@@ -24,7 +24,120 @@
       "downloads": 0,
       "likes": 0,
       "params_billions": null,
-      "url": "https://huggingface.co/MalaniAro/MyAwesomeModel-TestRepo",
+      "url": "https://huggingface.co/mcp-testing-jonli-nvidia/MyAwesomeModel-TestRepo",
+      "description": null,
+      "languages": [],
+      "datasets": [],
+      "is_commercial": true,
+      "profile_match_reasons": [
+        "task match: feature-extraction"
+      ]
+    },
+    {
+      "id": "ENISSAY3934/sms-spam-distilbert",
+      "author": "ENISSAY3934",
+      "name": "sms-spam-distilbert",
+      "created_at": "2026-11-30T22:03:19+00:00",
+      "last_modified": null,
+      "pipeline_tag": "text-classification",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "distilbert",
+        "text-classification",
+        "spam-detection",
+        "sms",
+        "en",
+        "dataset:ucirvine/sms_spam",
+        "base_model:distilbert/distilbert-base-uncased",
+        "base_model:finetune:distilbert/distilbert-base-uncased",
+        "license:apache-2.0",
+        "text-embeddings-inference",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "license": "apache-2.0",
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/ENISSAY3934/sms-spam-distilbert",
+      "description": null,
+      "languages": [
+        "en"
+      ],
+      "datasets": [],
+      "is_commercial": true,
+      "profile_match_reasons": [
+        "tag match: embeddings, embedding"
+      ]
+    },
+    {
+      "id": "zoarag/Frankainstein",
+      "author": "zoarag",
+      "name": "Frankainstein",
+      "created_at": "2026-11-30T22:01:17+00:00",
+      "last_modified": null,
+      "pipeline_tag": null,
+      "tags": [
+        "region:us"
+      ],
+      "license": null,
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/zoarag/Frankainstein",
+      "description": null,
+      "languages": [],
+      "datasets": [],
+      "is_commercial": null,
+      "profile_match_reasons": [
+        "tag match: rag (name)"
+      ]
+    },
+    {
+      "id": "zoarag/emgxxx",
+      "author": "zoarag",
+      "name": "emgxxx",
+      "created_at": "2026-11-30T22:01:09+00:00",
+      "last_modified": null,
+      "pipeline_tag": null,
+      "tags": [
+        "region:us"
+      ],
+      "license": null,
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/zoarag/emgxxx",
+      "description": null,
+      "languages": [],
+      "datasets": [],
+      "is_commercial": null,
+      "profile_match_reasons": [
+        "tag match: rag (name)"
+      ]
+    },
+    {
+      "id": "KieloTony/MyAwesomeModel-TestRepo",
+      "author": "KieloTony",
+      "name": "MyAwesomeModel-TestRepo",
+      "created_at": "2026-11-30T21:43:55+00:00",
+      "last_modified": null,
+      "pipeline_tag": "feature-extraction",
+      "tags": [
+        "transformers",
+        "pytorch",
+        "bert",
+        "feature-extraction",
+        "license:mit",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "license": "mit",
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/KieloTony/MyAwesomeModel-TestRepo",
       "description": null,
       "languages": [],
       "datasets": [],
@@ -37,7 +150,7 @@
       "id": "toolathlon-hark/MyAwesomeModel-TestRepo",
       "author": "toolathlon-hark",
       "name": "MyAwesomeModel-TestRepo",
-      "created_at": "2026-11-30T07:29:24+00:00",
+      "created_at": "2026-11-30T21:31:22+00:00",
       "last_modified": null,
       "pipeline_tag": "feature-extraction",
       "tags": [
@@ -63,10 +176,40 @@
       ]
     },
     {
-      "id": "ToolathlonBot/MyAwesomeModel-TestRepo",
-      "author": "ToolathlonBot",
+      "id": "yagozk/bert-base-uncased-finetuned-mrpc-eee586",
+      "author": "yagozk",
+      "name": "bert-base-uncased-finetuned-mrpc-eee586",
+      "created_at": "2026-11-30T21:21:36+00:00",
+      "last_modified": null,
+      "pipeline_tag": "text-classification",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "bert",
+        "text-classification",
+        "arxiv:1910.09700",
+        "text-embeddings-inference",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "license": null,
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/yagozk/bert-base-uncased-finetuned-mrpc-eee586",
+      "description": null,
+      "languages": [],
+      "datasets": [],
+      "is_commercial": null,
+      "profile_match_reasons": [
+        "tag match: embeddings, embedding"
+      ]
+    },
+    {
+      "id": "TaliesinEliana/MyAwesomeModel-TestRepo",
+      "author": "TaliesinEliana",
       "name": "MyAwesomeModel-TestRepo",
-      "created_at": "2026-11-30T07:28:53+00:00",
+      "created_at": "2026-11-30T21:08:35+00:00",
       "last_modified": null,
       "pipeline_tag": "feature-extraction",
       "tags": [
@@ -82,7 +225,7 @@
       "downloads": 0,
       "likes": 0,
       "params_billions": null,
-      "url": "https://huggingface.co/ToolathlonBot/MyAwesomeModel-TestRepo",
+      "url": "https://huggingface.co/TaliesinEliana/MyAwesomeModel-TestRepo",
       "description": null,
       "languages": [],
       "datasets": [],
@@ -92,113 +235,44 @@
       ]
     },
     {
-      "id": "rapereiraee/retrieval-study",
-      "author": "rapereiraee",
-      "name": "retrieval-study",
-      "created_at": "2026-11-30T07:27:07+00:00",
+      "id": "dragosMediv/Tsum-1-SFT",
+      "author": "dragosMediv",
+      "name": "Tsum-1-SFT",
+      "created_at": "2026-11-30T21:05:15+00:00",
       "last_modified": null,
       "pipeline_tag": null,
       "tags": [
         "safetensors",
-        "swin_t",
-        "pytorch",
-        "swin-t",
-        "retrieval",
-        "license:mit",
+        "qwen3",
         "region:us"
       ],
-      "license": "mit",
+      "license": null,
       "downloads": 0,
       "likes": 0,
       "params_billions": null,
-      "url": "https://huggingface.co/rapereiraee/retrieval-study",
+      "url": "https://huggingface.co/dragosMediv/Tsum-1-SFT",
       "description": null,
       "languages": [],
       "datasets": [],
-      "is_commercial": true,
+      "is_commercial": null,
       "profile_match_reasons": [
-        "tag match: retrieval"
+        "tag match: rag (name)"
       ]
     },
     {
-      "id": "Hongxuan111/MyAwesomeModel-TestRepo",
-      "author": "Hongxuan111",
-      "name": "MyAwesomeModel-TestRepo",
-      "created_at": "2026-11-30T07:23:06+00:00",
+      "id": "andreaskrein/qwen-3-vl",
+      "author": "andreaskrein",
+      "name": "qwen-3-vl",
+      "created_at": "2026-11-30T21:02:11+00:00",
       "last_modified": null,
       "pipeline_tag": "feature-extraction",
       "tags": [
-        "transformers",
-        "pytorch",
-        "bert",
+        "Nuke",
+        "Cattery",
+        "TorchScript",
         "feature-extraction",
-        "license:mit",
-        "endpoints_compatible",
-        "region:us"
-      ],
-      "license": "mit",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/Hongxuan111/MyAwesomeModel-TestRepo",
-      "description": null,
-      "languages": [],
-      "datasets": [],
-      "is_commercial": true,
-      "profile_match_reasons": [
-        "task match: feature-extraction"
-      ]
-    },
-    {
-      "id": "bench-induction-ai/MyAwesomeModel-TestRepo",
-      "author": "bench-induction-ai",
-      "name": "MyAwesomeModel-TestRepo",
-      "created_at": "2026-11-30T07:10:54+00:00",
-      "last_modified": null,
-      "pipeline_tag": "feature-extraction",
-      "tags": [
-        "transformers",
-        "pytorch",
-        "bert",
-        "feature-extraction",
-        "license:mit",
-        "endpoints_compatible",
-        "region:us"
-      ],
-      "license": "mit",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/bench-induction-ai/MyAwesomeModel-TestRepo",
-      "description": null,
-      "languages": [],
-      "datasets": [],
-      "is_commercial": true,
-      "profile_match_reasons": [
-        "task match: feature-extraction"
-      ]
-    },
-    {
-      "id": "nghiaump/GRACE-reference",
-      "author": "nghiaump",
-      "name": "GRACE-reference",
-      "created_at": "2026-11-30T06:54:24+00:00",
-      "last_modified": null,
-      "pipeline_tag": "sentence-similarity",
-      "tags": [
-        "peft",
-        "safetensors",
-        "medical",
-        "diagnosis",
-        "history-taking",
-        "vietnamese",
-        "viosce",
-        "sentence-similarity",
-        "vi",
-        "en",
-        "dataset:nghiaump/ViOSCE",
-        "base_model:Qwen/Qwen3-Embedding-4B",
-        "base_model:adapter:Qwen/Qwen3-Embedding-4B",
+        "base_model:Qwen/Qwen3-VL-4B-Instruct",
+        "base_model:adapter:Qwen/Qwen3-VL-4B-Instruct",
         "license:apache-2.0",
         "region:us"
       ],
@@ -206,49 +280,84 @@
       "downloads": 0,
       "likes": 0,
       "params_billions": null,
-      "url": "https://huggingface.co/nghiaump/GRACE-reference",
+      "url": "https://huggingface.co/andreaskrein/qwen-3-vl",
+      "description": null,
+      "languages": [],
+      "datasets": [],
+      "is_commercial": true,
+      "profile_match_reasons": [
+        "task match: feature-extraction"
+      ]
+    },
+    {
+      "id": "SOTAagi2030/MyAwesomeModel-TestRepo",
+      "author": "SOTAagi2030",
+      "name": "MyAwesomeModel-TestRepo",
+      "created_at": "2026-11-30T21:00:56+00:00",
+      "last_modified": null,
+      "pipeline_tag": "feature-extraction",
+      "tags": [
+        "transformers",
+        "pytorch",
+        "bert",
+        "feature-extraction",
+        "license:mit",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "license": "mit",
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/SOTAagi2030/MyAwesomeModel-TestRepo",
+      "description": null,
+      "languages": [],
+      "datasets": [],
+      "is_commercial": true,
+      "profile_match_reasons": [
+        "task match: feature-extraction"
+      ]
+    },
+    {
+      "id": "RuvenRVN/german-asset-reranker-gelectra-base",
+      "author": "RuvenRVN",
+      "name": "german-asset-reranker-gelectra-base",
+      "created_at": "2026-11-30T20:58:00+00:00",
+      "last_modified": null,
+      "pipeline_tag": "text-classification",
+      "tags": [
+        "onnxruntime",
+        "onnx",
+        "electra",
+        "german",
+        "cross-encoder",
+        "reranker",
+        "video-editing",
+        "creatorflow",
+        "gelectra",
+        "text-classification",
+        "de",
+        "dataset:emilpartow/german-parliament-speeches",
+        "dataset:HuggingFaceFW/fineweb-2",
+        "base_model:deepset/gelectra-base",
+        "base_model:quantized:deepset/gelectra-base",
+        "license:mit",
+        "model-index",
+        "region:us"
+      ],
+      "license": "mit",
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/RuvenRVN/german-asset-reranker-gelectra-base",
       "description": null,
       "languages": [
-        "vi",
-        "en"
+        "de"
       ],
       "datasets": [],
       "is_commercial": true,
       "profile_match_reasons": [
-        "task match: sentence-similarity",
-        "tag match: embedding"
-      ]
-    },
-    {
-      "id": "Dragonfrog/nppe2-seamless-m4t",
-      "author": "Dragonfrog",
-      "name": "nppe2-seamless-m4t",
-      "created_at": "2026-11-30T06:42:41+00:00",
-      "last_modified": null,
-      "pipeline_tag": "automatic-speech-recognition",
-      "tags": [
-        "safetensors",
-        "seamless_m4t",
-        "automatic-speech-recognition",
-        "hi",
-        "base_model:facebook/hf-seamless-m4t-medium",
-        "base_model:finetune:facebook/hf-seamless-m4t-medium",
-        "license:cc-by-nc-4.0",
-        "region:us"
-      ],
-      "license": "cc-by-nc-4.0",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/Dragonfrog/nppe2-seamless-m4t",
-      "description": null,
-      "languages": [
-        "hi"
-      ],
-      "datasets": [],
-      "is_commercial": false,
-      "profile_match_reasons": [
-        "tag match: rag (name)"
+        "tag match: reranker, cross-encoder"
       ]
     }
   ]

@@ -40119,6 +40119,101 @@
           ]
         }
       }
+    },
+    {
+      "run_at": "2026-11-30T22:15:00.255753+00:00",
+      "profiles": {
+        "agent_and_tool": {
+          "model_count": 64,
+          "top_tags": [
+            "region:us",
+            "endpoints_compatible",
+            "en",
+            "conversational",
+            "transformers",
+            "safetensors",
+            "text-generation",
+            "gguf",
+            "onnx",
+            "unsloth"
+          ]
+        },
+        "vision_and_edge": {
+          "model_count": 52,
+          "top_tags": [
+            "region:us",
+            "endpoints_compatible",
+            "gguf",
+            "conversational",
+            "onnx",
+            "en",
+            "transformers",
+            "feature-extraction",
+            "text-generation",
+            "safetensors"
+          ]
+        },
+        "ie_supply_chain": {
+          "model_count": 44,
+          "top_tags": [
+            "region:us",
+            "tabicl",
+            "in-context-learning",
+            "tabular",
+            "safetensors",
+            "endpoints_compatible",
+            "text-generation",
+            "en",
+            "conversational",
+            "transformers"
+          ]
+        },
+        "rag_general": {
+          "model_count": 12,
+          "top_tags": [
+            "region:us",
+            "transformers",
+            "endpoints_compatible",
+            "bert",
+            "feature-extraction",
+            "pytorch",
+            "safetensors",
+            "text-classification",
+            "text-embeddings-inference",
+            "distilbert"
+          ]
+        },
+        "personal_research": {
+          "model_count": 44,
+          "top_tags": [
+            "region:us",
+            "safetensors",
+            "endpoints_compatible",
+            "transformers",
+            "en",
+            "text-generation",
+            "conversational",
+            "unsloth",
+            "image-text-to-text",
+            "qwen3"
+          ]
+        },
+        "safety_security": {
+          "model_count": 56,
+          "top_tags": [
+            "region:us",
+            "endpoints_compatible",
+            "transformers",
+            "safetensors",
+            "conversational",
+            "en",
+            "unsloth",
+            "gguf",
+            "image-text-to-text",
+            "text-generation"
+          ]
+        }
+      }
     }
   ]
 }
