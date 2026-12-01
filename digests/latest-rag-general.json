@@ -1,14 +1,14 @@
 {
   "profile": "rag_general",
   "display_name": "Retrieval & Embeddings",
-  "run_at": "2026-11-30T22:14:59.384544+00:00",
-  "model_count": 12,
+  "run_at": "2026-12-01T15:28:16.607543+00:00",
+  "model_count": 17,
   "models": [
     {
-      "id": "mcp-testing-jonli-nvidia/MyAwesomeModel-TestRepo",
-      "author": "mcp-testing-jonli-nvidia",
+      "id": "liuferet114/MyAwesomeModel-TestRepo",
+      "author": "liuferet114",
       "name": "MyAwesomeModel-TestRepo",
-      "created_at": "2026-11-30T22:13:32+00:00",
+      "created_at": "2026-12-01T15:27:54+00:00",
       "last_modified": null,
       "pipeline_tag": "feature-extraction",
       "tags": [
@@ -24,7 +24,7 @@
       "downloads": 0,
       "likes": 0,
       "params_billions": null,
-      "url": "https://huggingface.co/mcp-testing-jonli-nvidia/MyAwesomeModel-TestRepo",
+      "url": "https://huggingface.co/liuferet114/MyAwesomeModel-TestRepo",
       "description": null,
       "languages": [],
       "datasets": [],
@@ -34,158 +34,97 @@
       ]
     },
     {
-      "id": "ENISSAY3934/sms-spam-distilbert",
-      "author": "ENISSAY3934",
-      "name": "sms-spam-distilbert",
-      "created_at": "2026-11-30T22:03:19+00:00",
+      "id": "j4n4/Vex-35B-A3B-CyberAgent-MLX-OptiQ-8bit",
+      "author": "j4n4",
+      "name": "Vex-35B-A3B-CyberAgent-MLX-OptiQ-8bit",
+      "created_at": "2026-12-01T15:23:42+00:00",
+      "last_modified": null,
+      "pipeline_tag": null,
+      "tags": [
+        "region:us"
+      ],
+      "license": null,
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/j4n4/Vex-35B-A3B-CyberAgent-MLX-OptiQ-8bit",
+      "description": null,
+      "languages": [],
+      "datasets": [],
+      "is_commercial": null,
+      "profile_match_reasons": [
+        "tag match: rag (name)"
+      ]
+    },
+    {
+      "id": "DSAD12E1/MyAwesomeModel-TestRepo",
+      "author": "DSAD12E1",
+      "name": "MyAwesomeModel-TestRepo",
+      "created_at": "2026-12-01T15:21:19+00:00",
+      "last_modified": null,
+      "pipeline_tag": "feature-extraction",
+      "tags": [
+        "transformers",
+        "pytorch",
+        "bert",
+        "feature-extraction",
+        "license:mit",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "license": "mit",
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/DSAD12E1/MyAwesomeModel-TestRepo",
+      "description": null,
+      "languages": [],
+      "datasets": [],
+      "is_commercial": true,
+      "profile_match_reasons": [
+        "task match: feature-extraction"
+      ]
+    },
+    {
+      "id": "savantssavants/MyAwesomeModel-TestRepo",
+      "author": "savantssavants",
+      "name": "MyAwesomeModel-TestRepo",
+      "created_at": "2026-12-01T15:17:38+00:00",
+      "last_modified": null,
+      "pipeline_tag": "feature-extraction",
+      "tags": [
+        "transformers",
+        "pytorch",
+        "bert",
+        "feature-extraction",
+        "license:mit",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "license": "mit",
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/savantssavants/MyAwesomeModel-TestRepo",
+      "description": null,
+      "languages": [],
+      "datasets": [],
+      "is_commercial": true,
+      "profile_match_reasons": [
+        "task match: feature-extraction"
+      ]
+    },
+    {
+      "id": "nisarga166/signal-desk-distilbert",
+      "author": "nisarga166",
+      "name": "signal-desk-distilbert",
+      "created_at": "2026-12-01T15:14:34+00:00",
       "last_modified": null,
       "pipeline_tag": "text-classification",
       "tags": [
         "transformers",
         "safetensors",
         "distilbert",
-        "text-classification",
-        "spam-detection",
-        "sms",
-        "en",
-        "dataset:ucirvine/sms_spam",
-        "base_model:distilbert/distilbert-base-uncased",
-        "base_model:finetune:distilbert/distilbert-base-uncased",
-        "license:apache-2.0",
-        "text-embeddings-inference",
-        "endpoints_compatible",
-        "region:us"
-      ],
-      "license": "apache-2.0",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/ENISSAY3934/sms-spam-distilbert",
-      "description": null,
-      "languages": [
-        "en"
-      ],
-      "datasets": [],
-      "is_commercial": true,
-      "profile_match_reasons": [
-        "tag match: embeddings, embedding"
-      ]
-    },
-    {
-      "id": "zoarag/Frankainstein",
-      "author": "zoarag",
-      "name": "Frankainstein",
-      "created_at": "2026-11-30T22:01:17+00:00",
-      "last_modified": null,
-      "pipeline_tag": null,
-      "tags": [
-        "region:us"
-      ],
-      "license": null,
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/zoarag/Frankainstein",
-      "description": null,
-      "languages": [],
-      "datasets": [],
-      "is_commercial": null,
-      "profile_match_reasons": [
-        "tag match: rag (name)"
-      ]
-    },
-    {
-      "id": "zoarag/emgxxx",
-      "author": "zoarag",
-      "name": "emgxxx",
-      "created_at": "2026-11-30T22:01:09+00:00",
-      "last_modified": null,
-      "pipeline_tag": null,
-      "tags": [
-        "region:us"
-      ],
-      "license": null,
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/zoarag/emgxxx",
-      "description": null,
-      "languages": [],
-      "datasets": [],
-      "is_commercial": null,
-      "profile_match_reasons": [
-        "tag match: rag (name)"
-      ]
-    },
-    {
-      "id": "KieloTony/MyAwesomeModel-TestRepo",
-      "author": "KieloTony",
-      "name": "MyAwesomeModel-TestRepo",
-      "created_at": "2026-11-30T21:43:55+00:00",
-      "last_modified": null,
-      "pipeline_tag": "feature-extraction",
-      "tags": [
-        "transformers",
-        "pytorch",
-        "bert",
-        "feature-extraction",
-        "license:mit",
-        "endpoints_compatible",
-        "region:us"
-      ],
-      "license": "mit",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/KieloTony/MyAwesomeModel-TestRepo",
-      "description": null,
-      "languages": [],
-      "datasets": [],
-      "is_commercial": true,
-      "profile_match_reasons": [
-        "task match: feature-extraction"
-      ]
-    },
-    {
-      "id": "toolathlon-hark/MyAwesomeModel-TestRepo",
-      "author": "toolathlon-hark",
-      "name": "MyAwesomeModel-TestRepo",
-      "created_at": "2026-11-30T21:31:22+00:00",
-      "last_modified": null,
-      "pipeline_tag": "feature-extraction",
-      "tags": [
-        "transformers",
-        "pytorch",
-        "bert",
-        "feature-extraction",
-        "license:mit",
-        "endpoints_compatible",
-        "region:us"
-      ],
-      "license": "mit",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/toolathlon-hark/MyAwesomeModel-TestRepo",
-      "description": null,
-      "languages": [],
-      "datasets": [],
-      "is_commercial": true,
-      "profile_match_reasons": [
-        "task match: feature-extraction"
-      ]
-    },
-    {
-      "id": "yagozk/bert-base-uncased-finetuned-mrpc-eee586",
-      "author": "yagozk",
-      "name": "bert-base-uncased-finetuned-mrpc-eee586",
-      "created_at": "2026-11-30T21:21:36+00:00",
-      "last_modified": null,
-      "pipeline_tag": "text-classification",
-      "tags": [
-        "transformers",
-        "safetensors",
-        "bert",
         "text-classification",
         "arxiv:1910.09700",
         "text-embeddings-inference",
@@ -196,7 +135,7 @@
       "downloads": 0,
       "likes": 0,
       "params_billions": null,
-      "url": "https://huggingface.co/yagozk/bert-base-uncased-finetuned-mrpc-eee586",
+      "url": "https://huggingface.co/nisarga166/signal-desk-distilbert",
       "description": null,
       "languages": [],
       "datasets": [],
@@ -206,10 +145,51 @@
       ]
     },
     {
-      "id": "TaliesinEliana/MyAwesomeModel-TestRepo",
-      "author": "TaliesinEliana",
+      "id": "ThakiCloud/ThakiEdu-Classifier-KO-568M-Top3-v0.1",
+      "author": "ThakiCloud",
+      "name": "ThakiEdu-Classifier-KO-568M-Top3-v0.1",
+      "created_at": "2026-12-01T15:08:00+00:00",
+      "last_modified": null,
+      "pipeline_tag": "text-classification",
+      "tags": [
+        "transformers",
+        "onnx",
+        "safetensors",
+        "xlm-roberta",
+        "text-classification",
+        "korean",
+        "public-administration",
+        "department-recommendation",
+        "top-3",
+        "research-preview",
+        "ko",
+        "base_model:BAAI/bge-m3",
+        "base_model:finetune:BAAI/bge-m3",
+        "license:mit",
+        "text-embeddings-inference",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "license": "mit",
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/ThakiCloud/ThakiEdu-Classifier-KO-568M-Top3-v0.1",
+      "description": null,
+      "languages": [
+        "ko"
+      ],
+      "datasets": [],
+      "is_commercial": true,
+      "profile_match_reasons": [
+        "tag match: embeddings, embedding"
+      ]
+    },
+    {
+      "id": "toolathlon-eval-13/MyAwesomeModel-TestRepo",
+      "author": "toolathlon-eval-13",
       "name": "MyAwesomeModel-TestRepo",
-      "created_at": "2026-11-30T21:08:35+00:00",
+      "created_at": "2026-12-01T15:07:16+00:00",
       "last_modified": null,
       "pipeline_tag": "feature-extraction",
       "tags": [
@@ -225,7 +205,7 @@
       "downloads": 0,
       "likes": 0,
       "params_billions": null,
-      "url": "https://huggingface.co/TaliesinEliana/MyAwesomeModel-TestRepo",
+      "url": "https://huggingface.co/toolathlon-eval-13/MyAwesomeModel-TestRepo",
       "description": null,
       "languages": [],
       "datasets": [],
@@ -235,52 +215,95 @@
       ]
     },
     {
-      "id": "dragosMediv/Tsum-1-SFT",
-      "author": "dragosMediv",
-      "name": "Tsum-1-SFT",
-      "created_at": "2026-11-30T21:05:15+00:00",
-      "last_modified": null,
-      "pipeline_tag": null,
-      "tags": [
-        "safetensors",
-        "qwen3",
-        "region:us"
-      ],
-      "license": null,
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/dragosMediv/Tsum-1-SFT",
-      "description": null,
-      "languages": [],
-      "datasets": [],
-      "is_commercial": null,
-      "profile_match_reasons": [
-        "tag match: rag (name)"
-      ]
-    },
-    {
-      "id": "andreaskrein/qwen-3-vl",
-      "author": "andreaskrein",
-      "name": "qwen-3-vl",
-      "created_at": "2026-11-30T21:02:11+00:00",
+      "id": "brasssleeve/MyAwesomeModel-TestRepo",
+      "author": "brasssleeve",
+      "name": "MyAwesomeModel-TestRepo",
+      "created_at": "2026-12-01T15:04:12+00:00",
       "last_modified": null,
       "pipeline_tag": "feature-extraction",
       "tags": [
-        "Nuke",
-        "Cattery",
-        "TorchScript",
+        "transformers",
+        "pytorch",
+        "bert",
         "feature-extraction",
-        "base_model:Qwen/Qwen3-VL-4B-Instruct",
-        "base_model:adapter:Qwen/Qwen3-VL-4B-Instruct",
+        "license:mit",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "license": "mit",
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/brasssleeve/MyAwesomeModel-TestRepo",
+      "description": null,
+      "languages": [],
+      "datasets": [],
+      "is_commercial": true,
+      "profile_match_reasons": [
+        "task match: feature-extraction"
+      ]
+    },
+    {
+      "id": "ThakiCloud/ThakiEdu-Reranker-KO-v0.2",
+      "author": "ThakiCloud",
+      "name": "ThakiEdu-Reranker-KO-v0.2",
+      "created_at": "2026-12-01T15:04:09+00:00",
+      "last_modified": null,
+      "pipeline_tag": "text-classification",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "xlm-roberta",
+        "text-classification",
+        "reranker",
+        "cross-encoder",
+        "korean",
+        "legal",
+        "research-preview",
+        "ko",
+        "base_model:ThakiCloud/ThakiEdu-Reranker-KO-v0.1",
+        "base_model:finetune:ThakiCloud/ThakiEdu-Reranker-KO-v0.1",
         "license:apache-2.0",
+        "text-embeddings-inference",
+        "endpoints_compatible",
         "region:us"
       ],
       "license": "apache-2.0",
       "downloads": 0,
       "likes": 0,
       "params_billions": null,
-      "url": "https://huggingface.co/andreaskrein/qwen-3-vl",
+      "url": "https://huggingface.co/ThakiCloud/ThakiEdu-Reranker-KO-v0.2",
+      "description": null,
+      "languages": [
+        "ko"
+      ],
+      "datasets": [],
+      "is_commercial": true,
+      "profile_match_reasons": [
+        "tag match: embeddings, embedding, reranker, cross-encoder"
+      ]
+    },
+    {
+      "id": "toolathlon-eval-17/MyAwesomeModel-TestRepo",
+      "author": "toolathlon-eval-17",
+      "name": "MyAwesomeModel-TestRepo",
+      "created_at": "2026-12-01T15:03:39+00:00",
+      "last_modified": null,
+      "pipeline_tag": "feature-extraction",
+      "tags": [
+        "transformers",
+        "pytorch",
+        "bert",
+        "feature-extraction",
+        "license:mit",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "license": "mit",
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/toolathlon-eval-17/MyAwesomeModel-TestRepo",
       "description": null,
       "languages": [],
       "datasets": [],
@@ -293,7 +316,7 @@
       "id": "SOTAagi2030/MyAwesomeModel-TestRepo",
       "author": "SOTAagi2030",
       "name": "MyAwesomeModel-TestRepo",
-      "created_at": "2026-11-30T21:00:56+00:00",
+      "created_at": "2026-12-01T14:59:52+00:00",
       "last_modified": null,
       "pipeline_tag": "feature-extraction",
       "tags": [
@@ -319,45 +342,199 @@
       ]
     },
     {
-      "id": "RuvenRVN/german-asset-reranker-gelectra-base",
-      "author": "RuvenRVN",
-      "name": "german-asset-reranker-gelectra-base",
-      "created_at": "2026-11-30T20:58:00+00:00",
+      "id": "Meyank/qwen2.5-0.5b-json-lora",
+      "author": "Meyank",
+      "name": "qwen2.5-0.5b-json-lora",
+      "created_at": "2026-12-01T14:59:27+00:00",
       "last_modified": null,
-      "pipeline_tag": "text-classification",
+      "pipeline_tag": "text-generation",
       "tags": [
-        "onnxruntime",
-        "onnx",
-        "electra",
-        "german",
-        "cross-encoder",
-        "reranker",
-        "video-editing",
-        "creatorflow",
-        "gelectra",
-        "text-classification",
-        "de",
-        "dataset:emilpartow/german-parliament-speeches",
-        "dataset:HuggingFaceFW/fineweb-2",
-        "base_model:deepset/gelectra-base",
-        "base_model:quantized:deepset/gelectra-base",
+        "peft",
+        "safetensors",
+        "rag",
+        "evaluation",
+        "lora",
+        "text-generation",
+        "en",
+        "dataset:kaushik-harsh-99/RAG-Eval-Decision-FineTuning",
+        "base_model:Qwen/Qwen2.5-0.5B-Instruct",
+        "base_model:adapter:Qwen/Qwen2.5-0.5B-Instruct",
+        "license:apache-2.0",
+        "region:us"
+      ],
+      "license": "apache-2.0",
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/Meyank/qwen2.5-0.5b-json-lora",
+      "description": null,
+      "languages": [
+        "en"
+      ],
+      "datasets": [],
+      "is_commercial": true,
+      "profile_match_reasons": [
+        "tag match: rag"
+      ]
+    },
+    {
+      "id": "messiermessier/MyAwesomeModel-TestRepo",
+      "author": "messiermessier",
+      "name": "MyAwesomeModel-TestRepo",
+      "created_at": "2026-12-01T14:49:29+00:00",
+      "last_modified": null,
+      "pipeline_tag": "feature-extraction",
+      "tags": [
+        "transformers",
+        "pytorch",
+        "bert",
+        "feature-extraction",
         "license:mit",
-        "model-index",
+        "endpoints_compatible",
         "region:us"
       ],
       "license": "mit",
       "downloads": 0,
       "likes": 0,
       "params_billions": null,
-      "url": "https://huggingface.co/RuvenRVN/german-asset-reranker-gelectra-base",
+      "url": "https://huggingface.co/messiermessier/MyAwesomeModel-TestRepo",
       "description": null,
-      "languages": [
-        "de"
-      ],
+      "languages": [],
       "datasets": [],
       "is_commercial": true,
       "profile_match_reasons": [
-        "tag match: reranker, cross-encoder"
+        "task match: feature-extraction"
+      ]
+    },
+    {
+      "id": "toolathlon-eval-06/MyAwesomeModel-TestRepo",
+      "author": "toolathlon-eval-06",
+      "name": "MyAwesomeModel-TestRepo",
+      "created_at": "2026-12-01T14:43:20+00:00",
+      "last_modified": null,
+      "pipeline_tag": "feature-extraction",
+      "tags": [
+        "transformers",
+        "pytorch",
+        "bert",
+        "feature-extraction",
+        "license:mit",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "license": "mit",
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/toolathlon-eval-06/MyAwesomeModel-TestRepo",
+      "description": null,
+      "languages": [],
+      "datasets": [],
+      "is_commercial": true,
+      "profile_match_reasons": [
+        "task match: feature-extraction"
+      ]
+    },
+    {
+      "id": "Rikue/distilbert-rotten-tomatoes",
+      "author": "Rikue",
+      "name": "distilbert-rotten-tomatoes",
+      "created_at": "2026-12-01T14:42:19+00:00",
+      "last_modified": null,
+      "pipeline_tag": "text-classification",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "distilbert",
+        "text-classification",
+        "generated_from_trainer",
+        "base_model:distilbert/distilbert-base-uncased",
+        "base_model:finetune:distilbert/distilbert-base-uncased",
+        "license:apache-2.0",
+        "text-embeddings-inference",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "license": "apache-2.0",
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/Rikue/distilbert-rotten-tomatoes",
+      "description": null,
+      "languages": [],
+      "datasets": [],
+      "is_commercial": true,
+      "profile_match_reasons": [
+        "tag match: embeddings, embedding"
+      ]
+    },
+    {
+      "id": "lhz7891444/MyAwesomeModel-TestRepo",
+      "author": "lhz7891444",
+      "name": "MyAwesomeModel-TestRepo",
+      "created_at": "2026-12-01T14:34:28+00:00",
+      "last_modified": null,
+      "pipeline_tag": "feature-extraction",
+      "tags": [
+        "transformers",
+        "pytorch",
+        "bert",
+        "feature-extraction",
+        "license:mit",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "license": "mit",
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/lhz7891444/MyAwesomeModel-TestRepo",
+      "description": null,
+      "languages": [],
+      "datasets": [],
+      "is_commercial": true,
+      "profile_match_reasons": [
+        "task match: feature-extraction"
+      ]
+    },
+    {
+      "id": "ordos-research/nekyia-eidolon",
+      "author": "ordos-research",
+      "name": "nekyia-eidolon",
+      "created_at": "2026-12-01T14:33:30+00:00",
+      "last_modified": null,
+      "pipeline_tag": "text-generation",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "qwen3",
+        "text-generation",
+        "nekyia",
+        "ancient-greek",
+        "historical",
+        "trained-from-scratch",
+        "muon",
+        "grpo",
+        "rag",
+        "grc",
+        "license:cc-by-nc-sa-4.0",
+        "text-generation-inference",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "license": "cc-by-nc-sa-4.0",
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/ordos-research/nekyia-eidolon",
+      "description": null,
+      "languages": [
+        "grc"
+      ],
+      "datasets": [],
+      "is_commercial": false,
+      "profile_match_reasons": [
+        "tag match: rag"
       ]
     }
   ]
