@@ -38418,6 +38418,101 @@
           ]
         }
       }
+    },
+    {
+      "run_at": "2026-12-05T20:12:37.793306+00:00",
+      "profiles": {
+        "agent_and_tool": {
+          "model_count": 94,
+          "top_tags": [
+            "region:us",
+            "safetensors",
+            "endpoints_compatible",
+            "conversational",
+            "transformers",
+            "text-generation",
+            "en",
+            "gguf",
+            "image-text-to-text",
+            "bert"
+          ]
+        },
+        "vision_and_edge": {
+          "model_count": 71,
+          "top_tags": [
+            "region:us",
+            "endpoints_compatible",
+            "conversational",
+            "safetensors",
+            "gguf",
+            "transformers",
+            "en",
+            "image-text-to-text",
+            "pytorch",
+            "bert"
+          ]
+        },
+        "ie_supply_chain": {
+          "model_count": 48,
+          "top_tags": [
+            "region:us",
+            "safetensors",
+            "text-generation",
+            "conversational",
+            "transformers",
+            "en",
+            "endpoints_compatible",
+            "gguf",
+            "image-text-to-text",
+            "peft"
+          ]
+        },
+        "rag_general": {
+          "model_count": 18,
+          "top_tags": [
+            "region:us",
+            "transformers",
+            "endpoints_compatible",
+            "bert",
+            "feature-extraction",
+            "pytorch",
+            "safetensors",
+            "en",
+            "text-generation",
+            "text-classification"
+          ]
+        },
+        "personal_research": {
+          "model_count": 45,
+          "top_tags": [
+            "region:us",
+            "safetensors",
+            "text-generation",
+            "transformers",
+            "conversational",
+            "endpoints_compatible",
+            "en",
+            "image-text-to-text",
+            "gguf",
+            "peft"
+          ]
+        },
+        "safety_security": {
+          "model_count": 60,
+          "top_tags": [
+            "region:us",
+            "endpoints_compatible",
+            "transformers",
+            "conversational",
+            "safetensors",
+            "gguf",
+            "text-generation",
+            "en",
+            "image-text-to-text",
+            "bert"
+          ]
+        }
+      }
     }
   ]
 }
