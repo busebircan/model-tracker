@@ -1,280 +1,98 @@
 # Model Tracker Digest — Retrieval & Embeddings
 
 **Date:** 2026-12-08  
-**Run timestamp:** 2026-12-08 04:09 UTC  
+**Run timestamp:** 2026-12-08 17:58 UTC  
 **Profile:** Retrieval & Embeddings  
 **Description:** Embeddings, rerankers, long-context, chunking-friendly models for RAG pipelines  
 **License filter:** All licenses (no restriction)  
-**New models found:** 19
+**New models found:** 6
 
 ---
 
 
 
-### [Marshall136/ISOM5160-Monzo-Security-Intent](https://huggingface.co/Marshall136/ISOM5160-Monzo-Security-Intent)
-**Author:** Marshall136  
-**Task:** text classification  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-12-08  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `bert`, `text-classification`, `dataset:PolyAI/banking77`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: sentence-transformers.
-
----
-
-
-
-### [AdaptiveChunking/tok26s1_moe_ident_ratio_s2](https://huggingface.co/AdaptiveChunking/tok26s1_moe_ident_ratio_s2)
-**Author:** AdaptiveChunking  
-**Task:** general  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-12-08  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `dynamic-chunking`, `tokenization`, `hnet`, `byte-level`, `beetle-hnet`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: chunking.
-
----
-
-
-
-### [AdaptiveChunking/tok26s1_moe_learned_parB_s2](https://huggingface.co/AdaptiveChunking/tok26s1_moe_learned_parB_s2)
-**Author:** AdaptiveChunking  
-**Task:** general  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-12-08  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `dynamic-chunking`, `tokenization`, `hnet`, `byte-level`, `beetle-hnet`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: chunking.
-
----
-
-
-
-### [AdaptiveChunking/tok26s1_moe_learned_ratio_s2](https://huggingface.co/AdaptiveChunking/tok26s1_moe_learned_ratio_s2)
-**Author:** AdaptiveChunking  
-**Task:** general  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-12-08  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `dynamic-chunking`, `tokenization`, `hnet`, `byte-level`, `beetle-hnet`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: chunking.
-
----
-
-
-
-### [MabelCoco/MyAwesomeModel-TestRepo](https://huggingface.co/MabelCoco/MyAwesomeModel-TestRepo)
-**Author:** MabelCoco  
-**Task:** feature extraction / embedding generation  
-**License:** `mit` ✅ commercial use allowed  
-**Published:** 2026-12-08  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
-
----
-
-
-
-### [AdaptiveChunking/tok26s1_moe_script_parB_s2](https://huggingface.co/AdaptiveChunking/tok26s1_moe_script_parB_s2)
-**Author:** AdaptiveChunking  
-**Task:** general  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-12-08  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `dynamic-chunking`, `tokenization`, `hnet`, `byte-level`, `beetle-hnet`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: chunking.
-
----
-
-
-
-### [AdaptiveChunking/tok26s1_flex_fixed_s2](https://huggingface.co/AdaptiveChunking/tok26s1_flex_fixed_s2)
-**Author:** AdaptiveChunking  
-**Task:** general  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-12-08  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `dynamic-chunking`, `tokenization`, `hnet`, `byte-level`, `beetle-hnet`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: chunking.
-
----
-
-
-
-### [Kairom/bge-small-en-v1.5-safetensors](https://huggingface.co/Kairom/bge-small-en-v1.5-safetensors)
-**Author:** Kairom  
-**Task:** feature extraction / embedding generation  
-**License:** `mit` ✅ commercial use allowed  
-**Published:** 2026-12-08  
-**Languages:** en  
-**Popularity:** 0 downloads · 6 likes  
-**Tags:** `sentence-transformers`, `bert`, `embeddings`, `retrieval`, `feature-extraction`, `text-embeddings-inference`, `endpoints_compatible`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction, tag match: embeddings, embedding, sentence-transformers, retrieval. Capabilities: designed for RAG / retrieval use cases; produces dense embeddings for semantic search.
-
----
-
-
-
-### [david123TJP/MyAwesomeModel-TestRepo](https://huggingface.co/david123TJP/MyAwesomeModel-TestRepo)
-**Author:** david123TJP  
-**Task:** feature extraction / embedding generation  
-**License:** `mit` ✅ commercial use allowed  
-**Published:** 2026-12-08  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
-
----
-
-
-
-### [lcxrocks/RGE-Qwen2-VL-2B](https://huggingface.co/lcxrocks/RGE-Qwen2-VL-2B)
-**Author:** lcxrocks  
-**Task:** image text to text  
+### [theooododo/xlm_roberta_repair_ST_1_2](https://huggingface.co/theooododo/xlm_roberta_repair_ST_1_2)
+**Author:** theooododo  
+**Task:** sentence similarity and semantic search  
 **License:** `unspecified` ❓ license not confirmed  
 **Published:** 2026-12-08  
-**Languages:** en  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `qwen2_vl`, `image-text-to-text`, `multimodal`, `retrieval`, `embeddings`, `reasoning`, `conversational`, `text-generation-inference`  
+**Tags:** `sentence-transformers`, `xlm-roberta`, `sentence-similarity`, `feature-extraction`, `dense`, `generated_from_trainer`, `dataset_size:576`, `loss:MultipleNegativesRankingLoss`  
 
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embeddings, embedding, retrieval. Capabilities: multimodal / vision capability; designed for RAG / retrieval use cases; produces dense embeddings for semantic search.
+**Why relevant:** Matched for **Retrieval & Embeddings** via task match: sentence-similarity, tag match: embeddings, embedding, sentence-transformers. Capabilities: produces dense embeddings for semantic search.
 
 ---
 
 
 
-### [AdaptiveChunking/tok26s1_moe_script_ratio_s2](https://huggingface.co/AdaptiveChunking/tok26s1_moe_script_ratio_s2)
-**Author:** AdaptiveChunking  
+### [thr10/antara-search-models](https://huggingface.co/thr10/antara-search-models)
+**Author:** thr10  
 **Task:** general  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-12-08  
-**Popularity:** 0 downloads · 1 likes  
-**Tags:** `dynamic-chunking`, `tokenization`, `hnet`, `byte-level`, `beetle-hnet`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: chunking.
-
----
-
-
-
-### [AdaptiveChunking/tok26s1_flex_bits_s2](https://huggingface.co/AdaptiveChunking/tok26s1_flex_bits_s2)
-**Author:** AdaptiveChunking  
-**Task:** general  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-12-08  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `dynamic-chunking`, `tokenization`, `hnet`, `byte-level`, `beetle-hnet`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: chunking.
-
----
-
-
-
-### [AdaptiveChunking/tok26s1_flex_prem_s2](https://huggingface.co/AdaptiveChunking/tok26s1_flex_prem_s2)
-**Author:** AdaptiveChunking  
-**Task:** general  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-12-08  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `dynamic-chunking`, `tokenization`, `hnet`, `byte-level`, `beetle-hnet`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: chunking.
-
----
-
-
-
-### [AdaptiveChunking/tok26s1_moe_ident_ratio_s1](https://huggingface.co/AdaptiveChunking/tok26s1_moe_ident_ratio_s1)
-**Author:** AdaptiveChunking  
-**Task:** general  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-12-08  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `dynamic-chunking`, `tokenization`, `hnet`, `byte-level`, `beetle-hnet`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: chunking.
-
----
-
-
-
-### [aliceumurphy/retrieval-warmup](https://huggingface.co/aliceumurphy/retrieval-warmup)
-**Author:** aliceumurphy  
-**Task:** general  
-**License:** `mit` ✅ commercial use allowed  
-**Published:** 2026-12-08  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `cnn_transformer`, `cnn-transformer`, `retrieval`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: retrieval. Capabilities: designed for RAG / retrieval use cases.
-
----
-
-
-
-### [AdaptiveChunking/tok26s1_flex_B_s2](https://huggingface.co/AdaptiveChunking/tok26s1_flex_B_s2)
-**Author:** AdaptiveChunking  
-**Task:** general  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-12-08  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `dynamic-chunking`, `tokenization`, `hnet`, `byte-level`, `beetle-hnet`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: chunking.
-
----
-
-
-
-### [AdaptiveChunking/tok26s1_moe_learned_parB_s1](https://huggingface.co/AdaptiveChunking/tok26s1_moe_learned_parB_s1)
-**Author:** AdaptiveChunking  
-**Task:** general  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-12-08  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `dynamic-chunking`, `tokenization`, `hnet`, `byte-level`, `beetle-hnet`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: chunking.
-
----
-
-
-
-### [SRABBIT777/SIGMA-RABBIT-ALPHA](https://huggingface.co/SRABBIT777/SIGMA-RABBIT-ALPHA)
-**Author:** SRABBIT777  
-**Task:** any to any  
 **License:** `other` ❓ license not confirmed  
 **Published:** 2026-12-08  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `space-bunny-alpha`, `minimax-m3.1-flash`, `llama.cpp`, `stealth-model`, `stealthmark`, `reasoning`, `multimodal`  
+**Tags:** `mlx`, `bert`, `sentence-embeddings`, `reranker`, `8-bit`  
 
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: long-context. Capabilities: multimodal / vision capability; available in quantized/offline-friendly formats.
+**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embeddings, embedding, reranker. Capabilities: cross-encoder reranker for improved retrieval quality.
 
 ---
 
 
 
-### [AdaptiveChunking/tok26s1_flex_A_s2](https://huggingface.co/AdaptiveChunking/tok26s1_flex_A_s2)
-**Author:** AdaptiveChunking  
-**Task:** general  
-**License:** `apache-2.0` ✅ commercial use allowed  
+### [XingZhou666/MyAwesomeTestRepo](https://huggingface.co/XingZhou666/MyAwesomeTestRepo)
+**Author:** XingZhou666  
+**Task:** feature extraction / embedding generation  
+**License:** `mit` ✅ commercial use allowed  
 **Published:** 2026-12-08  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `dynamic-chunking`, `tokenization`, `hnet`, `byte-level`, `beetle-hnet`  
+**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
 
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: chunking.
+**Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
+
+---
+
+
+
+### [Soulfate24/T-Decision-1-0.8B-Paretrix-GGUF](https://huggingface.co/Soulfate24/T-Decision-1-0.8B-Paretrix-GGUF)
+**Author:** Soulfate24  
+**Task:** image text to text  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Size:** ~8B (from model name)  
+**Published:** 2026-12-08  
+**Languages:** ru, en  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `gguf`, `decision-model`, `classification`, `reranking`, `system-one`, `multimodal`, `decision`, `calibration`  
+
+**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: reranking. Capabilities: multimodal / vision capability; available in quantized/offline-friendly formats; cross-encoder reranker for improved retrieval quality.
+
+---
+
+
+
+### [TaliesinEliana/MyAwesomeModel-TestRepo](https://huggingface.co/TaliesinEliana/MyAwesomeModel-TestRepo)
+**Author:** TaliesinEliana  
+**Task:** feature extraction / embedding generation  
+**License:** `mit` ✅ commercial use allowed  
+**Published:** 2026-12-08  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
+
+**Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
+
+---
+
+
+
+### [medalion-tech/pl-med-icd10-router](https://huggingface.co/medalion-tech/pl-med-icd10-router)
+**Author:** medalion-tech  
+**Task:** feature extraction / embedding generation  
+**License:** `cc-by-nc-4.0` ⚠️ non-commercial  
+**Published:** 2026-12-08  
+**Languages:** pl  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `sentence-transformers`, `onnx`, `modernbert`, `icd-10`, `clinical-coding`, `medical`, `polish`, `bi-encoder`  
+
+**Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction, tag match: embeddings, embedding, sentence-transformers, bi-encoder. Capabilities: available in quantized/offline-friendly formats; produces dense embeddings for semantic search.
 
 
 
@@ -282,4 +100,4 @@
 
 ---
 
-*Generated by [model-tracker](https://github.com/busebircan/model-tracker) · 2026-12-08 04:09 UTC*
+*Generated by [model-tracker](https://github.com/busebircan/model-tracker) · 2026-12-08 17:58 UTC*
