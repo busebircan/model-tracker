@@ -37760,6 +37760,101 @@
           ]
         }
       }
+    },
+    {
+      "run_at": "2026-12-08T19:14:03.221037+00:00",
+      "profiles": {
+        "agent_and_tool": {
+          "model_count": 85,
+          "top_tags": [
+            "region:us",
+            "conversational",
+            "safetensors",
+            "endpoints_compatible",
+            "text-generation",
+            "transformers",
+            "gguf",
+            "en",
+            "image-text-to-text",
+            "qwen4"
+          ]
+        },
+        "vision_and_edge": {
+          "model_count": 60,
+          "top_tags": [
+            "region:us",
+            "gguf",
+            "conversational",
+            "endpoints_compatible",
+            "safetensors",
+            "en",
+            "text-generation",
+            "transformers",
+            "qwen4",
+            "quantized"
+          ]
+        },
+        "ie_supply_chain": {
+          "model_count": 48,
+          "top_tags": [
+            "region:us",
+            "text-generation",
+            "conversational",
+            "safetensors",
+            "endpoints_compatible",
+            "transformers",
+            "en",
+            "gguf",
+            "baseline",
+            "evaluation"
+          ]
+        },
+        "rag_general": {
+          "model_count": 6,
+          "top_tags": [
+            "feature-extraction",
+            "endpoints_compatible",
+            "region:us",
+            "safetensors",
+            "bert",
+            "transformers",
+            "sentence-transformers",
+            "text-embeddings-inference",
+            "pytorch",
+            "xlm-roberta"
+          ]
+        },
+        "personal_research": {
+          "model_count": 57,
+          "top_tags": [
+            "region:us",
+            "text-generation",
+            "conversational",
+            "safetensors",
+            "transformers",
+            "endpoints_compatible",
+            "en",
+            "research",
+            "gguf",
+            "zh"
+          ]
+        },
+        "safety_security": {
+          "model_count": 72,
+          "top_tags": [
+            "region:us",
+            "endpoints_compatible",
+            "conversational",
+            "transformers",
+            "safetensors",
+            "text-generation",
+            "gguf",
+            "en",
+            "research",
+            "image-text-to-text"
+          ]
+        }
+      }
     }
   ]
 }
