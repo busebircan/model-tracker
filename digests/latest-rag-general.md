@@ -1,49 +1,77 @@
 # Model Tracker Digest — Retrieval & Embeddings
 
-**Date:** 2026-12-08  
-**Run timestamp:** 2026-12-08 17:58 UTC  
+**Date:** 2026-12-09  
+**Run timestamp:** 2026-12-09 03:35 UTC  
 **Profile:** Retrieval & Embeddings  
 **Description:** Embeddings, rerankers, long-context, chunking-friendly models for RAG pipelines  
 **License filter:** All licenses (no restriction)  
-**New models found:** 6
+**New models found:** 7
 
 ---
 
 
 
-### [theooododo/xlm_roberta_repair_ST_1_2](https://huggingface.co/theooododo/xlm_roberta_repair_ST_1_2)
-**Author:** theooododo  
-**Task:** sentence similarity and semantic search  
+### [david123TJP/MyAwesomeModel-TestRepo](https://huggingface.co/david123TJP/MyAwesomeModel-TestRepo)
+**Author:** david123TJP  
+**Task:** feature extraction / embedding generation  
+**License:** `mit` ✅ commercial use allowed  
+**Published:** 2026-12-09  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
+
+**Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
+
+---
+
+
+
+### [Winkell-scote/my-awesome-model-2](https://huggingface.co/Winkell-scote/my-awesome-model-2)
+**Author:** Winkell-scote  
+**Task:** feature extraction / embedding generation  
 **License:** `unspecified` ❓ license not confirmed  
-**Published:** 2026-12-08  
+**Published:** 2026-12-09  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `sentence-transformers`, `xlm-roberta`, `sentence-similarity`, `feature-extraction`, `dense`, `generated_from_trainer`, `dataset_size:576`, `loss:MultipleNegativesRankingLoss`  
+**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
 
-**Why relevant:** Matched for **Retrieval & Embeddings** via task match: sentence-similarity, tag match: embeddings, embedding, sentence-transformers. Capabilities: produces dense embeddings for semantic search.
+**Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
 
 ---
 
 
 
-### [thr10/antara-search-models](https://huggingface.co/thr10/antara-search-models)
-**Author:** thr10  
+### [agenticevaluation-toolathlon/MyAwesomeModel-TestRepo](https://huggingface.co/agenticevaluation-toolathlon/MyAwesomeModel-TestRepo)
+**Author:** agenticevaluation-toolathlon  
+**Task:** feature extraction / embedding generation  
+**License:** `mit` ✅ commercial use allowed  
+**Published:** 2026-12-09  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
+
+**Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
+
+---
+
+
+
+### [otion/bge-reranker-v2-ft](https://huggingface.co/otion/bge-reranker-v2-ft)
+**Author:** otion  
 **Task:** general  
-**License:** `other` ❓ license not confirmed  
-**Published:** 2026-12-08  
+**License:** `unspecified` ❓ license not confirmed  
+**Published:** 2026-12-09  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `mlx`, `bert`, `sentence-embeddings`, `reranker`, `8-bit`  
+**Tags:** `bge`  
 
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embeddings, embedding, reranker. Capabilities: cross-encoder reranker for improved retrieval quality.
+**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: reranker (name).
 
 ---
 
 
 
-### [XingZhou666/MyAwesomeTestRepo](https://huggingface.co/XingZhou666/MyAwesomeTestRepo)
-**Author:** XingZhou666  
+### [zyhovo/MyAwesomeModel-TestRepo](https://huggingface.co/zyhovo/MyAwesomeModel-TestRepo)
+**Author:** zyhovo  
 **Task:** feature extraction / embedding generation  
 **License:** `mit` ✅ commercial use allowed  
-**Published:** 2026-12-08  
+**Published:** 2026-12-09  
 **Popularity:** 0 downloads · 0 likes  
 **Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
 
@@ -53,46 +81,31 @@
 
 
 
-### [Soulfate24/T-Decision-1-0.8B-Paretrix-GGUF](https://huggingface.co/Soulfate24/T-Decision-1-0.8B-Paretrix-GGUF)
-**Author:** Soulfate24  
-**Task:** image text to text  
+### [ArvritaLabs/PragmaMT-4B-v0.1-GGUF](https://huggingface.co/ArvritaLabs/PragmaMT-4B-v0.1-GGUF)
+**Author:** ArvritaLabs  
+**Task:** translation  
 **License:** `apache-2.0` ✅ commercial use allowed  
-**Size:** ~8B (from model name)  
-**Published:** 2026-12-08  
-**Languages:** ru, en  
+**Published:** 2026-12-09  
+**Languages:** te, hi, ar, zh, fr  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `decision-model`, `classification`, `reranking`, `system-one`, `multimodal`, `decision`, `calibration`  
+**Tags:** `gguf`, `llama.cpp`, `code-mixed`, `romanized`, `tenglish`, `hinglish`, `telugu`, `translation`  
 
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: reranking. Capabilities: multimodal / vision capability; available in quantized/offline-friendly formats; cross-encoder reranker for improved retrieval quality.
+**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: rag (name). Capabilities: available in quantized/offline-friendly formats.
 
 ---
 
 
 
-### [TaliesinEliana/MyAwesomeModel-TestRepo](https://huggingface.co/TaliesinEliana/MyAwesomeModel-TestRepo)
-**Author:** TaliesinEliana  
-**Task:** feature extraction / embedding generation  
-**License:** `mit` ✅ commercial use allowed  
-**Published:** 2026-12-08  
+### [diarizeapp/ishiki-asr-1.0-spontaneous-onnx-qnn](https://huggingface.co/diarizeapp/ishiki-asr-1.0-spontaneous-onnx-qnn)
+**Author:** diarizeapp  
+**Task:** automatic speech recognition  
+**License:** `cc-by-4.0` ✅ commercial use allowed  
+**Published:** 2026-12-09  
+**Languages:** en  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
+**Tags:** `onnx`, `moss`, `asr`, `ishiki-asr`, `qwen3-asr`, `qnn`, `qualcomm`, `snapdragon-x-elite`  
 
-**Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
-
----
-
-
-
-### [medalion-tech/pl-med-icd10-router](https://huggingface.co/medalion-tech/pl-med-icd10-router)
-**Author:** medalion-tech  
-**Task:** feature extraction / embedding generation  
-**License:** `cc-by-nc-4.0` ⚠️ non-commercial  
-**Published:** 2026-12-08  
-**Languages:** pl  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `sentence-transformers`, `onnx`, `modernbert`, `icd-10`, `clinical-coding`, `medical`, `polish`, `bi-encoder`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction, tag match: embeddings, embedding, sentence-transformers, bi-encoder. Capabilities: available in quantized/offline-friendly formats; produces dense embeddings for semantic search.
+**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: rag. Capabilities: available in quantized/offline-friendly formats.
 
 
 
@@ -100,4 +113,4 @@
 
 ---
 
-*Generated by [model-tracker](https://github.com/busebircan/model-tracker) · 2026-12-08 17:58 UTC*
+*Generated by [model-tracker](https://github.com/busebircan/model-tracker) · 2026-12-09 03:35 UTC*
