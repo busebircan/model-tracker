@@ -1,141 +1,112 @@
 # Model Tracker Digest — Retrieval & Embeddings
 
-**Date:** 2026-12-09  
-**Run timestamp:** 2026-12-09 20:24 UTC  
+**Date:** 2026-12-10  
+**Run timestamp:** 2026-12-10 09:17 UTC  
 **Profile:** Retrieval & Embeddings  
 **Description:** Embeddings, rerankers, long-context, chunking-friendly models for RAG pipelines  
 **License filter:** All licenses (no restriction)  
-**New models found:** 9
+**New models found:** 7
 
 ---
 
 
 
-### [codingFriends/multilingual-e5-small-coreml](https://huggingface.co/codingFriends/multilingual-e5-small-coreml)
-**Author:** codingFriends  
-**Task:** general  
-**License:** `mit` ✅ commercial use allowed  
-**Published:** 2026-12-09  
-**Popularity:** 0 downloads · 1 likes  
-**Tags:** `coreml`, `sentence-embeddings`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embeddings, embedding.
-
----
-
-
-
-### [toolathlon-eval-05/MyAwesomeModel-TestRepo](https://huggingface.co/toolathlon-eval-05/MyAwesomeModel-TestRepo)
-**Author:** toolathlon-eval-05  
-**Task:** feature extraction / embedding generation  
-**License:** `mit` ✅ commercial use allowed  
-**Published:** 2026-12-09  
+### [RhizomeResearch/convnextv2-base-fcmae](https://huggingface.co/RhizomeResearch/convnextv2-base-fcmae)
+**Author:** RhizomeResearch  
+**Task:** image feature extraction / visual embeddings  
+**License:** `cc-by-nc-4.0` ⚠️ non-commercial  
+**Published:** 2026-12-10  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
+**Tags:** `meristax`, `jax`, `equinox`, `vision`, `convnextv2`, `timm`, `image-feature-extraction`  
 
-**Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
+**Why relevant:** Matched for **Retrieval & Embeddings** via task match: image-feature-extraction. Capabilities: multimodal / vision capability.
 
 ---
 
 
 
-### [MathildaAstrid/MyAwesomeModel-TestRepo](https://huggingface.co/MathildaAstrid/MyAwesomeModel-TestRepo)
-**Author:** MathildaAstrid  
-**Task:** feature extraction / embedding generation  
-**License:** `mit` ✅ commercial use allowed  
-**Published:** 2026-12-09  
+### [RhizomeResearch/convnextv2-atto-fcmae](https://huggingface.co/RhizomeResearch/convnextv2-atto-fcmae)
+**Author:** RhizomeResearch  
+**Task:** image feature extraction / visual embeddings  
+**License:** `cc-by-nc-4.0` ⚠️ non-commercial  
+**Published:** 2026-12-10  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
+**Tags:** `meristax`, `jax`, `equinox`, `vision`, `convnextv2`, `timm`, `image-feature-extraction`  
 
-**Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
-
----
-
-
-
-### [gyouk/Skywork-Reward-V2-Llama-3.1-8B-RubricHub-v2-dedup-writing-0.50ep](https://huggingface.co/gyouk/Skywork-Reward-V2-Llama-3.1-8B-RubricHub-v2-dedup-writing-0.50ep)
-**Author:** gyouk  
-**Task:** text classification  
-**License:** `unspecified` ❓ license not confirmed  
-**Size:** ~8B (from model name)  
-**Published:** 2026-12-09  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `llama`, `text-classification`, `reward-model`, `bradley-terry`, `rubrichub`, `writing`, `dataset:ChuGyouk/RubricHub-RM-Distill-v2-dedup`, `text-embeddings-inference`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embeddings, embedding.
+**Why relevant:** Matched for **Retrieval & Embeddings** via task match: image-feature-extraction. Capabilities: multimodal / vision capability.
 
 ---
 
 
 
-### [MckenzieAslan/MyAwesomeModel-TestRepo](https://huggingface.co/MckenzieAslan/MyAwesomeModel-TestRepo)
-**Author:** MckenzieAslan  
-**Task:** feature extraction / embedding generation  
-**License:** `mit` ✅ commercial use allowed  
-**Published:** 2026-12-09  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
-
----
-
-
-
-### [VioletteHunter/MyAwesomeModel-TestRepo](https://huggingface.co/VioletteHunter/MyAwesomeModel-TestRepo)
-**Author:** VioletteHunter  
-**Task:** feature extraction / embedding generation  
-**License:** `mit` ✅ commercial use allowed  
-**Published:** 2026-12-09  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
-
----
-
-
-
-### [Moinaknaskar/drunk-or-nah](https://huggingface.co/Moinaknaskar/drunk-or-nah)
-**Author:** Moinaknaskar  
-**Task:** text classification  
-**License:** `mit` ✅ commercial use allowed  
-**Published:** 2026-12-09  
+### [vy94/all-MiniLM-L6-v2](https://huggingface.co/vy94/all-MiniLM-L6-v2)
+**Author:** vy94  
+**Task:** sentence similarity and semantic search  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-12-10  
 **Languages:** en  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `onnx`, `fun`, `drunk-texting`, `emotion`, `text-classification`, `dataset:google-research-datasets/go_emotions`  
+**Tags:** `sentence-transformers`, `tf`, `rust`, `onnx`, `openvino`, `bert`, `feature-extraction`, `sentence-similarity`  
 
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: sentence-transformers. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [SirSHAmun5on12/theta-3B](https://huggingface.co/SirSHAmun5on12/theta-3B)
-**Author:** SirSHAmun5on12  
-**Task:** other  
-**License:** `mit` ✅ commercial use allowed  
-**Size:** ~3B (from model name)  
-**Published:** 2026-12-09  
-**Popularity:** 0 downloads · 1 likes  
-**Tags:** `theta`, `foundation-model`, `model-embedding`, `weight-space-learning`, `weight-space`, `weight-space-programming`, `weight-reconstruction`, `autoencoder`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embedding.
+**Why relevant:** Matched for **Retrieval & Embeddings** via task match: sentence-similarity, tag match: embeddings, embedding, sentence-transformers. Capabilities: available in quantized/offline-friendly formats; produces dense embeddings for semantic search.
 
 ---
 
 
 
-### [bartowski/FINAL-Bench_Darwin-35B-ZTC-ColdWeight-GGUF](https://huggingface.co/bartowski/FINAL-Bench_Darwin-35B-ZTC-ColdWeight-GGUF)
-**Author:** bartowski  
-**Task:** image text to text  
+### [UMCU/EuroBERT210_MultiClinSum2_embedder](https://huggingface.co/UMCU/EuroBERT210_MultiClinSum2_embedder)
+**Author:** UMCU  
+**Task:** general  
 **License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-12-09  
-**Languages:** en, ko  
+**Published:** 2026-12-10  
+**Languages:** en, es, fr, pt, it  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `darwin`, `darwin-family`, `ztc`, `zero-token-confidence`, `coldweight`, `final-bench`, `vidraft`  
+**Tags:** `sentence-transformers`, `healthcare`, `nlp`, `summarisation`, `es`, `fr`, `pt`, `it`  
 
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: retrieval, rag, long-context. Capabilities: available in quantized/offline-friendly formats; designed for RAG / retrieval use cases.
+**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: sentence-transformers.
+
+---
+
+
+
+### [Shanahancn/MyAwesomeModel-TestRepo](https://huggingface.co/Shanahancn/MyAwesomeModel-TestRepo)
+**Author:** Shanahancn  
+**Task:** feature extraction / embedding generation  
+**License:** `mit` ✅ commercial use allowed  
+**Published:** 2026-12-10  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
+
+**Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
+
+---
+
+
+
+### [mradermacher/Sage-Evolve-35B-GGUF](https://huggingface.co/mradermacher/Sage-Evolve-35B-GGUF)
+**Author:** mradermacher  
+**Task:** general  
+**License:** `mit` ✅ commercial use allowed  
+**Published:** 2026-12-10  
+**Languages:** en, zh  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `gguf`, `internlm`, `sage-evolve`, `self-improvement`, `post-training`, `mixture-of-experts`, `long-context`, `zh`  
+
+**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: long-context. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [sxrhl/reviewsense-distilbert-hotel-sentiment](https://huggingface.co/sxrhl/reviewsense-distilbert-hotel-sentiment)
+**Author:** sxrhl  
+**Task:** text classification  
+**License:** `unspecified` ❓ license not confirmed  
+**Published:** 2026-12-10  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `distilbert`, `text-classification`, `text-embeddings-inference`, `endpoints_compatible`  
+
+**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embeddings, embedding.
 
 
 
@@ -143,4 +114,4 @@
 
 ---
 
-*Generated by [model-tracker](https://github.com/busebircan/model-tracker) · 2026-12-09 20:24 UTC*
+*Generated by [model-tracker](https://github.com/busebircan/model-tracker) · 2026-12-10 09:17 UTC*
