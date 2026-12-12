@@ -36616,6 +36616,97 @@
           ]
         }
       }
+    },
+    {
+      "run_at": "2026-12-12T00:03:32.297065+00:00",
+      "profiles": {
+        "agent_and_tool": {
+          "model_count": 186,
+          "top_tags": [
+            "safetensors",
+            "region:us",
+            "text-generation",
+            "peft",
+            "science-of-rl-data",
+            "reinforcement-learning",
+            "en",
+            "transformers",
+            "conversational",
+            "lora"
+          ]
+        },
+        "vision_and_edge": {
+          "model_count": 35,
+          "top_tags": [
+            "safetensors",
+            "region:us",
+            "peft",
+            "text-generation",
+            "science-of-rl-data",
+            "reinforcement-learning",
+            "en",
+            "mlx",
+            "fun_asr_nano",
+            "fun-asr"
+          ]
+        },
+        "ie_supply_chain": {
+          "model_count": 185,
+          "top_tags": [
+            "safetensors",
+            "region:us",
+            "text-generation",
+            "peft",
+            "science-of-rl-data",
+            "reinforcement-learning",
+            "transformers",
+            "en",
+            "conversational",
+            "lora"
+          ]
+        },
+        "rag_general": {
+          "model_count": 11,
+          "top_tags": [
+            "peft",
+            "safetensors",
+            "science-of-rl-data",
+            "reinforcement-learning",
+            "text-generation",
+            "region:us"
+          ]
+        },
+        "personal_research": {
+          "model_count": 184,
+          "top_tags": [
+            "region:us",
+            "safetensors",
+            "text-generation",
+            "peft",
+            "science-of-rl-data",
+            "reinforcement-learning",
+            "conversational",
+            "en",
+            "lora",
+            "transformers"
+          ]
+        },
+        "safety_security": {
+          "model_count": 2,
+          "top_tags": [
+            "transformers",
+            "endpoints_compatible",
+            "region:us",
+            "safetensors",
+            "qwen3_5",
+            "image-text-to-text",
+            "spatial-reasoning",
+            "cocot",
+            "sft",
+            "dpo"
+          ]
+        }
+      }
     }
   ]
 }
