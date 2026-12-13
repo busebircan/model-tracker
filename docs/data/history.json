@@ -36137,6 +36137,101 @@
           ]
         }
       }
+    },
+    {
+      "run_at": "2026-12-13T22:28:38.641377+00:00",
+      "profiles": {
+        "agent_and_tool": {
+          "model_count": 81,
+          "top_tags": [
+            "region:us",
+            "safetensors",
+            "conversational",
+            "text-generation",
+            "transformers",
+            "en",
+            "endpoints_compatible",
+            "onnx",
+            "transformers.js",
+            "peft"
+          ]
+        },
+        "vision_and_edge": {
+          "model_count": 67,
+          "top_tags": [
+            "region:us",
+            "safetensors",
+            "onnx",
+            "conversational",
+            "text-generation",
+            "endpoints_compatible",
+            "transformers.js",
+            "marian",
+            "text2text-generation",
+            "opus-mt"
+          ]
+        },
+        "ie_supply_chain": {
+          "model_count": 42,
+          "top_tags": [
+            "safetensors",
+            "text-generation",
+            "region:us",
+            "conversational",
+            "transformers",
+            "en",
+            "endpoints_compatible",
+            "peft",
+            "qwen2",
+            "lora"
+          ]
+        },
+        "rag_general": {
+          "model_count": 4,
+          "top_tags": [
+            "region:us",
+            "safetensors",
+            "sentence-transformers",
+            "feature-extraction",
+            "sentence-similarity",
+            "text-embeddings-inference",
+            "endpoints_compatible",
+            "bert",
+            "en",
+            "gemma3_text"
+          ]
+        },
+        "personal_research": {
+          "model_count": 72,
+          "top_tags": [
+            "region:us",
+            "safetensors",
+            "text-generation",
+            "conversational",
+            "transformers",
+            "endpoints_compatible",
+            "en",
+            "transformers.js",
+            "onnx",
+            "marian"
+          ]
+        },
+        "safety_security": {
+          "model_count": 47,
+          "top_tags": [
+            "region:us",
+            "safetensors",
+            "endpoints_compatible",
+            "transformers",
+            "conversational",
+            "text-generation",
+            "en",
+            "gguf",
+            "text-generation-inference",
+            "unsloth"
+          ]
+        }
+      }
     }
   ]
 }
