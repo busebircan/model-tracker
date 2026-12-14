@@ -1,73 +1,117 @@
 # Model Tracker Digest — Retrieval & Embeddings
 
-**Date:** 2026-12-13  
-**Run timestamp:** 2026-12-13 21:11 UTC  
+**Date:** 2026-12-14  
+**Run timestamp:** 2026-12-14 13:31 UTC  
 **Profile:** Retrieval & Embeddings  
 **Description:** Embeddings, rerankers, long-context, chunking-friendly models for RAG pipelines  
 **License filter:** All licenses (no restriction)  
-**New models found:** 4
+**New models found:** 7
 
 ---
 
 
 
-### [zoarag/sickollie](https://huggingface.co/zoarag/sickollie)
-**Author:** zoarag  
-**Task:** general  
-**License:** `unspecified` ❓ license not confirmed  
-**Published:** 2026-12-13  
+### [ASDASD12321WSX/MyAwesomeModel-TestRepo](https://huggingface.co/ASDASD12321WSX/MyAwesomeModel-TestRepo)
+**Author:** ASDASD12321WSX  
+**Task:** feature extraction / embedding generation  
+**License:** `mit` ✅ commercial use allowed  
+**Published:** 2026-12-14  
 **Popularity:** 0 downloads · 0 likes  
+**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
 
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: rag (name).
+**Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
 
 ---
 
 
 
-### [adilsazeez/minilm-insuranceqa-policyqa](https://huggingface.co/adilsazeez/minilm-insuranceqa-policyqa)
-**Author:** adilsazeez  
+### [blmq/MyAwesomeModel-TestRepo](https://huggingface.co/blmq/MyAwesomeModel-TestRepo)
+**Author:** blmq  
+**Task:** feature extraction / embedding generation  
+**License:** `mit` ✅ commercial use allowed  
+**Published:** 2026-12-14  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
+
+**Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
+
+---
+
+
+
+### [Jaime333/miu-alma-embeddings-model](https://huggingface.co/Jaime333/miu-alma-embeddings-model)
+**Author:** Jaime333  
 **Task:** sentence similarity and semantic search  
 **License:** `unspecified` ❓ license not confirmed  
-**Published:** 2026-12-13  
+**Published:** 2026-12-14  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `sentence-transformers`, `bert`, `sentence-similarity`, `feature-extraction`, `dense`, `generated_from_trainer`, `dataset_size:1257`, `loss:TripletLoss`  
+
+**Why relevant:** Matched for **Retrieval & Embeddings** via task match: sentence-similarity, tag match: embeddings, embedding, sentence-transformers. Capabilities: produces dense embeddings for semantic search.
+
+---
+
+
+
+### [ai-mitra/intelligent-data-routing-engine](https://huggingface.co/ai-mitra/intelligent-data-routing-engine)
+**Author:** ai-mitra  
+**Task:** general  
+**License:** `mit` ✅ commercial use allowed  
+**Published:** 2026-12-14  
 **Languages:** en  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `sentence-transformers`, `bert`, `feature-extraction`, `sentence-similarity`, `text-embeddings-inference`, `endpoints_compatible`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via task match: sentence-similarity, tag match: embeddings, embedding, sentence-transformers. Capabilities: produces dense embeddings for semantic search.
-
----
-
-
-
-### [kag2236/embeddinggemma-300m-510k-v3](https://huggingface.co/kag2236/embeddinggemma-300m-510k-v3)
-**Author:** kag2236  
-**Task:** sentence similarity and semantic search  
-**License:** `unspecified` ❓ license not confirmed  
-**Published:** 2026-12-13  
-**Popularity:** 0 downloads · 1 likes  
-**Tags:** `sentence-transformers`, `gemma3_text`, `sentence-similarity`, `feature-extraction`, `dense`, `generated_from_trainer`, `dataset_size:47836`, `loss:CachedMultipleNegativesRankingLoss`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via task match: sentence-similarity, tag match: embeddings, embedding, sentence-transformers. Capabilities: produces dense embeddings for semantic search.
-
----
-
-
-
-### [vennyvirtuoso/fastcite-0.5b](https://huggingface.co/vennyvirtuoso/fastcite-0.5b)
-**Author:** vennyvirtuoso  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Size:** ~0.5B (from model name)  
-**Published:** 2026-12-13  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `peft`, `qwen2`, `rag`, `citation-grounding`, `hallucination-detection`, `fact-checking`, `agentic-ai`, `qwen2.5`  
+**Tags:** `idre-source-selector`, `data-routing`, `query-routing`, `rag`, `source-selection`, `experimental`  
 
 **Why relevant:** Matched for **Retrieval & Embeddings** via tag match: rag. Capabilities: designed for RAG / retrieval use cases.
 
+---
+
+
+
+### [Pl2f/ipip-big-five-item-classifier](https://huggingface.co/Pl2f/ipip-big-five-item-classifier)
+**Author:** Pl2f  
+**Task:** text classification  
+**License:** `mit` ✅ commercial use allowed  
+**Published:** 2026-12-14  
+**Languages:** en  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `roberta`, `text-classification`, `psychometrics`, `personality`, `big-five`, `content-validity`, `ipip`, `text-embeddings-inference`  
+
+**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embeddings, embedding.
+
+---
+
+
+
+### [hungdang1610/Eliana-ASR-2.0-vi](https://huggingface.co/hungdang1610/Eliana-ASR-2.0-vi)
+**Author:** hungdang1610  
+**Task:** automatic speech recognition  
+**License:** `cc-by-nc-sa-4.0` ⚠️ non-commercial  
+**Published:** 2026-12-14  
+**Languages:** vi  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `eliana-asr`, `asr`, `speech`, `streaming`, `ctc`, `vietnamese`, `automatic-speech-recognition`, `vi`  
+
+**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embedding.
+
+---
+
+
+
+### [AdaptiveChunking/beetle-hnet125m-monolingual-fineweb-2b-hin-a-s1](https://huggingface.co/AdaptiveChunking/beetle-hnet125m-monolingual-fineweb-2b-hin-a-s1)
+**Author:** AdaptiveChunking  
+**Task:** general  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-12-14  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `dynamic-chunking`, `tokenization`, `hnet`, `byte-level`, `beetle-hnet`  
+
+**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: chunking.
+
 
 
 
 
 ---
 
-*Generated by [model-tracker](https://github.com/busebircan/model-tracker) · 2026-12-13 21:11 UTC*
+*Generated by [model-tracker](https://github.com/busebircan/model-tracker) · 2026-12-14 13:31 UTC*
