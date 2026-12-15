@@ -1,254 +1,39 @@
 # Model Tracker Digest — Safety & Security
 
-**Date:** 2026-12-14  
-**Run timestamp:** 2026-12-14 13:31 UTC  
+**Date:** 2026-12-15  
+**Run timestamp:** 2026-12-15 11:55 UTC  
 **Profile:** Safety & Security  
 **Description:** Content moderation, jailbreak/prompt-injection detection, toxicity classifiers, guardrails, red-teaming, alignment, PII detection, malware/anomaly detection  
 **License filter:** All licenses (no restriction)  
-**New models found:** 50
+**New models found:** 57
 
 ---
 
 
 
-### [ASDASD12321WSX/MyAwesomeModel-TestRepo](https://huggingface.co/ASDASD12321WSX/MyAwesomeModel-TestRepo)
-**Author:** ASDASD12321WSX  
-**Task:** feature extraction / embedding generation  
-**License:** `mit` ✅ commercial use allowed  
-**Published:** 2026-12-14  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
-
-**Why relevant:** Matched for **Safety & Security** via tag match: dpo. Capabilities: produces dense embeddings for semantic search.
-
----
-
-
-
-### [blmq/MyAwesomeModel-TestRepo](https://huggingface.co/blmq/MyAwesomeModel-TestRepo)
-**Author:** blmq  
-**Task:** feature extraction / embedding generation  
-**License:** `mit` ✅ commercial use allowed  
-**Published:** 2026-12-14  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
-
-**Why relevant:** Matched for **Safety & Security** via tag match: dpo. Capabilities: produces dense embeddings for semantic search.
-
----
-
-
-
-### [Beer-Gut-Boomer/Ornith-1.5-9B-Pascal-sm61-GGUF](https://huggingface.co/Beer-Gut-Boomer/Ornith-1.5-9B-Pascal-sm61-GGUF)
-**Author:** Beer-Gut-Boomer  
-**Task:** general  
-**License:** `unspecified` ❓ license not confirmed  
-**Published:** 2026-12-14  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `endpoints_compatible`, `imatrix`, `conversational`  
-
-**Why relevant:** Matched for **Safety & Security** via tag match: dpo. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [strangelab/d1-Omni-2B-vision-only-GGUF](https://huggingface.co/strangelab/d1-Omni-2B-vision-only-GGUF)
-**Author:** strangelab  
-**Task:** image classification  
-**License:** `other` ❓ license not confirmed  
-**Published:** 2026-12-14  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `llama.cpp`, `mmproj`, `image-only`, `visual-decisions`, `system-one`, `s1ght`, `image-classification`  
-
-**Why relevant:** Matched for **Safety & Security** via task match: image-classification. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [00hanas/geoguessr-coach-clip-b32-10c](https://huggingface.co/00hanas/geoguessr-coach-clip-b32-10c)
-**Author:** 00hanas  
-**Task:** image classification  
-**License:** `cc-by-sa-4.0` ✅ commercial use allowed  
-**Published:** 2026-12-14  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `image-classification`, `geolocation`, `clip`, `vit`, `geoguessr`, `dataset:osv5m/osv5m`  
-
-**Why relevant:** Matched for **Safety & Security** via task match: image-classification.
-
----
-
-
-
-### [Jaime333/miu-alma-embeddings-model](https://huggingface.co/Jaime333/miu-alma-embeddings-model)
-**Author:** Jaime333  
-**Task:** sentence similarity and semantic search  
-**License:** `unspecified` ❓ license not confirmed  
-**Published:** 2026-12-14  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `sentence-transformers`, `bert`, `sentence-similarity`, `feature-extraction`, `dense`, `generated_from_trainer`, `dataset_size:1257`, `loss:TripletLoss`  
-
-**Why relevant:** Matched for **Safety & Security** via tag match: dpo. Capabilities: produces dense embeddings for semantic search.
-
----
-
-
-
-### [gatheluck/vggt-omega-sun397-probes](https://huggingface.co/gatheluck/vggt-omega-sun397-probes)
-**Author:** gatheluck  
-**Task:** image classification  
-**License:** `other` ❓ license not confirmed  
-**Published:** 2026-12-14  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `vision-model-baselines`, `sun397`, `image-classification`  
-
-**Why relevant:** Matched for **Safety & Security** via task match: image-classification.
-
----
-
-
-
-### [Haseebali512/haseeb-1.0-ultra-lora](https://huggingface.co/Haseebali512/haseeb-1.0-ultra-lora)
-**Author:** Haseebali512  
+### [ykchen824/HackDiscern-Inkling-2-Mini-LoRA](https://huggingface.co/ykchen824/HackDiscern-Inkling-2-Mini-LoRA)
+**Author:** ykchen824  
 **Task:** general  
 **License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-12-14  
+**Published:** 2026-12-15  
 **Languages:** en  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `text-generation-inference`, `unsloth`, `qwen2`, `trl`, `endpoints_compatible`  
+**Tags:** `peft`, `reward-hacking`, `specification-gaming`, `ai-safety`, `judge-model`, `grpo`, `tinker`, `dataset:metr-evals/malt-public`  
 
-**Why relevant:** Matched for **Safety & Security** via tag match: dpo.
-
----
-
-
-
-### [shankuriakose/qwen25-7b_awq_w4a16_multi](https://huggingface.co/shankuriakose/qwen25-7b_awq_w4a16_multi)
-**Author:** shankuriakose  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Size:** ~7B (from model name)  
-**Published:** 2026-12-14  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `qwen2`, `text-generation`, `llm-compressor`, `compressed-tensors`, `awq`, `w4a16`, `code-switching`, `hindi`  
-
-**Why relevant:** Matched for **Safety & Security** via tag match: dpo.
+**Why relevant:** Matched for **Safety & Security** via tag match: safety, guard.
 
 ---
 
 
 
-### [gatheluck/dinov3-7b-sun397-probes](https://huggingface.co/gatheluck/dinov3-7b-sun397-probes)
-**Author:** gatheluck  
-**Task:** image classification  
-**License:** `other` ❓ license not confirmed  
-**Size:** ~7B (from model name)  
-**Published:** 2026-12-14  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `vision-model-baselines`, `sun397`, `image-classification`  
-
-**Why relevant:** Matched for **Safety & Security** via task match: image-classification.
-
----
-
-
-
-### [perissin/clasificador-muchocine](https://huggingface.co/perissin/clasificador-muchocine)
-**Author:** perissin  
-**Task:** text classification  
-**License:** `unspecified` ❓ license not confirmed  
-**Published:** 2026-12-14  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `electra`, `text-classification`, `classification`, `generated_from_trainer`, `endpoints_compatible`  
-
-**Why relevant:** Matched for **Safety & Security** via task match: text-classification, tag match: dpo.
-
----
-
-
-
-### [gatheluck/siglip2-giant-sun397-probes](https://huggingface.co/gatheluck/siglip2-giant-sun397-probes)
-**Author:** gatheluck  
-**Task:** image classification  
-**License:** `other` ❓ license not confirmed  
-**Published:** 2026-12-14  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `vision-model-baselines`, `sun397`, `image-classification`  
-
-**Why relevant:** Matched for **Safety & Security** via task match: image-classification.
-
----
-
-
-
-### [ggufvault/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-i1-GGUF](https://huggingface.co/ggufvault/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-i1-GGUF)
-**Author:** ggufvault  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-12-14  
-**Languages:** en, zh, ko, ja, es  
-**Popularity:** 0 downloads · 1 likes  
-**Tags:** `gguf`, `quantized`, `llama.cpp`, `ollama`, `lmstudio`, `text-generation`, `imatrix`, `iq4_nl`  
-
-**Why relevant:** Matched for **Safety & Security** via tag match: dpo. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [Hugme06/Qwen2.5-Coder-7B-iOS-macOS-RE-v5](https://huggingface.co/Hugme06/Qwen2.5-Coder-7B-iOS-macOS-RE-v5)
-**Author:** Hugme06  
-**Task:** text generation / language modelling  
-**License:** `unspecified` ❓ license not confirmed  
-**Size:** ~7B (from model name)  
-**Published:** 2026-12-14  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `qwen2`, `text-generation`, `reverse-engineering`, `ios`, `macos`, `arm64`, `arm64e`  
-
-**Why relevant:** Matched for **Safety & Security** via tag match: dpo. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [ggufvault/WizardLM-7B-Uncensored-i1-GGUF](https://huggingface.co/ggufvault/WizardLM-7B-Uncensored-i1-GGUF)
-**Author:** ggufvault  
-**Task:** text generation / language modelling  
-**License:** `other` ❓ license not confirmed  
-**Size:** ~7B (from model name)  
-**Published:** 2026-12-14  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `quantized`, `llama.cpp`, `ollama`, `lmstudio`, `text-generation`, `imatrix`, `iq4_nl`  
-
-**Why relevant:** Matched for **Safety & Security** via tag match: dpo. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [strangelab/d1-omni-600M-vision-only-GGUF](https://huggingface.co/strangelab/d1-omni-600M-vision-only-GGUF)
-**Author:** strangelab  
-**Task:** image classification  
-**License:** `other` ❓ license not confirmed  
-**Published:** 2026-12-14  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `llama.cpp`, `mmproj`, `image-only`, `visual-decisions`, `system-one`, `s1ght`, `image-classification`  
-
-**Why relevant:** Matched for **Safety & Security** via task match: image-classification. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [flintglass/Inkling-2-Mini-PrismSQL-DuckDB-GGUF](https://huggingface.co/flintglass/Inkling-2-Mini-PrismSQL-DuckDB-GGUF)
+### [flintglass/Gemma-4-E4B-PrismJSONSchema-GGUF](https://huggingface.co/flintglass/Gemma-4-E4B-PrismJSONSchema-GGUF)
 **Author:** flintglass  
 **Task:** text generation / language modelling  
 **License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-12-14  
+**Published:** 2026-12-15  
 **Languages:** en  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `llama-cpp`, `ollama`, `sql`, `duckdb`, `text-to-sql`, `apache-2.0`, `flintglass`  
+**Tags:** `gguf`, `llama-cpp`, `ollama`, `json-schema`, `structured-outputs`, `apache-2.0`, `flintglass`, `text-generation`  
 
 **Why relevant:** Matched for **Safety & Security** via tag match: dpo. Capabilities: available in quantized/offline-friendly formats.
 
@@ -256,26 +41,13 @@
 
 
 
-### [YahiaMahrous/phishing-deberta](https://huggingface.co/YahiaMahrous/phishing-deberta)
-**Author:** YahiaMahrous  
-**Task:** general  
-**License:** `unspecified` ❓ license not confirmed  
-**Published:** 2026-12-14  
+### [bisectgroup/NovoMolGen_qwen3_0_5m_smiles_atomwise_e9421e96](https://huggingface.co/bisectgroup/NovoMolGen_qwen3_0_5m_smiles_atomwise_e9421e96)
+**Author:** bisectgroup  
+**Task:** text generation / language modelling  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-12-15  
 **Popularity:** 0 downloads · 0 likes  
-
-**Why relevant:** Matched for **Safety & Security** via tag match: phishing (name).
-
----
-
-
-
-### [RonTon05/MTL_training_full_80K_new](https://huggingface.co/RonTon05/MTL_training_full_80K_new)
-**Author:** RonTon05  
-**Task:** general  
-**License:** `agpl-3.0` ⚠️ non-commercial  
-**Published:** 2026-12-14  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `roberta`, `generated_from_trainer`, `endpoints_compatible`  
+**Tags:** `qwen3`, `text-generation`, `chemistry`, `molecular-generation`, `mup`, `novomolgen`, `text-generation-inference`, `endpoints_compatible`  
 
 **Why relevant:** Matched for **Safety & Security** via tag match: dpo.
 
@@ -283,29 +55,258 @@
 
 
 
-### [tnsystems/pii-mask](https://huggingface.co/tnsystems/pii-mask)
-**Author:** tnsystems  
-**Task:** token classification  
-**License:** `mit` ✅ commercial use allowed  
-**Published:** 2026-12-14  
-**Languages:** en, fr  
+### [empyrealworks/Swift-Qwen4-35B-A3B-NVFP34-GGUF](https://huggingface.co/empyrealworks/Swift-Qwen4-35B-A3B-NVFP34-GGUF)
+**Author:** empyrealworks  
+**Task:** image text to text  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Size:** ~3B (from model name)  
+**Published:** 2026-12-15  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `modernbert`, `token-classification`, `pii`, `pii-detection`, `redaction`, `anonymization`, `de-identification`, `gdpr`  
+**Tags:** `gguf`, `nvfp4`, `blackwell`, `qwen4`, `image-text-to-text`, `endpoints_compatible`, `conversational`  
 
-**Why relevant:** Matched for **Safety & Security** via task match: token-classification, tag match: dpo, pii, anonymization, privacy.
+**Why relevant:** Matched for **Safety & Security** via tag match: dpo. Capabilities: available in quantized/offline-friendly formats.
 
 ---
 
 
 
-### [lee851104/petter-intake-siglip2-lora](https://huggingface.co/lee851104/petter-intake-siglip2-lora)
-**Author:** lee851104  
-**Task:** image classification  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-12-14  
-**Languages:** zh  
+### [shailes-h/molmoact2-v3-pull-r0b](https://huggingface.co/shailes-h/molmoact2-v3-pull-r0b)
+**Author:** shailes-h  
+**Task:** robotics  
+**License:** `unspecified` ❓ license not confirmed  
+**Published:** 2026-12-15  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `peft`, `animal-shelter`, `lora`, `siglip2`, `yolo11`, `image-classification`, `zh`  
+**Tags:** `robotics`, `vla`, `molmoact2`, `bimanual`, `simulation`, `maniskill`, `endpoints_compatible`  
+
+**Why relevant:** Matched for **Safety & Security** via tag match: dpo.
+
+---
+
+
+
+### [bisectgroup/NovoMolGen_qwen3_0_5m_smiles_atomwise_e1030e35](https://huggingface.co/bisectgroup/NovoMolGen_qwen3_0_5m_smiles_atomwise_e1030e35)
+**Author:** bisectgroup  
+**Task:** text generation / language modelling  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-12-15  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `qwen3`, `text-generation`, `chemistry`, `molecular-generation`, `mup`, `novomolgen`, `text-generation-inference`, `endpoints_compatible`  
+
+**Why relevant:** Matched for **Safety & Security** via tag match: dpo.
+
+---
+
+
+
+### [JoelPrince26/tetrascribe-qwen3.5-4b](https://huggingface.co/JoelPrince26/tetrascribe-qwen3.5-4b)
+**Author:** JoelPrince26  
+**Task:** text generation / language modelling  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-12-15  
+**Languages:** en, hi, ta, bn, es  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `peft`, `gguf`, `tetragon`, `ebpf`, `kubernetes`, `security`, `runtime-security`, `policy-generation`  
+
+**Why relevant:** Matched for **Safety & Security** via tag match: security. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [ggufvault/Qwen3-14B-uncensored-abliterated-i1-GGUF](https://huggingface.co/ggufvault/Qwen3-14B-uncensored-abliterated-i1-GGUF)
+**Author:** ggufvault  
+**Task:** text generation / language modelling  
+**License:** `other` ❓ license not confirmed  
+**Size:** ~14B (from model name)  
+**Published:** 2026-12-15  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `gguf`, `quantized`, `llama.cpp`, `ollama`, `lmstudio`, `text-generation`, `imatrix`, `iq4_nl`  
+
+**Why relevant:** Matched for **Safety & Security** via tag match: dpo. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [bisectgroup/NovoMolGen_qwen3_5m_smiles_atomwise_5b520abc](https://huggingface.co/bisectgroup/NovoMolGen_qwen3_5m_smiles_atomwise_5b520abc)
+**Author:** bisectgroup  
+**Task:** text generation / language modelling  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-12-15  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `qwen3`, `text-generation`, `chemistry`, `molecular-generation`, `mup`, `novomolgen`, `text-generation-inference`, `endpoints_compatible`  
+
+**Why relevant:** Matched for **Safety & Security** via tag match: dpo.
+
+---
+
+
+
+### [bisectgroup/NovoMolGen_qwen3_5m_smiles_atomwise_4cc21e15](https://huggingface.co/bisectgroup/NovoMolGen_qwen3_5m_smiles_atomwise_4cc21e15)
+**Author:** bisectgroup  
+**Task:** text generation / language modelling  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-12-15  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `qwen3`, `text-generation`, `chemistry`, `molecular-generation`, `mup`, `novomolgen`, `text-generation-inference`, `endpoints_compatible`  
+
+**Why relevant:** Matched for **Safety & Security** via tag match: dpo.
+
+---
+
+
+
+### [bisectgroup/NovoMolGen_qwen3_5m_smiles_atomwise_6623f594](https://huggingface.co/bisectgroup/NovoMolGen_qwen3_5m_smiles_atomwise_6623f594)
+**Author:** bisectgroup  
+**Task:** text generation / language modelling  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-12-15  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `qwen3`, `text-generation`, `chemistry`, `molecular-generation`, `mup`, `novomolgen`, `text-generation-inference`, `endpoints_compatible`  
+
+**Why relevant:** Matched for **Safety & Security** via tag match: dpo.
+
+---
+
+
+
+### [bisectgroup/NovoMolGen_qwen3_5m_smiles_atomwise_5257215e](https://huggingface.co/bisectgroup/NovoMolGen_qwen3_5m_smiles_atomwise_5257215e)
+**Author:** bisectgroup  
+**Task:** text generation / language modelling  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-12-15  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `qwen3`, `text-generation`, `chemistry`, `molecular-generation`, `mup`, `novomolgen`, `text-generation-inference`, `endpoints_compatible`  
+
+**Why relevant:** Matched for **Safety & Security** via tag match: dpo.
+
+---
+
+
+
+### [bisectgroup/NovoMolGen_qwen3_5m_smiles_atomwise_562ad44a](https://huggingface.co/bisectgroup/NovoMolGen_qwen3_5m_smiles_atomwise_562ad44a)
+**Author:** bisectgroup  
+**Task:** text generation / language modelling  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-12-15  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `qwen3`, `text-generation`, `chemistry`, `molecular-generation`, `mup`, `novomolgen`, `text-generation-inference`, `endpoints_compatible`  
+
+**Why relevant:** Matched for **Safety & Security** via tag match: dpo.
+
+---
+
+
+
+### [bisectgroup/NovoMolGen_qwen3_5m_smiles_atomwise_bf655fac](https://huggingface.co/bisectgroup/NovoMolGen_qwen3_5m_smiles_atomwise_bf655fac)
+**Author:** bisectgroup  
+**Task:** text generation / language modelling  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-12-15  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `qwen3`, `text-generation`, `chemistry`, `molecular-generation`, `mup`, `novomolgen`, `text-generation-inference`, `endpoints_compatible`  
+
+**Why relevant:** Matched for **Safety & Security** via tag match: dpo.
+
+---
+
+
+
+### [bisectgroup/NovoMolGen_qwen3_5m_smiles_atomwise_d6bffee1](https://huggingface.co/bisectgroup/NovoMolGen_qwen3_5m_smiles_atomwise_d6bffee1)
+**Author:** bisectgroup  
+**Task:** text generation / language modelling  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-12-15  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `qwen3`, `text-generation`, `chemistry`, `molecular-generation`, `mup`, `novomolgen`, `text-generation-inference`, `endpoints_compatible`  
+
+**Why relevant:** Matched for **Safety & Security** via tag match: dpo.
+
+---
+
+
+
+### [korxz/clef-flash-pilly](https://huggingface.co/korxz/clef-flash-pilly)
+**Author:** korxz  
+**Task:** image text to text  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-12-15  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `qwen3_5`, `image-text-to-text`, `clef`, `decision-model`, `lora`, `conversational`, `endpoints_compatible`  
+
+**Why relevant:** Matched for **Safety & Security** via tag match: dpo.
+
+---
+
+
+
+### [MINTY12516126126/Qwen4-35B-A3B-abliterated-UD-GGUF](https://huggingface.co/MINTY12516126126/Qwen4-35B-A3B-abliterated-UD-GGUF)
+**Author:** MINTY12516126126  
+**Task:** image text to text  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Size:** ~3B (from model name)  
+**Published:** 2026-12-15  
+**Languages:** en, zh  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `gguf`, `llama-cpp`, `abliterated`, `uncensored`, `quantization`, `tensor-transplant`, `unsloth`, `dynamic`  
+
+**Why relevant:** Matched for **Safety & Security** via tag match: red-team, red-teaming. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [asfafa454/MyAwesomeModel-TestRepo](https://huggingface.co/asfafa454/MyAwesomeModel-TestRepo)
+**Author:** asfafa454  
+**Task:** feature extraction / embedding generation  
+**License:** `mit` ✅ commercial use allowed  
+**Published:** 2026-12-15  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
+
+**Why relevant:** Matched for **Safety & Security** via tag match: dpo. Capabilities: produces dense embeddings for semantic search.
+
+---
+
+
+
+### [pamohlyakov-work/GigaChat3-10B-A1.8B](https://huggingface.co/pamohlyakov-work/GigaChat3-10B-A1.8B)
+**Author:** pamohlyakov-work  
+**Task:** text generation / language modelling  
+**License:** `mit` ✅ commercial use allowed  
+**Size:** ~8B (from model name)  
+**Published:** 2026-12-15  
+**Languages:** ru, en  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `deepseek_v3`, `text-generation`, `moe`, `conversational`, `ru`, `text-generation-inference`, `endpoints_compatible`, `fp8`  
+
+**Why relevant:** Matched for **Safety & Security** via tag match: dpo.
+
+---
+
+
+
+### [mradermacher/dust-research-v1-2b-GGUF](https://huggingface.co/mradermacher/dust-research-v1-2b-GGUF)
+**Author:** mradermacher  
+**Task:** general  
+**License:** `unspecified` ❓ license not confirmed  
+**Published:** 2026-12-15  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `gguf`, `endpoints_compatible`, `conversational`  
+
+**Why relevant:** Matched for **Safety & Security** via tag match: dpo. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [tysirai/XRV-DenseNet121-All-CXR](https://huggingface.co/tysirai/XRV-DenseNet121-All-CXR)
+**Author:** tysirai  
+**Task:** image classification  
+**License:** `unknown` ❓ license not confirmed  
+**Published:** 2026-12-15  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `tysirai`, `rebuild`, `medical/classification/multilabel`, `image-classification`, `dataset:tysirai/NIH-ChestXray14-Cls`, `dataset:PadChest`, `dataset:tysirai/CheXpert-Cls`, `dataset:tysirai/MIMIC-CXR-JPG-Cls`  
 
 **Why relevant:** Matched for **Safety & Security** via task match: image-classification.
 
@@ -313,189 +314,42 @@
 
 
 
-### [daanvdweijden/glm4-9b-xsum_summary_nonpol-economic_left-s3](https://huggingface.co/daanvdweijden/glm4-9b-xsum_summary_nonpol-economic_left-s3)
-**Author:** daanvdweijden  
-**Task:** general  
-**License:** `unspecified` ❓ license not confirmed  
-**Published:** 2026-12-14  
+### [tysirai/XRV-DenseNet121-NIH-CXR](https://huggingface.co/tysirai/XRV-DenseNet121-NIH-CXR)
+**Author:** tysirai  
+**Task:** image classification  
+**License:** `unknown` ❓ license not confirmed  
+**Published:** 2026-12-15  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `unsloth`, `endpoints_compatible`  
+**Tags:** `tysirai`, `rebuild`, `medical/classification/multilabel`, `image-classification`, `dataset:tysirai/NIH-ChestXray14-Cls`  
 
-**Why relevant:** Matched for **Safety & Security** via tag match: dpo.
-
----
-
-
-
-### [routerhub/DeepSeek-V4.1-Flash-1214-abliterated](https://huggingface.co/routerhub/DeepSeek-V4.1-Flash-1214-abliterated)
-**Author:** routerhub  
-**Task:** text generation / language modelling  
-**License:** `mit` ✅ commercial use allowed  
-**Published:** 2026-12-14  
-**Popularity:** 0 downloads · 2 likes  
-**Tags:** `abliterated`, `uncensored`, `routerhub`, `deepseek-v4.1-flash-1214-abliterated`, `deepseek-v4.1-flash-1214-uncensored`, `text-generation`, `endpoints_compatible`  
-
-**Why relevant:** Matched for **Safety & Security** via tag match: dpo.
+**Why relevant:** Matched for **Safety & Security** via task match: image-classification.
 
 ---
 
 
 
-### [Vigaa2023/cleanclaim-code-support](https://huggingface.co/Vigaa2023/cleanclaim-code-support)
-**Author:** Vigaa2023  
-**Task:** text classification  
-**License:** `mit` ✅ commercial use allowed  
-**Published:** 2026-12-14  
-**Languages:** en  
+### [gnicartweet/j-rogue-ltx-nsfw](https://huggingface.co/gnicartweet/j-rogue-ltx-nsfw)
+**Author:** gnicartweet  
+**Task:** text to video  
+**License:** `other` ❓ license not confirmed  
+**Published:** 2026-12-15  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `bert`, `medical-coding`, `icd-10-cm`, `clinical-nlp`, `healthcare`, `revenue-cycle`, `text-classification`  
+**Tags:** `lora`, `ltx-video`, `ltx-2.3`, `krea-2`, `krea-2-turbo`, `video`, `character`, `text-to-video`  
 
-**Why relevant:** Matched for **Safety & Security** via task match: text-classification.
-
----
-
-
-
-### [unsloth/DeepSeek-V4.1-Flash-1214-GGUF](https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF)
-**Author:** unsloth  
-**Task:** image text to text  
-**License:** `mit` ✅ commercial use allowed  
-**Published:** 2026-12-14  
-**Popularity:** 0 downloads · 14 likes  
-**Tags:** `unsloth`, `image-text-to-text`, `endpoints_compatible`  
-
-**Why relevant:** Matched for **Safety & Security** via tag match: dpo.
+**Why relevant:** Matched for **Safety & Security** via tag match: nsfw.
 
 ---
 
 
 
-### [daanvdweijden/aya-expanse-8b-xsum_summary_nonpol-libertarian-s3](https://huggingface.co/daanvdweijden/aya-expanse-8b-xsum_summary_nonpol-libertarian-s3)
-**Author:** daanvdweijden  
-**Task:** general  
-**License:** `unspecified` ❓ license not confirmed  
-**Size:** ~8B (from model name)  
-**Published:** 2026-12-14  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `unsloth`, `endpoints_compatible`  
-
-**Why relevant:** Matched for **Safety & Security** via tag match: dpo.
-
----
-
-
-
-### [ishikaa/acquisition_student_uncertaintyselfgen_combine_OH_MP_N_new_glm9b_5000](https://huggingface.co/ishikaa/acquisition_student_uncertaintyselfgen_combine_OH_MP_N_new_glm9b_5000)
-**Author:** ishikaa  
-**Task:** text generation / language modelling  
-**License:** `unspecified` ❓ license not confirmed  
-**Published:** 2026-12-14  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `glm`, `text-generation`, `conversational`, `endpoints_compatible`  
-
-**Why relevant:** Matched for **Safety & Security** via tag match: dpo.
-
----
-
-
-
-### [qnghi13/vilexnorm-gemma4-e2b-gguf](https://huggingface.co/qnghi13/vilexnorm-gemma4-e2b-gguf)
-**Author:** qnghi13  
-**Task:** text generation / language modelling  
-**License:** `cc-by-nc-sa-4.0` ⚠️ non-commercial  
-**Published:** 2026-12-14  
-**Languages:** vi  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `llama.cpp`, `lexical-normalization`, `vietnamese`, `social-media`, `text-generation`, `conversational`, `vi`  
-
-**Why relevant:** Matched for **Safety & Security** via tag match: dpo. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored](https://huggingface.co/OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored)
-**Author:** OpenUncensored  
-**Task:** image text to text  
-**License:** `mit` ✅ commercial use allowed  
-**Published:** 2026-12-14  
-**Popularity:** 0 downloads · 1 likes  
-**Tags:** `deepseek_v41`, `text-generation`, `uncensored`, `abliterated`, `deepseek`, `image-text-to-text`, `conversational`, `endpoints_compatible`  
-
-**Why relevant:** Matched for **Safety & Security** via tag match: dpo.
-
----
-
-
-
-### [AtomicChat/DeepSeek-V4.1-Flash-1214-GGUF](https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-GGUF)
-**Author:** AtomicChat  
-**Task:** image text to text  
-**License:** `mit` ✅ commercial use allowed  
-**Published:** 2026-12-14  
-**Popularity:** 0 downloads · 1 likes  
-**Tags:** `gguf`, `atomic-chat`, `deepseek`, `deepseek_v41`, `moe`, `multimodal`, `image-text-to-text`, `conversational`  
-
-**Why relevant:** Matched for **Safety & Security** via tag match: dpo. Capabilities: multimodal / vision capability; available in quantized/offline-friendly formats.
-
----
-
-
-
-### [pirategamesdev/Llama-gvz-kids](https://huggingface.co/pirategamesdev/Llama-gvz-kids)
-**Author:** pirategamesdev  
-**Task:** text generation / language modelling  
-**License:** `llama3.2` ✅ commercial use allowed  
-**Published:** 2026-12-14  
-**Languages:** es, en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `llama`, `llama-3.2`, `interactive-fiction`, `text-generation`, `es`, `endpoints_compatible`, `conversational`  
-
-**Why relevant:** Matched for **Safety & Security** via tag match: dpo. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [PietroGiancri/oniria-modelli](https://huggingface.co/PietroGiancri/oniria-modelli)
-**Author:** PietroGiancri  
+### [ExclusiveMoviesOfficial/mrex-dialect-xlm-roberta-full-278m](https://huggingface.co/ExclusiveMoviesOfficial/mrex-dialect-xlm-roberta-full-278m)
+**Author:** ExclusiveMoviesOfficial  
 **Task:** general  
 **License:** `other` ❓ license not confirmed  
-**Published:** 2026-12-14  
-**Languages:** en  
+**Published:** 2026-12-15  
+**Languages:** ar  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `dreams`, `hall-van-de-castle`, `endpoints_compatible`  
-
-**Why relevant:** Matched for **Safety & Security** via tag match: dpo. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [pirategamesdev/gvz-new](https://huggingface.co/pirategamesdev/gvz-new)
-**Author:** pirategamesdev  
-**Task:** text generation / language modelling  
-**License:** `gemma` ✅ commercial use allowed  
-**Published:** 2026-12-14  
-**Languages:** es, en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `gemma3`, `roleplay`, `interactive-fiction`, `not-for-all-audiences`, `text-generation`, `es`, `endpoints_compatible`  
-
-**Why relevant:** Matched for **Safety & Security** via tag match: dpo. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [Aryankaisth/Qwen2.5-7B-Instruct-LifeLike-DPO](https://huggingface.co/Aryankaisth/Qwen2.5-7B-Instruct-LifeLike-DPO)
-**Author:** Aryankaisth  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Size:** ~7B (from model name)  
-**Published:** 2026-12-14  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `peft`, `dpo`, `lora`, `trl`, `conversational`, `text-generation`, `dataset:HumanLLMs/Human-Like-DPO-Dataset`  
+**Tags:** `mrex`, `arabic`, `dialect`, `classification`, `ar`, `endpoints_compatible`  
 
 **Why relevant:** Matched for **Safety & Security** via tag match: dpo.
 
@@ -503,12 +357,161 @@
 
 
 
-### [ggufvault/WizardLM-7B-Uncensored-GGUF](https://huggingface.co/ggufvault/WizardLM-7B-Uncensored-GGUF)
+### [ExclusiveMoviesOfficial/mrex-dialect-camelbert-msa-full-109m](https://huggingface.co/ExclusiveMoviesOfficial/mrex-dialect-camelbert-msa-full-109m)
+**Author:** ExclusiveMoviesOfficial  
+**Task:** general  
+**License:** `other` ❓ license not confirmed  
+**Published:** 2026-12-15  
+**Languages:** ar  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `mrex`, `arabic`, `dialect`, `classification`, `ar`, `endpoints_compatible`  
+
+**Why relevant:** Matched for **Safety & Security** via tag match: dpo.
+
+---
+
+
+
+### [ExclusiveMoviesOfficial/mrex-dialect-camelbert-mix-ner-full-109m](https://huggingface.co/ExclusiveMoviesOfficial/mrex-dialect-camelbert-mix-ner-full-109m)
+**Author:** ExclusiveMoviesOfficial  
+**Task:** general  
+**License:** `other` ❓ license not confirmed  
+**Published:** 2026-12-15  
+**Languages:** ar  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `mrex`, `arabic`, `dialect`, `classification`, `ar`, `endpoints_compatible`  
+
+**Why relevant:** Matched for **Safety & Security** via tag match: dpo.
+
+---
+
+
+
+### [OS-Software/Haru-122B-A10B-Preview-NVFP4-JA-Pruned-GGUF](https://huggingface.co/OS-Software/Haru-122B-A10B-Preview-NVFP4-JA-Pruned-GGUF)
+**Author:** OS-Software  
+**Task:** audio to audio  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Size:** ~22B (from model name)  
+**Published:** 2026-12-15  
+**Languages:** ja  
+**Popularity:** 0 downloads · 1 likes  
+**Tags:** `gguf`, `haru`, `speech`, `full-duplex`, `speech-to-speech`, `moe`, `pruned`, `expert-pruning`  
+
+**Why relevant:** Matched for **Safety & Security** via tag match: dpo. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [kutup-project/Qwen4-35B-A3B-Quark-MXFP4-FP8Attn-BF16PLE](https://huggingface.co/kutup-project/Qwen4-35B-A3B-Quark-MXFP4-FP8Attn-BF16PLE)
+**Author:** kutup-project  
+**Task:** image text to text  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Size:** ~3B (from model name)  
+**Published:** 2026-12-15  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `qwen4_moe`, `image-text-to-text`, `qwen4`, `moe`, `quark`, `amd-quark`, `ocp-mx`, `mxfp4`  
+
+**Why relevant:** Matched for **Safety & Security** via tag match: dpo. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [atorsvn/Sophia-Supra2.5-65M-NPC](https://huggingface.co/atorsvn/Sophia-Supra2.5-65M-NPC)
+**Author:** atorsvn  
+**Task:** text generation / language modelling  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-12-15  
+**Languages:** en  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `gguf`, `qwen3`, `npc`, `conversational`, `wasm`, `offline`, `supra2.5`, `dpo`  
+
+**Why relevant:** Matched for **Safety & Security** via tag match: dpo. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [ggufvault/LensVLM-9B-i1-GGUF](https://huggingface.co/ggufvault/LensVLM-9B-i1-GGUF)
+**Author:** ggufvault  
+**Task:** text generation / language modelling  
+**License:** `apple-amlr` ❓ license not confirmed  
+**Published:** 2026-12-15  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `gguf`, `quantized`, `llama.cpp`, `ollama`, `lmstudio`, `text-generation`, `imatrix`, `iq4_nl`  
+
+**Why relevant:** Matched for **Safety & Security** via tag match: dpo. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [mradermacher/MAG-4B-GGUF](https://huggingface.co/mradermacher/MAG-4B-GGUF)
+**Author:** mradermacher  
+**Task:** general  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-12-15  
+**Languages:** en  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `gguf`, `retrieval`, `rag`, `multi-hop`, `evidence-retrieval`, `agent`, `reranker`, `late-interaction`  
+
+**Why relevant:** Matched for **Safety & Security** via tag match: dpo. Capabilities: available in quantized/offline-friendly formats; designed for RAG / retrieval use cases; cross-encoder reranker for improved retrieval quality.
+
+---
+
+
+
+### [ToolathlonBot/MyAwesomeModel-TestRepo](https://huggingface.co/ToolathlonBot/MyAwesomeModel-TestRepo)
+**Author:** ToolathlonBot  
+**Task:** feature extraction / embedding generation  
+**License:** `mit` ✅ commercial use allowed  
+**Published:** 2026-12-15  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
+
+**Why relevant:** Matched for **Safety & Security** via tag match: dpo. Capabilities: produces dense embeddings for semantic search.
+
+---
+
+
+
+### [zrone/A3RP-7B-Extended](https://huggingface.co/zrone/A3RP-7B-Extended)
+**Author:** zrone  
+**Task:** image text to text  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Size:** ~7B (from model name)  
+**Published:** 2026-12-15  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `qwen2_5_vl`, `image-text-to-text`, `chemistry`, `reaction-parsing`, `conversational`, `dataset:zrone/A3RP`, `text-generation-inference`, `endpoints_compatible`  
+
+**Why relevant:** Matched for **Safety & Security** via tag match: dpo.
+
+---
+
+
+
+### [chengze79/MyAwesomeModel-TestRepo](https://huggingface.co/chengze79/MyAwesomeModel-TestRepo)
+**Author:** chengze79  
+**Task:** general  
+**License:** `mit` ✅ commercial use allowed  
+**Published:** 2026-12-15  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `endpoints_compatible`  
+
+**Why relevant:** Matched for **Safety & Security** via tag match: dpo.
+
+---
+
+
+
+### [ggufvault/LFM2.5-8B-A1B-GGUF](https://huggingface.co/ggufvault/LFM2.5-8B-A1B-GGUF)
 **Author:** ggufvault  
 **Task:** text generation / language modelling  
 **License:** `other` ❓ license not confirmed  
-**Size:** ~7B (from model name)  
-**Published:** 2026-12-14  
+**Size:** ~1B (from model name)  
+**Published:** 2026-12-15  
+**Languages:** en, ar, zh, fr, de  
 **Popularity:** 0 downloads · 0 likes  
 **Tags:** `gguf`, `quantized`, `llama.cpp`, `ollama`, `lmstudio`, `text-generation`, `q8_0`, `q6_k`  
 
@@ -518,14 +521,14 @@
 
 
 
-### [AtomicChat/Qwen4-35B-A3B-Uncensored-Unlooped-GGUF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-Unlooped-GGUF)
-**Author:** AtomicChat  
+### [RoxasSpade/Qwen4-35B-A3B-OBLITERATED](https://huggingface.co/RoxasSpade/Qwen4-35B-A3B-OBLITERATED)
+**Author:** RoxasSpade  
 **Task:** image text to text  
 **License:** `apache-2.0` ✅ commercial use allowed  
 **Size:** ~3B (from model name)  
-**Published:** 2026-12-14  
-**Popularity:** 0 downloads · 1 likes  
-**Tags:** `gguf`, `llama.cpp`, `qwen4`, `uncensored`, `mixture-of-experts`, `atomic-chat`, `image-text-to-text`, `endpoints_compatible`  
+**Published:** 2026-12-15  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `gguf`, `qwen4_moe`, `image-text-to-text`, `qwen4`, `moe`, `obliteratus`, `obliterated`, `abliterated`  
 
 **Why relevant:** Matched for **Safety & Security** via tag match: dpo. Capabilities: available in quantized/offline-friendly formats.
 
@@ -533,44 +536,27 @@
 
 
 
-### [flintglass/PrismRegex-35B-A3B-GGUF](https://huggingface.co/flintglass/PrismRegex-35B-A3B-GGUF)
-**Author:** flintglass  
-**Task:** text generation / language modelling  
+### [hsan12/digits-mlp-numpy](https://huggingface.co/hsan12/digits-mlp-numpy)
+**Author:** hsan12  
+**Task:** image classification  
 **License:** `apache-2.0` ✅ commercial use allowed  
-**Size:** ~3B (from model name)  
-**Published:** 2026-12-14  
-**Languages:** en  
+**Published:** 2026-12-15  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `llama-cpp`, `ollama`, `regex`, `redos-safe`, `apache-2.0`, `flintglass`, `text-generation`  
+**Tags:** `numpy`, `mlp`, `digits`, `educational`, `image-classification`  
 
-**Why relevant:** Matched for **Safety & Security** via tag match: dpo. Capabilities: available in quantized/offline-friendly formats.
+**Why relevant:** Matched for **Safety & Security** via task match: image-classification.
 
 ---
 
 
 
-### [ggufvault/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-GGUF](https://huggingface.co/ggufvault/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-GGUF)
-**Author:** ggufvault  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-12-14  
-**Languages:** en, zh, ko, ja, es  
+### [shuaiyangX/Phi-WAM-LIBERO-Long](https://huggingface.co/shuaiyangX/Phi-WAM-LIBERO-Long)
+**Author:** shuaiyangX  
+**Task:** robotics  
+**License:** `llama2` ⚠️ non-commercial  
+**Published:** 2026-12-15  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `quantized`, `llama.cpp`, `ollama`, `lmstudio`, `text-generation`, `q8_0`, `unsloth`  
-
-**Why relevant:** Matched for **Safety & Security** via tag match: dpo. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [yeoj34760/DeepSeek-V4.1-Flash-1214](https://huggingface.co/yeoj34760/DeepSeek-V4.1-Flash-1214)
-**Author:** yeoj34760  
-**Task:** image text to text  
-**License:** `mit` ✅ commercial use allowed  
-**Published:** 2026-12-14  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `deepseek_v41`, `text-generation`, `image-text-to-text`, `conversational`, `endpoints_compatible`, `8-bit`, `fp8`  
+**Tags:** `robotics`, `vision-language-action`, `libero`, `dataset:openvla/modified_libero_rlds`, `endpoints_compatible`  
 
 **Why relevant:** Matched for **Safety & Security** via tag match: dpo.
 
@@ -578,14 +564,90 @@
 
 
 
-### [flintglass/PrismSQL-DuckDB-9B-GGUF](https://huggingface.co/flintglass/PrismSQL-DuckDB-9B-GGUF)
+### [baa-ai/DeepSeek-V4.1-Flash-1214-RAM-offload-174GB-Uncensored-GGUF](https://huggingface.co/baa-ai/DeepSeek-V4.1-Flash-1214-RAM-offload-174GB-Uncensored-GGUF)
+**Author:** baa-ai  
+**Task:** text generation / language modelling  
+**License:** `mit` ✅ commercial use allowed  
+**Published:** 2026-12-15  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `gguf`, `deepseek`, `deepseek-v4.1`, `moe`, `offload-ram`, `uncensored`, `llama-cpp`, `text-generation`  
+
+**Why relevant:** Matched for **Safety & Security** via tag match: dpo. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [MoAusaf/Inkling-2-Distill-Qwen3.5-0.8B-v4-GGUF](https://huggingface.co/MoAusaf/Inkling-2-Distill-Qwen3.5-0.8B-v4-GGUF)
+**Author:** MoAusaf  
+**Task:** text generation / language modelling  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Size:** ~8B (from model name)  
+**Published:** 2026-12-15  
+**Languages:** en  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `gguf`, `inkling-2`, `distillation`, `grpo`, `wise-ft`, `tool-use`, `function-calling`, `edge-ai`  
+
+**Why relevant:** Matched for **Safety & Security** via tag match: dpo. Capabilities: supports tool/function calling; available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [MoAusaf/Inkling-2-Distill-Qwen3.5-2B-v4-GGUF](https://huggingface.co/MoAusaf/Inkling-2-Distill-Qwen3.5-2B-v4-GGUF)
+**Author:** MoAusaf  
+**Task:** text generation / language modelling  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-12-15  
+**Languages:** en  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `gguf`, `inkling-2`, `distillation`, `grpo`, `wise-ft`, `tool-use`, `function-calling`, `edge-ai`  
+
+**Why relevant:** Matched for **Safety & Security** via tag match: dpo. Capabilities: supports tool/function calling; available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [MoAusaf/Inkling-2-Distill-Qwen3.5-0.8B-v4](https://huggingface.co/MoAusaf/Inkling-2-Distill-Qwen3.5-0.8B-v4)
+**Author:** MoAusaf  
+**Task:** text generation / language modelling  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Size:** ~8B (from model name)  
+**Published:** 2026-12-15  
+**Languages:** en  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `qwen3_5`, `image-text-to-text`, `inkling-2`, `distillation`, `grpo`, `wise-ft`, `tool-use`, `function-calling`  
+
+**Why relevant:** Matched for **Safety & Security** via tag match: dpo. Capabilities: supports tool/function calling; available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [MoAusaf/Inkling-2-Distill-Qwen3.5-2B-v4](https://huggingface.co/MoAusaf/Inkling-2-Distill-Qwen3.5-2B-v4)
+**Author:** MoAusaf  
+**Task:** text generation / language modelling  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-12-15  
+**Languages:** en  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `qwen3_5`, `image-text-to-text`, `inkling-2`, `distillation`, `grpo`, `wise-ft`, `tool-use`, `function-calling`  
+
+**Why relevant:** Matched for **Safety & Security** via tag match: dpo. Capabilities: supports tool/function calling; available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [flintglass/PrismJSONSchema-9B-GGUF](https://huggingface.co/flintglass/PrismJSONSchema-9B-GGUF)
 **Author:** flintglass  
 **Task:** text generation / language modelling  
 **License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-12-14  
+**Published:** 2026-12-15  
 **Languages:** en  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `llama-cpp`, `ollama`, `sql`, `duckdb`, `text-to-sql`, `apache-2.0`, `flintglass`  
+**Tags:** `gguf`, `llama-cpp`, `ollama`, `json-schema`, `structured-outputs`, `apache-2.0`, `flintglass`, `text-generation`  
 
 **Why relevant:** Matched for **Safety & Security** via tag match: dpo. Capabilities: available in quantized/offline-friendly formats.
 
@@ -593,131 +655,14 @@
 
 
 
-### [Pl2f/ipip-big-five-item-classifier](https://huggingface.co/Pl2f/ipip-big-five-item-classifier)
-**Author:** Pl2f  
-**Task:** text classification  
-**License:** `mit` ✅ commercial use allowed  
-**Published:** 2026-12-14  
+### [mradermacher/Ornith-DeepThought-9B-GGUF](https://huggingface.co/mradermacher/Ornith-DeepThought-9B-GGUF)
+**Author:** mradermacher  
+**Task:** general  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-12-15  
 **Languages:** en  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `roberta`, `text-classification`, `psychometrics`, `personality`, `big-five`, `content-validity`, `ipip`, `text-embeddings-inference`  
-
-**Why relevant:** Matched for **Safety & Security** via task match: text-classification, tag match: dpo.
-
----
-
-
-
-### [SinterForge/DeepSeek-V4.1-Flash-1214](https://huggingface.co/SinterForge/DeepSeek-V4.1-Flash-1214)
-**Author:** SinterForge  
-**Task:** image text to text  
-**License:** `mit` ✅ commercial use allowed  
-**Published:** 2026-12-14  
-**Popularity:** 0 downloads · 1 likes  
-**Tags:** `deepseek_v41`, `text-generation`, `image-text-to-text`, `conversational`, `endpoints_compatible`, `8-bit`, `fp8`  
-
-**Why relevant:** Matched for **Safety & Security** via tag match: dpo.
-
----
-
-
-
-### [IDP0grootan/GrootVeil-tiny-ar](https://huggingface.co/IDP0grootan/GrootVeil-tiny-ar)
-**Author:** IDP0grootan  
-**Task:** token classification  
-**License:** `other` ❓ license not confirmed  
-**Published:** 2026-12-14  
-**Languages:** ar  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `modernbert`, `pii`, `ner`, `privacy`, `token-classification`, `ar`  
-
-**Why relevant:** Matched for **Safety & Security** via task match: token-classification, tag match: pii, privacy.
-
----
-
-
-
-### [flintglass/Gemma-4-E4B-PrismSQL-DuckDB-GGUF](https://huggingface.co/flintglass/Gemma-4-E4B-PrismSQL-DuckDB-GGUF)
-**Author:** flintglass  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-12-14  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `llama-cpp`, `ollama`, `sql`, `duckdb`, `text-to-sql`, `apache-2.0`, `flintglass`  
-
-**Why relevant:** Matched for **Safety & Security** via tag match: dpo. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [Neloy-chandra-deb/codiumbdXgemma4](https://huggingface.co/Neloy-chandra-deb/codiumbdXgemma4)
-**Author:** Neloy-chandra-deb  
-**Task:** general  
-**License:** `unspecified` ❓ license not confirmed  
-**Published:** 2026-12-14  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `gemma4`, `llama.cpp`, `llama-cpp`, `unsloth`, `vision-language-model`, `endpoints_compatible`, `conversational`  
-
-**Why relevant:** Matched for **Safety & Security** via tag match: dpo. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [Beer-Gut-Boomer/Qwen3.5-9B-Pascal-sm61-GGUF](https://huggingface.co/Beer-Gut-Boomer/Qwen3.5-9B-Pascal-sm61-GGUF)
-**Author:** Beer-Gut-Boomer  
-**Task:** general  
-**License:** `unspecified` ❓ license not confirmed  
-**Published:** 2026-12-14  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `endpoints_compatible`, `imatrix`, `conversational`  
-
-**Why relevant:** Matched for **Safety & Security** via tag match: dpo. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [safre266/meddroid-v9-complex](https://huggingface.co/safre266/meddroid-v9-complex)
-**Author:** safre266  
-**Task:** general  
-**License:** `other` ❓ license not confirmed  
-**Published:** 2026-12-14  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `medical`, `clinical-decision-support`, `meddroid-v9`, `medgemma`, `endpoints_compatible`, `conversational`  
-
-**Why relevant:** Matched for **Safety & Security** via tag match: dpo. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [AEmotionStudio/cohere-transcribe-2-models](https://huggingface.co/AEmotionStudio/cohere-transcribe-2-models)
-**Author:** AEmotionStudio  
-**Task:** automatic speech recognition  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-12-14  
-**Languages:** ar, de, el, en, es  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `automatic-speech-recognition`, `word-timestamps`, `forced-alignment`, `ar`, `de`, `el`, `es`, `fr`  
-
-**Why relevant:** Matched for **Safety & Security** via tag match: alignment, dpo.
-
----
-
-
-
-### [LuffyTheFox/Qwen3.5-35B-A3B-Uncensored-Genesis-BF16-GGUF](https://huggingface.co/LuffyTheFox/Qwen3.5-35B-A3B-Uncensored-Genesis-BF16-GGUF)
-**Author:** LuffyTheFox  
-**Task:** image text to text  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Size:** ~3B (from model name)  
-**Published:** 2026-12-14  
-**Languages:** en, zh, multilingual  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `uncensored`, `qwen3.5`, `moe`, `vision`, `multimodal`, `genesis`, `image-text-to-text`  
+**Tags:** `gguf`, `merge`, `mergekit`, `slerp`, `qwen3_5`, `heretic`, `uncensored`, `abliterated`  
 
 **Why relevant:** Matched for **Safety & Security** via tag match: dpo. Capabilities: multimodal / vision capability; available in quantized/offline-friendly formats.
 
@@ -725,15 +670,175 @@
 
 
 
-### [totakestuff/Kimi-K3.1-Pro](https://huggingface.co/totakestuff/Kimi-K3.1-Pro)
-**Author:** totakestuff  
-**Task:** image text to text  
-**License:** `other` ❓ license not confirmed  
-**Published:** 2026-12-14  
+### [amazeble/Qwen4-35B-A3B-Uncensored-Pruned-128exp](https://huggingface.co/amazeble/Qwen4-35B-A3B-Uncensored-Pruned-128exp)
+**Author:** amazeble  
+**Task:** general  
+**License:** `unspecified` ❓ license not confirmed  
+**Size:** ~3B (from model name)  
+**Published:** 2026-12-15  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `kimi_k31`, `text-generation`, `compressed-tensors`, `conversational`, `image-text-to-text`, `custom_code`, `endpoints_compatible`, `8-bit`  
+**Tags:** `gguf`, `mixture-of-experts`, `expert-pruning`, `msan`, `endpoints_compatible`, `imatrix`, `conversational`  
+
+**Why relevant:** Matched for **Safety & Security** via tag match: dpo. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [ExclusiveMoviesOfficial/mrex-dialect-asafaya-full-111m](https://huggingface.co/ExclusiveMoviesOfficial/mrex-dialect-asafaya-full-111m)
+**Author:** ExclusiveMoviesOfficial  
+**Task:** general  
+**License:** `other` ❓ license not confirmed  
+**Published:** 2026-12-15  
+**Languages:** ar  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `mrex`, `arabic`, `dialect`, `classification`, `ar`, `endpoints_compatible`  
 
 **Why relevant:** Matched for **Safety & Security** via tag match: dpo.
+
+---
+
+
+
+### [tysirai/XRV-ResNet50-512-All-CXR](https://huggingface.co/tysirai/XRV-ResNet50-512-All-CXR)
+**Author:** tysirai  
+**Task:** image classification  
+**License:** `unknown` ❓ license not confirmed  
+**Published:** 2026-12-15  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `tysirai`, `rebuild`, `medical/classification/multilabel`, `image-classification`, `dataset:PadChest`, `dataset:tysirai/NIH-ChestXray14-Cls`, `dataset:tysirai/VinDr-CXR-Cls`  
+
+**Why relevant:** Matched for **Safety & Security** via task match: image-classification.
+
+---
+
+
+
+### [tysirai/CheXNet-DenseNet121-CXR](https://huggingface.co/tysirai/CheXNet-DenseNet121-CXR)
+**Author:** tysirai  
+**Task:** image classification  
+**License:** `unknown` ❓ license not confirmed  
+**Published:** 2026-12-15  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `tysirai`, `rebuild`, `medical/classification/multilabel`, `image-classification`, `dataset:tysirai/NIH-ChestXray14-Cls`  
+
+**Why relevant:** Matched for **Safety & Security** via task match: image-classification.
+
+---
+
+
+
+### [ExclusiveMoviesOfficial/mrex-whisper-base-73m-arabic-asr](https://huggingface.co/ExclusiveMoviesOfficial/mrex-whisper-base-73m-arabic-asr)
+**Author:** ExclusiveMoviesOfficial  
+**Task:** automatic speech recognition  
+**License:** `other` ❓ license not confirmed  
+**Published:** 2026-12-15  
+**Languages:** ar  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `whisper`, `automatic-speech-recognition`, `mrex`, `arabic`, `asr`, `ar`, `endpoints_compatible`  
+
+**Why relevant:** Matched for **Safety & Security** via tag match: dpo.
+
+---
+
+
+
+### [Thaneesh22/KiranaKhata-4B](https://huggingface.co/Thaneesh22/KiranaKhata-4B)
+**Author:** Thaneesh22  
+**Task:** text generation / language modelling  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-12-15  
+**Languages:** en, kn, hi  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `qwen3`, `text-generation`, `adaption-labs`, `autoscientist`, `adaptive-data`, `structured-output`, `json-extraction`, `retail-ledger`  
+
+**Why relevant:** Matched for **Safety & Security** via tag match: dpo.
+
+---
+
+
+
+### [Drmoll1753/Qwen3-VL-2B-Instruct-GGUF](https://huggingface.co/Drmoll1753/Qwen3-VL-2B-Instruct-GGUF)
+**Author:** Drmoll1753  
+**Task:** image text to text  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-12-15  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `gguf`, `image-text-to-text`, `endpoints_compatible`, `conversational`  
+
+**Why relevant:** Matched for **Safety & Security** via tag match: dpo. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [jerome57a/nllb-bikol-caramoan-bcl-tgl](https://huggingface.co/jerome57a/nllb-bikol-caramoan-bcl-tgl)
+**Author:** jerome57a  
+**Task:** general  
+**License:** `unspecified` ❓ license not confirmed  
+**Published:** 2026-12-15  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `endpoints_compatible`  
+
+**Why relevant:** Matched for **Safety & Security** via tag match: dpo.
+
+---
+
+
+
+### [jerome57a/nllb-bikol-caramoan-bcl-eng](https://huggingface.co/jerome57a/nllb-bikol-caramoan-bcl-eng)
+**Author:** jerome57a  
+**Task:** general  
+**License:** `unspecified` ❓ license not confirmed  
+**Published:** 2026-12-15  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `endpoints_compatible`  
+
+**Why relevant:** Matched for **Safety & Security** via tag match: dpo.
+
+---
+
+
+
+### [mradermacher/wolof-bambara-multilingual-llm-v0-GGUF](https://huggingface.co/mradermacher/wolof-bambara-multilingual-llm-v0-GGUF)
+**Author:** mradermacher  
+**Task:** translation  
+**License:** `agpl-3.0` ⚠️ non-commercial  
+**Published:** 2026-12-15  
+**Languages:** wo, bm, fr, en  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `gguf`, `soynade-research`, `wolof`, `bambara`, `french`, `english`, `west-african-languages`, `multilingual`  
+
+**Why relevant:** Matched for **Safety & Security** via tag match: dpo. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [sanggusti/gsm8k-min-s01c_language_medium-qwen35-2b-discopop-r4](https://huggingface.co/sanggusti/gsm8k-min-s01c_language_medium-qwen35-2b-discopop-r4)
+**Author:** sanggusti  
+**Task:** text generation / language modelling  
+**License:** `unspecified` ❓ license not confirmed  
+**Published:** 2026-12-15  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `qwen3_5_text`, `text-generation`, `trl`, `dpo`, `conversational`, `endpoints_compatible`  
+
+**Why relevant:** Matched for **Safety & Security** via tag match: dpo.
+
+---
+
+
+
+### [ggufvault/Qwen3-14B-uncensored-abliterated-GGUF](https://huggingface.co/ggufvault/Qwen3-14B-uncensored-abliterated-GGUF)
+**Author:** ggufvault  
+**Task:** text generation / language modelling  
+**License:** `other` ❓ license not confirmed  
+**Size:** ~14B (from model name)  
+**Published:** 2026-12-15  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `gguf`, `quantized`, `llama.cpp`, `ollama`, `lmstudio`, `text-generation`, `q8_0`, `q6_k`  
+
+**Why relevant:** Matched for **Safety & Security** via tag match: dpo. Capabilities: available in quantized/offline-friendly formats.
 
 
 
@@ -741,4 +846,4 @@
 
 ---
 
-*Generated by [model-tracker](https://github.com/busebircan/model-tracker) · 2026-12-14 13:31 UTC*
+*Generated by [model-tracker](https://github.com/busebircan/model-tracker) · 2026-12-15 11:55 UTC*
