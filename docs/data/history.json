@@ -1,101 +1,6 @@
 {
   "runs": [
     {
-      "run_at": "2026-09-18T04:12:35.881081+00:00",
-      "profiles": {
-        "agent_and_tool": {
-          "model_count": 78,
-          "top_tags": [
-            "region:us",
-            "endpoints_compatible",
-            "transformers",
-            "safetensors",
-            "conversational",
-            "text-generation",
-            "bert",
-            "feature-extraction",
-            "pytorch",
-            "text-generation-inference"
-          ]
-        },
-        "vision_and_edge": {
-          "model_count": 60,
-          "top_tags": [
-            "region:us",
-            "endpoints_compatible",
-            "transformers",
-            "safetensors",
-            "pytorch",
-            "feature-extraction",
-            "bert",
-            "gguf",
-            "conversational",
-            "en"
-          ]
-        },
-        "ie_supply_chain": {
-          "model_count": 42,
-          "top_tags": [
-            "region:us",
-            "text-generation",
-            "safetensors",
-            "conversational",
-            "transformers",
-            "endpoints_compatible",
-            "text-generation-inference",
-            "safety",
-            "svd",
-            "compression"
-          ]
-        },
-        "rag_general": {
-          "model_count": 23,
-          "top_tags": [
-            "region:us",
-            "transformers",
-            "pytorch",
-            "bert",
-            "feature-extraction",
-            "endpoints_compatible",
-            "safetensors",
-            "retrieval",
-            "sentence-transformers",
-            "indonesian"
-          ]
-        },
-        "personal_research": {
-          "model_count": 47,
-          "top_tags": [
-            "region:us",
-            "safetensors",
-            "text-generation",
-            "transformers",
-            "conversational",
-            "endpoints_compatible",
-            "text-generation-inference",
-            "safety",
-            "svd",
-            "compression"
-          ]
-        },
-        "safety_security": {
-          "model_count": 59,
-          "top_tags": [
-            "region:us",
-            "endpoints_compatible",
-            "transformers",
-            "safetensors",
-            "conversational",
-            "text-generation",
-            "bert",
-            "feature-extraction",
-            "pytorch",
-            "text-generation-inference"
-          ]
-        }
-      }
-    },
-    {
       "run_at": "2026-09-18T10:57:48.736800+00:00",
       "profiles": {
         "agent_and_tool": {
@@ -35469,6 +35374,101 @@
             "onnx",
             "onnxruntime",
             "qualcomm"
+          ]
+        }
+      }
+    },
+    {
+      "run_at": "2026-12-17T05:25:54.794236+00:00",
+      "profiles": {
+        "agent_and_tool": {
+          "model_count": 114,
+          "top_tags": [
+            "region:us",
+            "gguf",
+            "loom",
+            "strix-halo",
+            "safetensors",
+            "endpoints_compatible",
+            "text-generation",
+            "transformers",
+            "conversational",
+            "text-generation-inference"
+          ]
+        },
+        "vision_and_edge": {
+          "model_count": 88,
+          "top_tags": [
+            "region:us",
+            "gguf",
+            "loom",
+            "strix-halo",
+            "safetensors",
+            "endpoints_compatible",
+            "onnx",
+            "en",
+            "text-generation",
+            "pytorch"
+          ]
+        },
+        "ie_supply_chain": {
+          "model_count": 45,
+          "top_tags": [
+            "region:us",
+            "safetensors",
+            "text-generation",
+            "endpoints_compatible",
+            "conversational",
+            "transformers",
+            "text-generation-inference",
+            "llama",
+            "llama-3.2",
+            "sympo"
+          ]
+        },
+        "rag_general": {
+          "model_count": 8,
+          "top_tags": [
+            "region:us",
+            "endpoints_compatible",
+            "feature-extraction",
+            "transformers",
+            "pytorch",
+            "bert",
+            "onnx",
+            "sentence-transformers",
+            "aitf-tor-retrieval",
+            "qwen3"
+          ]
+        },
+        "personal_research": {
+          "model_count": 49,
+          "top_tags": [
+            "region:us",
+            "safetensors",
+            "text-generation",
+            "endpoints_compatible",
+            "transformers",
+            "conversational",
+            "text-generation-inference",
+            "llama",
+            "llama-3.2",
+            "sympo"
+          ]
+        },
+        "safety_security": {
+          "model_count": 56,
+          "top_tags": [
+            "region:us",
+            "endpoints_compatible",
+            "safetensors",
+            "transformers",
+            "text-generation",
+            "conversational",
+            "text-generation-inference",
+            "llama",
+            "llama-3.2",
+            "sympo"
           ]
         }
       }
