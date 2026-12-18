@@ -1,18 +1,18 @@
 # Model Tracker Digest — Retrieval & Embeddings
 
 **Date:** 2026-12-18  
-**Run timestamp:** 2026-12-18 17:35 UTC  
+**Run timestamp:** 2026-12-18 21:46 UTC  
 **Profile:** Retrieval & Embeddings  
 **Description:** Embeddings, rerankers, long-context, chunking-friendly models for RAG pipelines  
 **License filter:** All licenses (no restriction)  
-**New models found:** 9
+**New models found:** 8
 
 ---
 
 
 
-### [ToolathlonBot/MyAwesomeModel-TestRepo](https://huggingface.co/ToolathlonBot/MyAwesomeModel-TestRepo)
-**Author:** ToolathlonBot  
+### [ASCXZ12SAE1DW/MyAwesomeModel-TestRepo](https://huggingface.co/ASCXZ12SAE1DW/MyAwesomeModel-TestRepo)
+**Author:** ASCXZ12SAE1DW  
 **Task:** feature extraction / embedding generation  
 **License:** `mit` ✅ commercial use allowed  
 **Published:** 2026-12-18  
@@ -25,8 +25,8 @@
 
 
 
-### [OwenJago/MyAwesomeModel-TestRepo](https://huggingface.co/OwenJago/MyAwesomeModel-TestRepo)
-**Author:** OwenJago  
+### [bench-induction-ai/MyAwesomeModel-TestRepo](https://huggingface.co/bench-induction-ai/MyAwesomeModel-TestRepo)
+**Author:** bench-induction-ai  
 **Task:** feature extraction / embedding generation  
 **License:** `mit` ✅ commercial use allowed  
 **Published:** 2026-12-18  
@@ -39,70 +39,13 @@
 
 
 
-### [PoseyEnder/MyAwesomeModel-TestRepo](https://huggingface.co/PoseyEnder/MyAwesomeModel-TestRepo)
-**Author:** PoseyEnder  
-**Task:** feature extraction / embedding generation  
-**License:** `mit` ✅ commercial use allowed  
-**Published:** 2026-12-18  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
-
----
-
-
-
-### [toolathlon-eval-07/MyAwesomeModel-TestRepo](https://huggingface.co/toolathlon-eval-07/MyAwesomeModel-TestRepo)
-**Author:** toolathlon-eval-07  
-**Task:** feature extraction / embedding generation  
-**License:** `mit` ✅ commercial use allowed  
-**Published:** 2026-12-18  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
-
----
-
-
-
-### [karmaxteq/MyAwesomeModel-TestRepo](https://huggingface.co/karmaxteq/MyAwesomeModel-TestRepo)
-**Author:** karmaxteq  
-**Task:** feature extraction / embedding generation  
-**License:** `mit` ✅ commercial use allowed  
-**Published:** 2026-12-18  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
-
----
-
-
-
-### [slmagents/slm-hspnet-sentence-pointer-onnx](https://huggingface.co/slmagents/slm-hspnet-sentence-pointer-onnx)
-**Author:** slmagents  
-**Task:** question answering  
-**License:** `mit` ✅ commercial use allowed  
-**Published:** 2026-12-18  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `onnx`, `hspnet`, `sentence-pointer`, `generation-free-rag`, `reranker-free`, `zero-token-cost`, `zero-hallucination`, `int8`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: reranker, rag. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [redenbacher/embeddinggemma-2-270m-litert-exynos2600](https://huggingface.co/redenbacher/embeddinggemma-2-270m-litert-exynos2600)
-**Author:** redenbacher  
+### [litert-community/WeMM-Embedding-Omni-9B](https://huggingface.co/litert-community/WeMM-Embedding-Omni-9B)
+**Author:** litert-community  
 **Task:** feature extraction / embedding generation  
 **License:** `apache-2.0` ✅ commercial use allowed  
 **Published:** 2026-12-18  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `litert-lm`, `npu`, `exynos`, `exynos2600`, `feature-extraction`  
+**Tags:** `litert-lm`, `tflite`, `litert`, `litertlm`, `embedding`, `multimodal-embedding`, `feature-extraction`  
 
 **Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction, tag match: embedding. Capabilities: produces dense embeddings for semantic search.
 
@@ -110,29 +53,75 @@
 
 
 
-### [RylandBilly/MyAwesomeModel-TestRepo](https://huggingface.co/RylandBilly/MyAwesomeModel-TestRepo)
-**Author:** RylandBilly  
-**Task:** feature extraction / embedding generation  
-**License:** `mit` ✅ commercial use allowed  
+### [AdaptiveChunking/beetle-hnet125m-monolingual-fineweb-2b-tur-b-s2](https://huggingface.co/AdaptiveChunking/beetle-hnet125m-monolingual-fineweb-2b-tur-b-s2)
+**Author:** AdaptiveChunking  
+**Task:** general  
+**License:** `apache-2.0` ✅ commercial use allowed  
 **Published:** 2026-12-18  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
+**Tags:** `dynamic-chunking`, `tokenization`, `hnet`, `byte-level`, `beetle-hnet`  
 
-**Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
+**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: chunking.
 
 ---
 
 
 
-### [NataliaFrancine/MyAwesomeModel-TestRepo](https://huggingface.co/NataliaFrancine/MyAwesomeModel-TestRepo)
-**Author:** NataliaFrancine  
-**Task:** feature extraction / embedding generation  
+### [batuhanozkose/cevher-nuve-v2](https://huggingface.co/batuhanozkose/cevher-nuve-v2)
+**Author:** batuhanozkose  
+**Task:** sentence similarity and semantic search  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-12-18  
+**Languages:** tr, en  
+**Popularity:** 0 downloads · 1 likes  
+**Tags:** `sentence-transformers`, `onnx`, `openvino`, `cevher-nuve`, `sentence-embeddings`, `turkish`, `english`, `retrieval`  
+
+**Why relevant:** Matched for **Retrieval & Embeddings** via task match: sentence-similarity, tag match: embeddings, embedding, sentence-transformers, retrieval, long-context. Capabilities: available in quantized/offline-friendly formats; designed for RAG / retrieval use cases; produces dense embeddings for semantic search.
+
+---
+
+
+
+### [shiwano/beat-this-gguf](https://huggingface.co/shiwano/beat-this-gguf)
+**Author:** shiwano  
+**Task:** general  
 **License:** `mit` ✅ commercial use allowed  
 **Published:** 2026-12-18  
+**Languages:** zxx  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
+**Tags:** `gguf`, `audio`, `ggml`, `audio.cpp`, `beat-tracking`, `downbeat-tracking`, `music-information-retrieval`, `zxx`  
 
-**Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
+**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: retrieval. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [scragnog/Ace-Step-1.5-DreamVAE-GGUF](https://huggingface.co/scragnog/Ace-Step-1.5-DreamVAE-GGUF)
+**Author:** scragnog  
+**Task:** general  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-12-18  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `gguf`, `ace-step`, `vae`, `audio`  
+
+**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: rag (name). Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [Zenifica/Swift-Qwen4-35B-A3B-Strata-GGUF-5.83bpw](https://huggingface.co/Zenifica/Swift-Qwen4-35B-A3B-Strata-GGUF-5.83bpw)
+**Author:** Zenifica  
+**Task:** text generation / language modelling  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Size:** ~3B (from model name)  
+**Published:** 2026-12-18  
+**Languages:** en, es  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `gguf`, `imatrix`, `strata`, `qwen4`, `moe`, `mtp`, `long-context`, `text-generation`  
+
+**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: long-context. Capabilities: available in quantized/offline-friendly formats.
 
 
 
@@ -140,4 +129,4 @@
 
 ---
 
-*Generated by [model-tracker](https://github.com/busebircan/model-tracker) · 2026-12-18 17:35 UTC*
+*Generated by [model-tracker](https://github.com/busebircan/model-tracker) · 2026-12-18 21:46 UTC*
