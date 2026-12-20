@@ -35092,6 +35092,101 @@
           ]
         }
       }
+    },
+    {
+      "run_at": "2026-12-20T11:53:06.803256+00:00",
+      "profiles": {
+        "agent_and_tool": {
+          "model_count": 96,
+          "top_tags": [
+            "region:us",
+            "endpoints_compatible",
+            "safetensors",
+            "transformers",
+            "text-generation",
+            "conversational",
+            "en",
+            "gguf",
+            "model-index",
+            "reproducible"
+          ]
+        },
+        "vision_and_edge": {
+          "model_count": 49,
+          "top_tags": [
+            "region:us",
+            "gguf",
+            "endpoints_compatible",
+            "safetensors",
+            "quantized",
+            "conversational",
+            "text-generation",
+            "transformers",
+            "pytorch",
+            "image-classification"
+          ]
+        },
+        "ie_supply_chain": {
+          "model_count": 51,
+          "top_tags": [
+            "text-generation",
+            "region:us",
+            "transformers",
+            "safetensors",
+            "conversational",
+            "endpoints_compatible",
+            "en",
+            "text-generation-inference",
+            "gguf",
+            "qwen3_5_text"
+          ]
+        },
+        "rag_general": {
+          "model_count": 17,
+          "top_tags": [
+            "transformers",
+            "safetensors",
+            "text-classification",
+            "en",
+            "text-embeddings-inference",
+            "endpoints_compatible",
+            "region:us",
+            "bert",
+            "multiberts",
+            "reproducible"
+          ]
+        },
+        "personal_research": {
+          "model_count": 94,
+          "top_tags": [
+            "region:us",
+            "transformers",
+            "endpoints_compatible",
+            "safetensors",
+            "text-generation",
+            "bert",
+            "chemistry",
+            "smiles",
+            "molecular-property-prediction",
+            "transfer-learning"
+          ]
+        },
+        "safety_security": {
+          "model_count": 122,
+          "top_tags": [
+            "region:us",
+            "endpoints_compatible",
+            "transformers",
+            "safetensors",
+            "bert",
+            "conversational",
+            "chemistry",
+            "smiles",
+            "molecular-property-prediction",
+            "transfer-learning"
+          ]
+        }
+      }
     }
   ]
 }
