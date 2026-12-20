@@ -1,268 +1,278 @@
 # Model Tracker Digest — Retrieval & Embeddings
 
 **Date:** 2026-12-20  
-**Run timestamp:** 2026-12-20 11:53 UTC  
+**Run timestamp:** 2026-12-20 17:05 UTC  
 **Profile:** Retrieval & Embeddings  
 **Description:** Embeddings, rerankers, long-context, chunking-friendly models for RAG pipelines  
 **License filter:** All licenses (no restriction)  
-**New models found:** 17
+**New models found:** 19
 
 ---
 
 
 
-### [finetunes/multiberts-seed_3-imdb](https://huggingface.co/finetunes/multiberts-seed_3-imdb)
-**Author:** finetunes  
+### [toolathlon-eval-10/MyAwesomeModel-TestRepo](https://huggingface.co/toolathlon-eval-10/MyAwesomeModel-TestRepo)
+**Author:** toolathlon-eval-10  
+**Task:** feature extraction / embedding generation  
+**License:** `mit` ✅ commercial use allowed  
+**Published:** 2026-12-20  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
+
+**Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
+
+---
+
+
+
+### [ToolathlonBot/MyAwesomeModel-TestRepo](https://huggingface.co/ToolathlonBot/MyAwesomeModel-TestRepo)
+**Author:** ToolathlonBot  
+**Task:** feature extraction / embedding generation  
+**License:** `mit` ✅ commercial use allowed  
+**Published:** 2026-12-20  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
+
+**Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
+
+---
+
+
+
+### [Rose0826/bert-disaster-tweet-classification](https://huggingface.co/Rose0826/bert-disaster-tweet-classification)
+**Author:** Rose0826  
 **Task:** text classification  
 **License:** `apache-2.0` ✅ commercial use allowed  
 **Published:** 2026-12-20  
 **Languages:** en  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `bert`, `text-classification`, `multiberts`, `imdb`, `reproducible`, `seed-3`, `dataset:stanfordnlp/imdb`, `model-index`  
+**Tags:** `onnx`, `bert`, `text-classification`, `disaster-tweets`, `transformers.js`, `text-embeddings-inference`, `endpoints_compatible`  
 
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embeddings, embedding.
+**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embeddings, embedding. Capabilities: available in quantized/offline-friendly formats.
 
 ---
 
 
 
-### [finetunes/multiberts-seed_2-imdb](https://huggingface.co/finetunes/multiberts-seed_2-imdb)
-**Author:** finetunes  
-**Task:** text classification  
+### [Jomanne3/MyAwesomeModel-TestRepo](https://huggingface.co/Jomanne3/MyAwesomeModel-TestRepo)
+**Author:** Jomanne3  
+**Task:** feature extraction / embedding generation  
+**License:** `mit` ✅ commercial use allowed  
+**Published:** 2026-12-20  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
+
+**Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
+
+---
+
+
+
+### [toolathlon-eval-15/MyAwesomeModel-TestRepo](https://huggingface.co/toolathlon-eval-15/MyAwesomeModel-TestRepo)
+**Author:** toolathlon-eval-15  
+**Task:** feature extraction / embedding generation  
+**License:** `mit` ✅ commercial use allowed  
+**Published:** 2026-12-20  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
+
+**Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
+
+---
+
+
+
+### [chengze79/MyAwesomeModel-TestRepo](https://huggingface.co/chengze79/MyAwesomeModel-TestRepo)
+**Author:** chengze79  
+**Task:** feature extraction / embedding generation  
+**License:** `mit` ✅ commercial use allowed  
+**Published:** 2026-12-20  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
+
+**Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
+
+---
+
+
+
+### [HarfStudio/document-chat-models](https://huggingface.co/HarfStudio/document-chat-models)
+**Author:** HarfStudio  
+**Task:** sentence similarity and semantic search  
 **License:** `apache-2.0` ✅ commercial use allowed  
 **Published:** 2026-12-20  
-**Languages:** en  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `bert`, `text-classification`, `multiberts`, `imdb`, `reproducible`, `seed-2`, `dataset:stanfordnlp/imdb`, `model-index`  
+**Tags:** `gguf`, `llama.cpp`, `sentence-similarity`, `document-question-answering`, `endpoints_compatible`, `feature-extraction`  
 
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embeddings, embedding.
+**Why relevant:** Matched for **Retrieval & Embeddings** via task match: sentence-similarity. Capabilities: available in quantized/offline-friendly formats; produces dense embeddings for semantic search.
 
 ---
 
 
 
-### [fdd27-gr3/ana-distilbert-base-uncased-r496fc2cc-5d21-4556-807c-20a2824057df](https://huggingface.co/fdd27-gr3/ana-distilbert-base-uncased-r496fc2cc-5d21-4556-807c-20a2824057df)
-**Author:** fdd27-gr3  
-**Task:** text classification  
-**License:** `apache-2.0` ✅ commercial use allowed  
+### [LIUM/sidiar-xtractor-redimnet2-b3](https://huggingface.co/LIUM/sidiar-xtractor-redimnet2-b3)
+**Author:** LIUM  
+**Task:** general  
+**License:** `cc-by-nc-sa-4.0` ⚠️ non-commercial  
 **Published:** 2026-12-20  
-**Languages:** en  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `distilbert`, `text-classification`, `hate-speech`, `fdd27-gr3`, `text-embeddings-inference`, `endpoints_compatible`  
+**Tags:** `sidiar`, `speaker-verification`, `speaker-recognition`, `speaker-embedding`, `audio`  
 
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embeddings, embedding.
+**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embedding.
 
 ---
 
 
 
-### [finetunes/multiberts-seed_4-20newsgroups](https://huggingface.co/finetunes/multiberts-seed_4-20newsgroups)
-**Author:** finetunes  
-**Task:** text classification  
-**License:** `apache-2.0` ✅ commercial use allowed  
+### [LIUM/sidiar-xtractor-light-cnn-conformer](https://huggingface.co/LIUM/sidiar-xtractor-light-cnn-conformer)
+**Author:** LIUM  
+**Task:** general  
+**License:** `cc-by-nc-sa-4.0` ⚠️ non-commercial  
 **Published:** 2026-12-20  
-**Languages:** en  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `bert`, `text-classification`, `multiberts`, `20newsgroups`, `reproducible`, `seed-4`, `dataset:SetFit/20_newsgroups`, `model-index`  
+**Tags:** `sidiar`, `speaker-verification`, `speaker-recognition`, `speaker-embedding`, `audio`  
 
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embeddings, embedding.
+**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embedding.
 
 ---
 
 
 
-### [finetunes/multiberts-seed_1-imdb](https://huggingface.co/finetunes/multiberts-seed_1-imdb)
-**Author:** finetunes  
-**Task:** text classification  
-**License:** `apache-2.0` ✅ commercial use allowed  
+### [LIUM/sidiar-xtractor-ghostresnet](https://huggingface.co/LIUM/sidiar-xtractor-ghostresnet)
+**Author:** LIUM  
+**Task:** general  
+**License:** `cc-by-nc-sa-4.0` ⚠️ non-commercial  
 **Published:** 2026-12-20  
-**Languages:** en  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `bert`, `text-classification`, `multiberts`, `imdb`, `reproducible`, `seed-1`, `dataset:stanfordnlp/imdb`, `model-index`  
+**Tags:** `sidiar`, `speaker-verification`, `speaker-recognition`, `speaker-embedding`, `audio`  
 
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embeddings, embedding.
+**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embedding.
 
 ---
 
 
 
-### [finetunes/multiberts-seed_0-imdb](https://huggingface.co/finetunes/multiberts-seed_0-imdb)
-**Author:** finetunes  
-**Task:** text classification  
-**License:** `apache-2.0` ✅ commercial use allowed  
+### [LIUM/sidiar-xtractor-ghostnetv2](https://huggingface.co/LIUM/sidiar-xtractor-ghostnetv2)
+**Author:** LIUM  
+**Task:** general  
+**License:** `cc-by-nc-sa-4.0` ⚠️ non-commercial  
 **Published:** 2026-12-20  
-**Languages:** en  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `bert`, `text-classification`, `multiberts`, `imdb`, `reproducible`, `seed-0`, `dataset:stanfordnlp/imdb`, `model-index`  
+**Tags:** `sidiar`, `speaker-verification`, `speaker-recognition`, `speaker-embedding`, `audio`  
 
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embeddings, embedding.
+**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embedding.
 
 ---
 
 
 
-### [fdd27-gr3/ana-distilbert-base-uncased-ra539692c-b411-48bf-9183-6c711d6377f5](https://huggingface.co/fdd27-gr3/ana-distilbert-base-uncased-ra539692c-b411-48bf-9183-6c711d6377f5)
-**Author:** fdd27-gr3  
-**Task:** text classification  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Size:** ~8B (from model name)  
+### [LIUM/sidiar-xtractor-ghostnet](https://huggingface.co/LIUM/sidiar-xtractor-ghostnet)
+**Author:** LIUM  
+**Task:** general  
+**License:** `cc-by-nc-sa-4.0` ⚠️ non-commercial  
 **Published:** 2026-12-20  
-**Languages:** en  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `distilbert`, `text-classification`, `hate-speech`, `fdd27-gr3`, `text-embeddings-inference`, `endpoints_compatible`  
+**Tags:** `sidiar`, `speaker-verification`, `speaker-recognition`, `speaker-embedding`, `audio`  
 
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embeddings, embedding.
+**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embedding.
 
 ---
 
 
 
-### [finetunes/multiberts-seed_3-20newsgroups](https://huggingface.co/finetunes/multiberts-seed_3-20newsgroups)
-**Author:** finetunes  
-**Task:** text classification  
-**License:** `apache-2.0` ✅ commercial use allowed  
+### [LIUM/sidiar-xtractor-ecapa2](https://huggingface.co/LIUM/sidiar-xtractor-ecapa2)
+**Author:** LIUM  
+**Task:** general  
+**License:** `cc-by-nc-sa-4.0` ⚠️ non-commercial  
 **Published:** 2026-12-20  
-**Languages:** en  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `bert`, `text-classification`, `multiberts`, `20newsgroups`, `reproducible`, `seed-3`, `dataset:SetFit/20_newsgroups`, `model-index`  
+**Tags:** `sidiar`, `speaker-verification`, `speaker-recognition`, `speaker-embedding`, `audio`  
 
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embeddings, embedding.
+**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embedding.
 
 ---
 
 
 
-### [finetunes/multiberts-seed_2-20newsgroups](https://huggingface.co/finetunes/multiberts-seed_2-20newsgroups)
-**Author:** finetunes  
-**Task:** text classification  
-**License:** `apache-2.0` ✅ commercial use allowed  
+### [LIUM/sidiar-xtractor-ecapa-tdnn-c1024](https://huggingface.co/LIUM/sidiar-xtractor-ecapa-tdnn-c1024)
+**Author:** LIUM  
+**Task:** general  
+**License:** `cc-by-nc-sa-4.0` ⚠️ non-commercial  
 **Published:** 2026-12-20  
-**Languages:** en  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `bert`, `text-classification`, `multiberts`, `20newsgroups`, `reproducible`, `seed-2`, `dataset:SetFit/20_newsgroups`, `model-index`  
+**Tags:** `sidiar`, `speaker-verification`, `speaker-recognition`, `speaker-embedding`, `audio`  
 
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embeddings, embedding.
+**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embedding.
 
 ---
 
 
 
-### [finetunes/multiberts-seed_4-ag_news](https://huggingface.co/finetunes/multiberts-seed_4-ag_news)
-**Author:** finetunes  
-**Task:** text classification  
-**License:** `apache-2.0` ✅ commercial use allowed  
+### [LIUM/sidiar-xtractor-resnet221](https://huggingface.co/LIUM/sidiar-xtractor-resnet221)
+**Author:** LIUM  
+**Task:** general  
+**License:** `cc-by-nc-sa-4.0` ⚠️ non-commercial  
 **Published:** 2026-12-20  
-**Languages:** en  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `bert`, `text-classification`, `multiberts`, `ag_news`, `reproducible`, `seed-4`, `dataset:fancyzhx/ag_news`, `model-index`  
+**Tags:** `sidiar`, `speaker-verification`, `speaker-recognition`, `speaker-embedding`, `audio`  
 
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embeddings, embedding.
+**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embedding.
 
 ---
 
 
 
-### [finetunes/multiberts-seed_3-ag_news](https://huggingface.co/finetunes/multiberts-seed_3-ag_news)
-**Author:** finetunes  
-**Task:** text classification  
-**License:** `apache-2.0` ✅ commercial use allowed  
+### [LIUM/sidiar-xtractor-resnet152](https://huggingface.co/LIUM/sidiar-xtractor-resnet152)
+**Author:** LIUM  
+**Task:** general  
+**License:** `cc-by-nc-sa-4.0` ⚠️ non-commercial  
 **Published:** 2026-12-20  
-**Languages:** en  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `bert`, `text-classification`, `multiberts`, `ag_news`, `reproducible`, `seed-3`, `dataset:fancyzhx/ag_news`, `model-index`  
+**Tags:** `sidiar`, `speaker-verification`, `speaker-recognition`, `speaker-embedding`, `audio`  
 
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embeddings, embedding.
+**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embedding.
 
 ---
 
 
 
-### [finetunes/multiberts-seed_2-ag_news](https://huggingface.co/finetunes/multiberts-seed_2-ag_news)
-**Author:** finetunes  
-**Task:** text classification  
-**License:** `apache-2.0` ✅ commercial use allowed  
+### [LIUM/sidiar-xtractor-resnet101](https://huggingface.co/LIUM/sidiar-xtractor-resnet101)
+**Author:** LIUM  
+**Task:** general  
+**License:** `cc-by-nc-sa-4.0` ⚠️ non-commercial  
 **Published:** 2026-12-20  
-**Languages:** en  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `bert`, `text-classification`, `multiberts`, `ag_news`, `reproducible`, `seed-2`, `dataset:fancyzhx/ag_news`, `model-index`  
+**Tags:** `sidiar`, `speaker-verification`, `speaker-recognition`, `speaker-embedding`, `audio`  
 
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embeddings, embedding.
+**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embedding.
 
 ---
 
 
 
-### [finetunes/multiberts-seed_1-ag_news](https://huggingface.co/finetunes/multiberts-seed_1-ag_news)
-**Author:** finetunes  
-**Task:** text classification  
-**License:** `apache-2.0` ✅ commercial use allowed  
+### [LIUM/sidiar-xtractor-resnet34](https://huggingface.co/LIUM/sidiar-xtractor-resnet34)
+**Author:** LIUM  
+**Task:** general  
+**License:** `cc-by-nc-sa-4.0` ⚠️ non-commercial  
 **Published:** 2026-12-20  
-**Languages:** en  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `bert`, `text-classification`, `multiberts`, `ag_news`, `reproducible`, `seed-1`, `dataset:fancyzhx/ag_news`, `model-index`  
+**Tags:** `sidiar`, `speaker-verification`, `speaker-recognition`, `speaker-embedding`, `audio`  
 
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embeddings, embedding.
+**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embedding.
 
 ---
 
 
 
-### [finetunes/multiberts-seed_1-20newsgroups](https://huggingface.co/finetunes/multiberts-seed_1-20newsgroups)
-**Author:** finetunes  
-**Task:** text classification  
-**License:** `apache-2.0` ✅ commercial use allowed  
+### [SOTAagi2030/MyAwesomeModel-TestRepo](https://huggingface.co/SOTAagi2030/MyAwesomeModel-TestRepo)
+**Author:** SOTAagi2030  
+**Task:** feature extraction / embedding generation  
+**License:** `mit` ✅ commercial use allowed  
 **Published:** 2026-12-20  
-**Languages:** en  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `bert`, `text-classification`, `multiberts`, `20newsgroups`, `reproducible`, `seed-1`, `dataset:SetFit/20_newsgroups`, `model-index`  
+**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
 
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embeddings, embedding.
-
----
-
-
-
-### [finetunes/multiberts-seed_0-ag_news](https://huggingface.co/finetunes/multiberts-seed_0-ag_news)
-**Author:** finetunes  
-**Task:** text classification  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-12-20  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `bert`, `text-classification`, `multiberts`, `ag_news`, `reproducible`, `seed-0`, `dataset:fancyzhx/ag_news`, `model-index`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embeddings, embedding.
-
----
-
-
-
-### [RagingGirlAI/hexadragon-rsi-qwen4-35b-a3b-chiseled](https://huggingface.co/RagingGirlAI/hexadragon-rsi-qwen4-35b-a3b-chiseled)
-**Author:** RagingGirlAI  
-**Task:** image text to text  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Size:** ~3B (from model name)  
-**Published:** 2026-12-20  
-**Languages:** en, zh  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `hexadragon`, `hexadragon-series`, `hexadragon-rsi`, `qwen4`, `qwen4exp`, `chiseled`, `quantized`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: rag. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [finetunes/multiberts-seed_0-20newsgroups](https://huggingface.co/finetunes/multiberts-seed_0-20newsgroups)
-**Author:** finetunes  
-**Task:** text classification  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-12-20  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `bert`, `text-classification`, `multiberts`, `20newsgroups`, `reproducible`, `seed-0`, `dataset:SetFit/20_newsgroups`, `model-index`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embeddings, embedding.
+**Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
 
 
 
@@ -270,4 +280,4 @@
 
 ---
 
-*Generated by [model-tracker](https://github.com/busebircan/model-tracker) · 2026-12-20 11:53 UTC*
+*Generated by [model-tracker](https://github.com/busebircan/model-tracker) · 2026-12-20 17:05 UTC*
