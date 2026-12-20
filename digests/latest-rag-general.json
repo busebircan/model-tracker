@@ -1,86 +1,31 @@
 {
   "profile": "rag_general",
   "display_name": "Retrieval & Embeddings",
-  "run_at": "2026-12-20T17:05:14.915851+00:00",
-  "model_count": 19,
+  "run_at": "2026-12-20T21:21:21.521906+00:00",
+  "model_count": 5,
   "models": [
     {
-      "id": "toolathlon-eval-10/MyAwesomeModel-TestRepo",
-      "author": "toolathlon-eval-10",
-      "name": "MyAwesomeModel-TestRepo",
-      "created_at": "2026-12-20T16:58:32+00:00",
-      "last_modified": null,
-      "pipeline_tag": "feature-extraction",
-      "tags": [
-        "transformers",
-        "pytorch",
-        "bert",
-        "feature-extraction",
-        "license:mit",
-        "endpoints_compatible",
-        "region:us"
-      ],
-      "license": "mit",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/toolathlon-eval-10/MyAwesomeModel-TestRepo",
-      "description": null,
-      "languages": [],
-      "datasets": [],
-      "is_commercial": true,
-      "profile_match_reasons": [
-        "task match: feature-extraction"
-      ]
-    },
-    {
-      "id": "ToolathlonBot/MyAwesomeModel-TestRepo",
-      "author": "ToolathlonBot",
-      "name": "MyAwesomeModel-TestRepo",
-      "created_at": "2026-12-20T16:51:58+00:00",
-      "last_modified": null,
-      "pipeline_tag": "feature-extraction",
-      "tags": [
-        "transformers",
-        "pytorch",
-        "bert",
-        "feature-extraction",
-        "license:mit",
-        "endpoints_compatible",
-        "region:us"
-      ],
-      "license": "mit",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/ToolathlonBot/MyAwesomeModel-TestRepo",
-      "description": null,
-      "languages": [],
-      "datasets": [],
-      "is_commercial": true,
-      "profile_match_reasons": [
-        "task match: feature-extraction"
-      ]
-    },
-    {
-      "id": "Rose0826/bert-disaster-tweet-classification",
-      "author": "Rose0826",
-      "name": "bert-disaster-tweet-classification",
-      "created_at": "2026-12-20T16:48:43+00:00",
+      "id": "Jaydeb2025/ticket-router-banking77",
+      "author": "Jaydeb2025",
+      "name": "ticket-router-banking77",
+      "created_at": "2026-12-20T20:41:07+00:00",
       "last_modified": null,
       "pipeline_tag": "text-classification",
       "tags": [
         "transformers",
-        "onnx",
         "safetensors",
-        "bert",
+        "distilbert",
         "text-classification",
-        "disaster-tweets",
-        "transformers.js",
+        "intent-classification",
+        "customer-support",
+        "ticket-routing",
         "en",
-        "base_model:google-bert/bert-base-uncased",
-        "base_model:quantized:google-bert/bert-base-uncased",
+        "dataset:PolyAI/banking77",
+        "arxiv:2003.04807",
+        "base_model:distilbert/distilbert-base-uncased",
+        "base_model:finetune:distilbert/distilbert-base-uncased",
         "license:apache-2.0",
+        "model-index",
         "text-embeddings-inference",
         "endpoints_compatible",
         "region:us"
@@ -89,7 +34,7 @@
       "downloads": 0,
       "likes": 0,
       "params_billions": null,
-      "url": "https://huggingface.co/Rose0826/bert-disaster-tweet-classification",
+      "url": "https://huggingface.co/Jaydeb2025/ticket-router-banking77",
       "description": null,
       "languages": [
         "en"
@@ -101,10 +46,10 @@
       ]
     },
     {
-      "id": "Jomanne3/MyAwesomeModel-TestRepo",
-      "author": "Jomanne3",
+      "id": "karmaxteq/MyAwesomeModel-TestRepo",
+      "author": "karmaxteq",
       "name": "MyAwesomeModel-TestRepo",
-      "created_at": "2026-12-20T16:37:52+00:00",
+      "created_at": "2026-12-20T20:24:34+00:00",
       "last_modified": null,
       "pipeline_tag": "feature-extraction",
       "tags": [
@@ -120,7 +65,7 @@
       "downloads": 0,
       "likes": 0,
       "params_billions": null,
-      "url": "https://huggingface.co/Jomanne3/MyAwesomeModel-TestRepo",
+      "url": "https://huggingface.co/karmaxteq/MyAwesomeModel-TestRepo",
       "description": null,
       "languages": [],
       "datasets": [],
@@ -130,10 +75,42 @@
       ]
     },
     {
-      "id": "toolathlon-eval-15/MyAwesomeModel-TestRepo",
-      "author": "toolathlon-eval-15",
+      "id": "mhordiyenko/qwen3-4b-ua-gec-lora-paragraphs",
+      "author": "mhordiyenko",
+      "name": "qwen3-4b-ua-gec-lora-paragraphs",
+      "created_at": "2026-12-20T20:11:31+00:00",
+      "last_modified": null,
+      "pipeline_tag": "text-generation",
+      "tags": [
+        "peft",
+        "safetensors",
+        "base_model:adapter:Qwen/Qwen3-4B-Instruct-2507",
+        "lora",
+        "transformers",
+        "text-generation",
+        "conversational",
+        "arxiv:1910.09700",
+        "base_model:Qwen/Qwen3-4B-Instruct-2507",
+        "region:us"
+      ],
+      "license": null,
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/mhordiyenko/qwen3-4b-ua-gec-lora-paragraphs",
+      "description": null,
+      "languages": [],
+      "datasets": [],
+      "is_commercial": null,
+      "profile_match_reasons": [
+        "tag match: rag (name)"
+      ]
+    },
+    {
+      "id": "toolathlon-eval-13/MyAwesomeModel-TestRepo",
+      "author": "toolathlon-eval-13",
       "name": "MyAwesomeModel-TestRepo",
-      "created_at": "2026-12-20T16:30:52+00:00",
+      "created_at": "2026-12-20T20:04:05+00:00",
       "last_modified": null,
       "pipeline_tag": "feature-extraction",
       "tags": [
@@ -149,7 +126,7 @@
       "downloads": 0,
       "likes": 0,
       "params_billions": null,
-      "url": "https://huggingface.co/toolathlon-eval-15/MyAwesomeModel-TestRepo",
+      "url": "https://huggingface.co/toolathlon-eval-13/MyAwesomeModel-TestRepo",
       "description": null,
       "languages": [],
       "datasets": [],
@@ -159,10 +136,10 @@
       ]
     },
     {
-      "id": "chengze79/MyAwesomeModel-TestRepo",
-      "author": "chengze79",
+      "id": "toolathlon-eval-11/MyAwesomeModel-TestRepo",
+      "author": "toolathlon-eval-11",
       "name": "MyAwesomeModel-TestRepo",
-      "created_at": "2026-12-20T16:28:47+00:00",
+      "created_at": "2026-12-20T20:03:33+00:00",
       "last_modified": null,
       "pipeline_tag": "feature-extraction",
       "tags": [
@@ -178,398 +155,7 @@
       "downloads": 0,
       "likes": 0,
       "params_billions": null,
-      "url": "https://huggingface.co/chengze79/MyAwesomeModel-TestRepo",
-      "description": null,
-      "languages": [],
-      "datasets": [],
-      "is_commercial": true,
-      "profile_match_reasons": [
-        "task match: feature-extraction"
-      ]
-    },
-    {
-      "id": "HarfStudio/document-chat-models",
-      "author": "HarfStudio",
-      "name": "document-chat-models",
-      "created_at": "2026-12-20T16:25:56+00:00",
-      "last_modified": null,
-      "pipeline_tag": "sentence-similarity",
-      "tags": [
-        "gguf",
-        "llama.cpp",
-        "sentence-similarity",
-        "document-question-answering",
-        "base_model:Qwen/Qwen3.5-9B",
-        "base_model:quantized:Qwen/Qwen3.5-9B",
-        "license:apache-2.0",
-        "endpoints_compatible",
-        "region:us",
-        "feature-extraction"
-      ],
-      "license": "apache-2.0",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/HarfStudio/document-chat-models",
-      "description": null,
-      "languages": [],
-      "datasets": [],
-      "is_commercial": true,
-      "profile_match_reasons": [
-        "task match: sentence-similarity"
-      ]
-    },
-    {
-      "id": "LIUM/sidiar-xtractor-redimnet2-b3",
-      "author": "LIUM",
-      "name": "sidiar-xtractor-redimnet2-b3",
-      "created_at": "2026-12-20T16:24:47+00:00",
-      "last_modified": null,
-      "pipeline_tag": null,
-      "tags": [
-        "sidiar",
-        "safetensors",
-        "speaker-verification",
-        "speaker-recognition",
-        "speaker-embedding",
-        "audio",
-        "license:cc-by-nc-sa-4.0",
-        "region:us"
-      ],
-      "license": "cc-by-nc-sa-4.0",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/LIUM/sidiar-xtractor-redimnet2-b3",
-      "description": null,
-      "languages": [],
-      "datasets": [],
-      "is_commercial": false,
-      "profile_match_reasons": [
-        "tag match: embedding"
-      ]
-    },
-    {
-      "id": "LIUM/sidiar-xtractor-light-cnn-conformer",
-      "author": "LIUM",
-      "name": "sidiar-xtractor-light-cnn-conformer",
-      "created_at": "2026-12-20T16:24:39+00:00",
-      "last_modified": null,
-      "pipeline_tag": null,
-      "tags": [
-        "sidiar",
-        "safetensors",
-        "speaker-verification",
-        "speaker-recognition",
-        "speaker-embedding",
-        "audio",
-        "license:cc-by-nc-sa-4.0",
-        "region:us"
-      ],
-      "license": "cc-by-nc-sa-4.0",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/LIUM/sidiar-xtractor-light-cnn-conformer",
-      "description": null,
-      "languages": [],
-      "datasets": [],
-      "is_commercial": false,
-      "profile_match_reasons": [
-        "tag match: embedding"
-      ]
-    },
-    {
-      "id": "LIUM/sidiar-xtractor-ghostresnet",
-      "author": "LIUM",
-      "name": "sidiar-xtractor-ghostresnet",
-      "created_at": "2026-12-20T16:24:34+00:00",
-      "last_modified": null,
-      "pipeline_tag": null,
-      "tags": [
-        "sidiar",
-        "safetensors",
-        "speaker-verification",
-        "speaker-recognition",
-        "speaker-embedding",
-        "audio",
-        "license:cc-by-nc-sa-4.0",
-        "region:us"
-      ],
-      "license": "cc-by-nc-sa-4.0",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/LIUM/sidiar-xtractor-ghostresnet",
-      "description": null,
-      "languages": [],
-      "datasets": [],
-      "is_commercial": false,
-      "profile_match_reasons": [
-        "tag match: embedding"
-      ]
-    },
-    {
-      "id": "LIUM/sidiar-xtractor-ghostnetv2",
-      "author": "LIUM",
-      "name": "sidiar-xtractor-ghostnetv2",
-      "created_at": "2026-12-20T16:24:28+00:00",
-      "last_modified": null,
-      "pipeline_tag": null,
-      "tags": [
-        "sidiar",
-        "safetensors",
-        "speaker-verification",
-        "speaker-recognition",
-        "speaker-embedding",
-        "audio",
-        "license:cc-by-nc-sa-4.0",
-        "region:us"
-      ],
-      "license": "cc-by-nc-sa-4.0",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/LIUM/sidiar-xtractor-ghostnetv2",
-      "description": null,
-      "languages": [],
-      "datasets": [],
-      "is_commercial": false,
-      "profile_match_reasons": [
-        "tag match: embedding"
-      ]
-    },
-    {
-      "id": "LIUM/sidiar-xtractor-ghostnet",
-      "author": "LIUM",
-      "name": "sidiar-xtractor-ghostnet",
-      "created_at": "2026-12-20T16:24:22+00:00",
-      "last_modified": null,
-      "pipeline_tag": null,
-      "tags": [
-        "sidiar",
-        "safetensors",
-        "speaker-verification",
-        "speaker-recognition",
-        "speaker-embedding",
-        "audio",
-        "license:cc-by-nc-sa-4.0",
-        "region:us"
-      ],
-      "license": "cc-by-nc-sa-4.0",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/LIUM/sidiar-xtractor-ghostnet",
-      "description": null,
-      "languages": [],
-      "datasets": [],
-      "is_commercial": false,
-      "profile_match_reasons": [
-        "tag match: embedding"
-      ]
-    },
-    {
-      "id": "LIUM/sidiar-xtractor-ecapa2",
-      "author": "LIUM",
-      "name": "sidiar-xtractor-ecapa2",
-      "created_at": "2026-12-20T16:24:15+00:00",
-      "last_modified": null,
-      "pipeline_tag": null,
-      "tags": [
-        "sidiar",
-        "safetensors",
-        "speaker-verification",
-        "speaker-recognition",
-        "speaker-embedding",
-        "audio",
-        "license:cc-by-nc-sa-4.0",
-        "region:us"
-      ],
-      "license": "cc-by-nc-sa-4.0",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/LIUM/sidiar-xtractor-ecapa2",
-      "description": null,
-      "languages": [],
-      "datasets": [],
-      "is_commercial": false,
-      "profile_match_reasons": [
-        "tag match: embedding"
-      ]
-    },
-    {
-      "id": "LIUM/sidiar-xtractor-ecapa-tdnn-c1024",
-      "author": "LIUM",
-      "name": "sidiar-xtractor-ecapa-tdnn-c1024",
-      "created_at": "2026-12-20T16:24:09+00:00",
-      "last_modified": null,
-      "pipeline_tag": null,
-      "tags": [
-        "sidiar",
-        "safetensors",
-        "speaker-verification",
-        "speaker-recognition",
-        "speaker-embedding",
-        "audio",
-        "license:cc-by-nc-sa-4.0",
-        "region:us"
-      ],
-      "license": "cc-by-nc-sa-4.0",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/LIUM/sidiar-xtractor-ecapa-tdnn-c1024",
-      "description": null,
-      "languages": [],
-      "datasets": [],
-      "is_commercial": false,
-      "profile_match_reasons": [
-        "tag match: embedding"
-      ]
-    },
-    {
-      "id": "LIUM/sidiar-xtractor-resnet221",
-      "author": "LIUM",
-      "name": "sidiar-xtractor-resnet221",
-      "created_at": "2026-12-20T16:24:02+00:00",
-      "last_modified": null,
-      "pipeline_tag": null,
-      "tags": [
-        "sidiar",
-        "safetensors",
-        "speaker-verification",
-        "speaker-recognition",
-        "speaker-embedding",
-        "audio",
-        "license:cc-by-nc-sa-4.0",
-        "region:us"
-      ],
-      "license": "cc-by-nc-sa-4.0",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/LIUM/sidiar-xtractor-resnet221",
-      "description": null,
-      "languages": [],
-      "datasets": [],
-      "is_commercial": false,
-      "profile_match_reasons": [
-        "tag match: embedding"
-      ]
-    },
-    {
-      "id": "LIUM/sidiar-xtractor-resnet152",
-      "author": "LIUM",
-      "name": "sidiar-xtractor-resnet152",
-      "created_at": "2026-12-20T16:23:54+00:00",
-      "last_modified": null,
-      "pipeline_tag": null,
-      "tags": [
-        "sidiar",
-        "safetensors",
-        "speaker-verification",
-        "speaker-recognition",
-        "speaker-embedding",
-        "audio",
-        "license:cc-by-nc-sa-4.0",
-        "region:us"
-      ],
-      "license": "cc-by-nc-sa-4.0",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/LIUM/sidiar-xtractor-resnet152",
-      "description": null,
-      "languages": [],
-      "datasets": [],
-      "is_commercial": false,
-      "profile_match_reasons": [
-        "tag match: embedding"
-      ]
-    },
-    {
-      "id": "LIUM/sidiar-xtractor-resnet101",
-      "author": "LIUM",
-      "name": "sidiar-xtractor-resnet101",
-      "created_at": "2026-12-20T16:23:48+00:00",
-      "last_modified": null,
-      "pipeline_tag": null,
-      "tags": [
-        "sidiar",
-        "safetensors",
-        "speaker-verification",
-        "speaker-recognition",
-        "speaker-embedding",
-        "audio",
-        "license:cc-by-nc-sa-4.0",
-        "region:us"
-      ],
-      "license": "cc-by-nc-sa-4.0",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/LIUM/sidiar-xtractor-resnet101",
-      "description": null,
-      "languages": [],
-      "datasets": [],
-      "is_commercial": false,
-      "profile_match_reasons": [
-        "tag match: embedding"
-      ]
-    },
-    {
-      "id": "LIUM/sidiar-xtractor-resnet34",
-      "author": "LIUM",
-      "name": "sidiar-xtractor-resnet34",
-      "created_at": "2026-12-20T16:23:41+00:00",
-      "last_modified": null,
-      "pipeline_tag": null,
-      "tags": [
-        "sidiar",
-        "safetensors",
-        "speaker-verification",
-        "speaker-recognition",
-        "speaker-embedding",
-        "audio",
-        "license:cc-by-nc-sa-4.0",
-        "region:us"
-      ],
-      "license": "cc-by-nc-sa-4.0",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/LIUM/sidiar-xtractor-resnet34",
-      "description": null,
-      "languages": [],
-      "datasets": [],
-      "is_commercial": false,
-      "profile_match_reasons": [
-        "tag match: embedding"
-      ]
-    },
-    {
-      "id": "SOTAagi2030/MyAwesomeModel-TestRepo",
-      "author": "SOTAagi2030",
-      "name": "MyAwesomeModel-TestRepo",
-      "created_at": "2026-12-20T16:11:17+00:00",
-      "last_modified": null,
-      "pipeline_tag": "feature-extraction",
-      "tags": [
-        "transformers",
-        "pytorch",
-        "bert",
-        "feature-extraction",
-        "license:mit",
-        "endpoints_compatible",
-        "region:us"
-      ],
-      "license": "mit",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/SOTAagi2030/MyAwesomeModel-TestRepo",
+      "url": "https://huggingface.co/toolathlon-eval-11/MyAwesomeModel-TestRepo",
       "description": null,
       "languages": [],
       "datasets": [],
