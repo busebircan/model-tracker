@@ -34997,6 +34997,101 @@
           ]
         }
       }
+    },
+    {
+      "run_at": "2026-12-21T16:29:41.146995+00:00",
+      "profiles": {
+        "agent_and_tool": {
+          "model_count": 95,
+          "top_tags": [
+            "region:us",
+            "endpoints_compatible",
+            "transformers",
+            "safetensors",
+            "gguf",
+            "conversational",
+            "en",
+            "image-text-to-text",
+            "text-generation-inference",
+            "qwen2_5_vl"
+          ]
+        },
+        "vision_and_edge": {
+          "model_count": 81,
+          "top_tags": [
+            "region:us",
+            "gguf",
+            "endpoints_compatible",
+            "conversational",
+            "en",
+            "transformers",
+            "safetensors",
+            "onnx",
+            "imatrix",
+            "llama.cpp"
+          ]
+        },
+        "ie_supply_chain": {
+          "model_count": 24,
+          "top_tags": [
+            "text-generation",
+            "region:us",
+            "conversational",
+            "safetensors",
+            "transformers",
+            "en",
+            "gguf",
+            "quantized",
+            "ollama",
+            "endpoints_compatible"
+          ]
+        },
+        "rag_general": {
+          "model_count": 18,
+          "top_tags": [
+            "region:us",
+            "safetensors",
+            "endpoints_compatible",
+            "bert",
+            "transformers",
+            "feature-extraction",
+            "pytorch",
+            "tysirai",
+            "hosted",
+            "medical/retina/embedding"
+          ]
+        },
+        "personal_research": {
+          "model_count": 28,
+          "top_tags": [
+            "region:us",
+            "text-generation",
+            "conversational",
+            "transformers",
+            "safetensors",
+            "en",
+            "endpoints_compatible",
+            "gguf",
+            "ollama",
+            "text-classification"
+          ]
+        },
+        "safety_security": {
+          "model_count": 71,
+          "top_tags": [
+            "region:us",
+            "endpoints_compatible",
+            "transformers",
+            "safetensors",
+            "conversational",
+            "gguf",
+            "image-text-to-text",
+            "text-generation-inference",
+            "en",
+            "qwen2_5_vl"
+          ]
+        }
+      }
     }
   ]
 }
