@@ -1,78 +1,120 @@
 # Model Tracker Digest — Retrieval & Embeddings
 
-**Date:** 2026-12-20  
-**Run timestamp:** 2026-12-20 21:21 UTC  
+**Date:** 2026-12-21  
+**Run timestamp:** 2026-12-21 04:57 UTC  
 **Profile:** Retrieval & Embeddings  
 **Description:** Embeddings, rerankers, long-context, chunking-friendly models for RAG pipelines  
 **License filter:** All licenses (no restriction)  
-**New models found:** 5
+**New models found:** 8
 
 ---
 
 
 
-### [Jaydeb2025/ticket-router-banking77](https://huggingface.co/Jaydeb2025/ticket-router-banking77)
-**Author:** Jaydeb2025  
-**Task:** text classification  
+### [Qdrant/polaris-embed-base-en-v1](https://huggingface.co/Qdrant/polaris-embed-base-en-v1)
+**Author:** Qdrant  
+**Task:** feature extraction / embedding generation  
 **License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-12-20  
+**Published:** 2026-12-21  
 **Languages:** en  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `distilbert`, `text-classification`, `intent-classification`, `customer-support`, `ticket-routing`, `dataset:PolyAI/banking77`, `model-index`, `text-embeddings-inference`  
+**Tags:** `onnx`, `modernbert`, `sentence-embeddings`, `text-embeddings`, `retrieval`, `qdrant`, `fastembed`, `feature-extraction`  
 
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embeddings, embedding.
+**Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction, tag match: embeddings, embedding, retrieval. Capabilities: available in quantized/offline-friendly formats; designed for RAG / retrieval use cases; produces dense embeddings for semantic search.
 
 ---
 
 
 
-### [karmaxteq/MyAwesomeModel-TestRepo](https://huggingface.co/karmaxteq/MyAwesomeModel-TestRepo)
-**Author:** karmaxteq  
-**Task:** feature extraction / embedding generation  
-**License:** `mit` ✅ commercial use allowed  
-**Published:** 2026-12-20  
+### [tysirai/Hibou-L](https://huggingface.co/tysirai/Hibou-L)
+**Author:** tysirai  
+**Task:** general  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-12-21  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
+**Tags:** `tysirai`, `hosted`, `medical/histopathology/embedding`  
 
-**Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
+**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embedding.
 
 ---
 
 
 
-### [mhordiyenko/qwen3-4b-ua-gec-lora-paragraphs](https://huggingface.co/mhordiyenko/qwen3-4b-ua-gec-lora-paragraphs)
-**Author:** mhordiyenko  
-**Task:** text generation / language modelling  
+### [tysirai/Hibou-B](https://huggingface.co/tysirai/Hibou-B)
+**Author:** tysirai  
+**Task:** general  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-12-21  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `tysirai`, `hosted`, `medical/histopathology/embedding`  
+
+**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embedding.
+
+---
+
+
+
+### [tysirai/Prov-GigaPath](https://huggingface.co/tysirai/Prov-GigaPath)
+**Author:** tysirai  
+**Task:** general  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-12-21  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `tysirai`, `hosted`, `medical/histopathology/embedding`  
+
+**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embedding.
+
+---
+
+
+
+### [tysirai/Virchow](https://huggingface.co/tysirai/Virchow)
+**Author:** tysirai  
+**Task:** general  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-12-21  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `tysirai`, `hosted`, `medical/histopathology/embedding`  
+
+**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embedding.
+
+---
+
+
+
+### [tysirai/H-optimus-0](https://huggingface.co/tysirai/H-optimus-0)
+**Author:** tysirai  
+**Task:** general  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-12-21  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `tysirai`, `hosted`, `medical/histopathology/embedding`  
+
+**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embedding.
+
+---
+
+
+
+### [guangzhaoli/DragAV](https://huggingface.co/guangzhaoli/DragAV)
+**Author:** guangzhaoli  
+**Task:** general  
 **License:** `unspecified` ❓ license not confirmed  
-**Published:** 2026-12-20  
+**Published:** 2026-12-21  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `peft`, `lora`, `text-generation`, `conversational`  
+**Tags:** `dragav`, `audio-video-generation`, `motion-control`  
 
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: rag (name).
+**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: rag.
 
 ---
 
 
 
-### [toolathlon-eval-13/MyAwesomeModel-TestRepo](https://huggingface.co/toolathlon-eval-13/MyAwesomeModel-TestRepo)
-**Author:** toolathlon-eval-13  
+### [ToolathlonBot/MyAwesomeModel-TestRepo](https://huggingface.co/ToolathlonBot/MyAwesomeModel-TestRepo)
+**Author:** ToolathlonBot  
 **Task:** feature extraction / embedding generation  
 **License:** `mit` ✅ commercial use allowed  
-**Published:** 2026-12-20  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
-
----
-
-
-
-### [toolathlon-eval-11/MyAwesomeModel-TestRepo](https://huggingface.co/toolathlon-eval-11/MyAwesomeModel-TestRepo)
-**Author:** toolathlon-eval-11  
-**Task:** feature extraction / embedding generation  
-**License:** `mit` ✅ commercial use allowed  
-**Published:** 2026-12-20  
+**Published:** 2026-12-21  
 **Popularity:** 0 downloads · 0 likes  
 **Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
 
@@ -84,4 +126,4 @@
 
 ---
 
-*Generated by [model-tracker](https://github.com/busebircan/model-tracker) · 2026-12-20 21:21 UTC*
+*Generated by [model-tracker](https://github.com/busebircan/model-tracker) · 2026-12-21 04:57 UTC*
