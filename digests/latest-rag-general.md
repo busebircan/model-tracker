@@ -1,11 +1,11 @@
 # Model Tracker Digest — Retrieval & Embeddings
 
 **Date:** 2026-12-21  
-**Run timestamp:** 2026-12-21 14:45 UTC  
+**Run timestamp:** 2026-12-21 22:27 UTC  
 **Profile:** Retrieval & Embeddings  
 **Description:** Embeddings, rerankers, long-context, chunking-friendly models for RAG pipelines  
 **License filter:** All licenses (no restriction)  
-**New models found:** 18
+**New models found:** 17
 
 ---
 
@@ -25,97 +25,14 @@
 
 
 
-### [stannum13/Locus-Inkling-Industrial-Search-v1](https://huggingface.co/stannum13/Locus-Inkling-Industrial-Search-v1)
-**Author:** stannum13  
-**Task:** image feature extraction / visual embeddings  
-**License:** `unspecified` ❓ license not confirmed  
-**Published:** 2026-12-21  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `lora`, `image-retrieval`, `industrial-inspection`, `computer-vision`, `image-feature-extraction`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via task match: image-feature-extraction, tag match: retrieval.
-
----
-
-
-
-### [david123TJP/MyAwesomeModel-TestRepo](https://huggingface.co/david123TJP/MyAwesomeModel-TestRepo)
-**Author:** david123TJP  
-**Task:** feature extraction / embedding generation  
-**License:** `mit` ✅ commercial use allowed  
-**Published:** 2026-12-21  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
-
----
-
-
-
-### [abooka8/ATOM-BERT-Eco-RC4](https://huggingface.co/abooka8/ATOM-BERT-Eco-RC4)
-**Author:** abooka8  
+### [Lidor-Mashiach/NLI-DkNN-ModernBERT-large-ANLI](https://huggingface.co/Lidor-Mashiach/NLI-DkNN-ModernBERT-large-ANLI)
+**Author:** Lidor-Mashiach  
 **Task:** text classification  
-**License:** `other` ❓ license not confirmed  
+**License:** `cc-by-nc-4.0` ⚠️ non-commercial  
 **Published:** 2026-12-21  
 **Languages:** en  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `onnx`, `bert`, `onnxruntime`, `int8`, `sentiment-analysis`, `cpu`, `text-classification`, `text-embeddings-inference`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embeddings, embedding. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [rajnish032/my-awesome-model](https://huggingface.co/rajnish032/my-awesome-model)
-**Author:** rajnish032  
-**Task:** feature extraction / embedding generation  
-**License:** `unspecified` ❓ license not confirmed  
-**Published:** 2026-12-21  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
-
----
-
-
-
-### [encoder-lab/civil-protection-it-e5-small-onnx-q8](https://huggingface.co/encoder-lab/civil-protection-it-e5-small-onnx-q8)
-**Author:** encoder-lab  
-**Task:** feature extraction / embedding generation  
-**License:** `mit` ✅ commercial use allowed  
-**Published:** 2026-12-21  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `transformers.js`, `onnx`, `bert`, `feature-extraction`, `int8`, `quantized`, `fine-tuned`, `encoderlab.dev`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction. Capabilities: available in quantized/offline-friendly formats; produces dense embeddings for semantic search.
-
----
-
-
-
-### [RagingGirlAI/HexaDragon-Windows-hd3-core-engine](https://huggingface.co/RagingGirlAI/HexaDragon-Windows-hd3-core-engine)
-**Author:** RagingGirlAI  
-**Task:** general  
-**License:** `unspecified` ❓ license not confirmed  
-**Published:** 2026-12-21  
-**Popularity:** 0 downloads · 0 likes  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: rag (name).
-
----
-
-
-
-### [konji2/roberta-GE-curriculum-baseline](https://huggingface.co/konji2/roberta-GE-curriculum-baseline)
-**Author:** konji2  
-**Task:** text classification  
-**License:** `unspecified` ❓ license not confirmed  
-**Published:** 2026-12-21  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `roberta`, `text-classification`, `text-embeddings-inference`, `endpoints_compatible`  
+**Tags:** `modernbert`, `text-classification`, `natural-language-inference`, `nli`, `interpretability`, `deep-k-nearest-neighbors`, `paraphrase-robustness`, `seed-2134331396`  
 
 **Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embeddings, embedding.
 
@@ -123,14 +40,14 @@
 
 
 
-### [irasalsabila/indodialect-indobert](https://huggingface.co/irasalsabila/indodialect-indobert)
-**Author:** irasalsabila  
+### [Lidor-Mashiach/NLI-DkNN-ModernBERT-large-MNLI](https://huggingface.co/Lidor-Mashiach/NLI-DkNN-ModernBERT-large-MNLI)
+**Author:** Lidor-Mashiach  
 **Task:** text classification  
 **License:** `apache-2.0` ✅ commercial use allowed  
 **Published:** 2026-12-21  
-**Languages:** id  
+**Languages:** en  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `bert`, `text-classification`, `indonesian`, `dialect-identification`, `indodialect`, `id`, `text-embeddings-inference`, `endpoints_compatible`  
+**Tags:** `modernbert`, `text-classification`, `natural-language-inference`, `nli`, `interpretability`, `deep-k-nearest-neighbors`, `paraphrase-robustness`, `seed-2134331396`  
 
 **Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embeddings, embedding.
 
@@ -138,129 +55,207 @@
 
 
 
-### [toolathlon-eval-04/MyAwesomeModel-TestRepo](https://huggingface.co/toolathlon-eval-04/MyAwesomeModel-TestRepo)
-**Author:** toolathlon-eval-04  
-**Task:** feature extraction / embedding generation  
-**License:** `mit` ✅ commercial use allowed  
-**Published:** 2026-12-21  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
-
----
-
-
-
-### [nel020513/word2energy-v3](https://huggingface.co/nel020513/word2energy-v3)
-**Author:** nel020513  
-**Task:** general  
-**License:** `unspecified` ❓ license not confirmed  
+### [Lidor-Mashiach/NLI-DkNN-ModernBERT-large-SNLI](https://huggingface.co/Lidor-Mashiach/NLI-DkNN-ModernBERT-large-SNLI)
+**Author:** Lidor-Mashiach  
+**Task:** text classification  
+**License:** `apache-2.0` ✅ commercial use allowed  
 **Published:** 2026-12-21  
 **Languages:** en  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `word-embedding`, `energy-based-model`, `ising`, `knowledge-distillation`, `thrml`  
+**Tags:** `modernbert`, `text-classification`, `natural-language-inference`, `nli`, `interpretability`, `deep-k-nearest-neighbors`, `paraphrase-robustness`, `seed-2134331396`  
 
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embedding.
-
----
-
-
-
-### [tysirai/UrFound](https://huggingface.co/tysirai/UrFound)
-**Author:** tysirai  
-**Task:** general  
-**License:** `mit` ✅ commercial use allowed  
-**Published:** 2026-12-21  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `tysirai`, `hosted`, `medical/retina/embedding`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embedding.
+**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embeddings, embedding.
 
 ---
 
 
 
-### [tysirai/RETFound-DINOv2-MEH](https://huggingface.co/tysirai/RETFound-DINOv2-MEH)
-**Author:** tysirai  
-**Task:** general  
-**License:** `cc-by-nc-4.0` ⚠️ non-commercial  
-**Published:** 2026-12-21  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `tysirai`, `hosted`, `medical/retina/embedding`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embedding.
-
----
-
-
-
-### [tysirai/RETFound-MAE-CFP](https://huggingface.co/tysirai/RETFound-MAE-CFP)
-**Author:** tysirai  
-**Task:** general  
-**License:** `cc-by-nc-4.0` ⚠️ non-commercial  
-**Published:** 2026-12-21  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `tysirai`, `hosted`, `medical/retina/embedding`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embedding.
-
----
-
-
-
-### [tysirai/FLAIR](https://huggingface.co/tysirai/FLAIR)
-**Author:** tysirai  
-**Task:** general  
+### [alekxdias/BumbaLM-Embedding-4B-completo-dificeis](https://huggingface.co/alekxdias/BumbaLM-Embedding-4B-completo-dificeis)
+**Author:** alekxdias  
+**Task:** sentence similarity and semantic search  
 **License:** `apache-2.0` ✅ commercial use allowed  
 **Published:** 2026-12-21  
+**Languages:** pt  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `tysirai`, `hosted`, `medical/retina/embedding`  
+**Tags:** `sentence-transformers`, `qwen3`, `legal`, `brazilian-portuguese`, `embeddings`, `retrieval`, `sentence-similarity`, `pt`  
 
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embedding.
+**Why relevant:** Matched for **Retrieval & Embeddings** via task match: sentence-similarity, tag match: embeddings, embedding, sentence-transformers, retrieval. Capabilities: designed for RAG / retrieval use cases; produces dense embeddings for semantic search.
 
 ---
 
 
 
-### [rayrachman/nutriscale-sppg-3b-gguf](https://huggingface.co/rayrachman/nutriscale-sppg-3b-gguf)
-**Author:** rayrachman  
-**Task:** general  
+### [alekxdias/BumbaLM-Embedding-4B-completo-aleatorios](https://huggingface.co/alekxdias/BumbaLM-Embedding-4B-completo-aleatorios)
+**Author:** alekxdias  
+**Task:** sentence similarity and semantic search  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-12-21  
+**Languages:** pt  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `sentence-transformers`, `qwen3`, `legal`, `brazilian-portuguese`, `embeddings`, `retrieval`, `sentence-similarity`, `pt`  
+
+**Why relevant:** Matched for **Retrieval & Embeddings** via task match: sentence-similarity, tag match: embeddings, embedding, sentence-transformers, retrieval. Capabilities: designed for RAG / retrieval use cases; produces dense embeddings for semantic search.
+
+---
+
+
+
+### [Abel715/Qwen4-35B-A3B-abliterated-UD-GGUF](https://huggingface.co/Abel715/Qwen4-35B-A3B-abliterated-UD-GGUF)
+**Author:** Abel715  
+**Task:** image text to text  
 **License:** `apache-2.0` ✅ commercial use allowed  
 **Size:** ~3B (from model name)  
 **Published:** 2026-12-21  
-**Languages:** id  
+**Languages:** en, zh  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `qwen2`, `llama.cpp`, `llama-cpp`, `unsloth`, `qwen2.5`, `rag`, `tool-calling`  
+**Tags:** `gguf`, `llama-cpp`, `abliterated`, `uncensored`, `quantization`, `tensor-transplant`, `unsloth`, `dynamic`  
 
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: rag. Capabilities: available in quantized/offline-friendly formats; designed for RAG / retrieval use cases.
+**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: long-context. Capabilities: available in quantized/offline-friendly formats.
 
 ---
 
 
 
-### [neocia/tetragrammaton-flr-canv3](https://huggingface.co/neocia/tetragrammaton-flr-canv3)
-**Author:** neocia  
-**Task:** general  
+### [Lidor-Mashiach/NLI-DkNN-RoBERTa-large-ANLI](https://huggingface.co/Lidor-Mashiach/NLI-DkNN-RoBERTa-large-ANLI)
+**Author:** Lidor-Mashiach  
+**Task:** text classification  
+**License:** `cc-by-nc-4.0` ⚠️ non-commercial  
+**Published:** 2026-12-21  
+**Languages:** en  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `roberta`, `text-classification`, `natural-language-inference`, `nli`, `interpretability`, `deep-k-nearest-neighbors`, `paraphrase-robustness`, `seed-2134331396`  
+
+**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embeddings, embedding.
+
+---
+
+
+
+### [BashirEmran/ScoreVision-v23](https://huggingface.co/BashirEmran/ScoreVision-v23)
+**Author:** BashirEmran  
+**Task:** object detection  
 **License:** `unspecified` ❓ license not confirmed  
 **Published:** 2026-12-21  
 **Popularity:** 0 downloads · 0 likes  
+**Tags:** `onnx`, `sn44`, `beverage`, `object-detection`  
 
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: rag (name).
+**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: rag. Capabilities: available in quantized/offline-friendly formats.
 
 ---
 
 
 
-### [ParagPhatak/wan22-fun-control-14b-4step-fp16](https://huggingface.co/ParagPhatak/wan22-fun-control-14b-4step-fp16)
-**Author:** ParagPhatak  
-**Task:** general  
-**License:** `unspecified` ❓ license not confirmed  
-**Size:** ~14B (from model name)  
+### [Lidor-Mashiach/NLI-DkNN-RoBERTa-large-SNLI](https://huggingface.co/Lidor-Mashiach/NLI-DkNN-RoBERTa-large-SNLI)
+**Author:** Lidor-Mashiach  
+**Task:** text classification  
+**License:** `mit` ✅ commercial use allowed  
+**Published:** 2026-12-21  
+**Languages:** en  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `roberta`, `text-classification`, `natural-language-inference`, `nli`, `interpretability`, `deep-k-nearest-neighbors`, `paraphrase-robustness`, `seed-2134331396`  
+
+**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embeddings, embedding.
+
+---
+
+
+
+### [Lidor-Mashiach/NLI-DkNN-BERT-base-ANLI](https://huggingface.co/Lidor-Mashiach/NLI-DkNN-BERT-base-ANLI)
+**Author:** Lidor-Mashiach  
+**Task:** text classification  
+**License:** `cc-by-nc-4.0` ⚠️ non-commercial  
+**Published:** 2026-12-21  
+**Languages:** en  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `bert`, `text-classification`, `natural-language-inference`, `nli`, `interpretability`, `deep-k-nearest-neighbors`, `paraphrase-robustness`, `seed-2134331396`  
+
+**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embeddings, embedding.
+
+---
+
+
+
+### [kuym/phase-supervisor](https://huggingface.co/kuym/phase-supervisor)
+**Author:** kuym  
+**Task:** feature extraction / embedding generation  
+**License:** `apache-2.0` ✅ commercial use allowed  
 **Published:** 2026-12-21  
 **Popularity:** 0 downloads · 0 likes  
+**Tags:** `semanticgyro`, `llm-agents`, `deterministic`, `memory`, `controller`, `autonomous-agents`, `phase-tensor`, `feature-extraction`  
 
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: rag (name).
+**Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
+
+---
+
+
+
+### [Lidor-Mashiach/NLI-DkNN-BERT-base-MNLI](https://huggingface.co/Lidor-Mashiach/NLI-DkNN-BERT-base-MNLI)
+**Author:** Lidor-Mashiach  
+**Task:** text classification  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-12-21  
+**Languages:** en  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `bert`, `text-classification`, `natural-language-inference`, `nli`, `interpretability`, `deep-k-nearest-neighbors`, `paraphrase-robustness`, `seed-2134331396`  
+
+**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embeddings, embedding.
+
+---
+
+
+
+### [alekxdias/BumbaLM-Embedding-4B-completo-inbatch](https://huggingface.co/alekxdias/BumbaLM-Embedding-4B-completo-inbatch)
+**Author:** alekxdias  
+**Task:** sentence similarity and semantic search  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-12-21  
+**Languages:** pt  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `sentence-transformers`, `qwen3`, `legal`, `brazilian-portuguese`, `embeddings`, `retrieval`, `sentence-similarity`, `pt`  
+
+**Why relevant:** Matched for **Retrieval & Embeddings** via task match: sentence-similarity, tag match: embeddings, embedding, sentence-transformers, retrieval. Capabilities: designed for RAG / retrieval use cases; produces dense embeddings for semantic search.
+
+---
+
+
+
+### [shdlah/MyAwesomeModel-TestRepo](https://huggingface.co/shdlah/MyAwesomeModel-TestRepo)
+**Author:** shdlah  
+**Task:** feature extraction / embedding generation  
+**License:** `mit` ✅ commercial use allowed  
+**Published:** 2026-12-21  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
+
+**Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
+
+---
+
+
+
+### [bthe0/hrag-reader-0.6b-v2-gguf](https://huggingface.co/bthe0/hrag-reader-0.6b-v2-gguf)
+**Author:** bthe0  
+**Task:** general  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-12-21  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `gguf`, `code-rag`, `extractive-rag`, `qwen3`, `hybrid-rag`, `endpoints_compatible`, `conversational`  
+
+**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: rag. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [bthe0/provence-code-debertav3-small](https://huggingface.co/bthe0/provence-code-debertav3-small)
+**Author:** bthe0  
+**Task:** general  
+**License:** `mit` ✅ commercial use allowed  
+**Published:** 2026-12-21  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `Provence`, `code-rag`, `context-pruning`, `deberta-v3`, `hybrid-rag`, `custom_code`  
+
+**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: rag.
 
 
 
@@ -268,4 +263,4 @@
 
 ---
 
-*Generated by [model-tracker](https://github.com/busebircan/model-tracker) · 2026-12-21 14:45 UTC*
+*Generated by [model-tracker](https://github.com/busebircan/model-tracker) · 2026-12-21 22:27 UTC*
