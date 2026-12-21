@@ -1,224 +1,14 @@
 {
   "profile": "rag_general",
   "display_name": "Retrieval & Embeddings",
-  "run_at": "2026-12-21T04:57:59.201823+00:00",
-  "model_count": 8,
+  "run_at": "2026-12-21T14:45:50.922696+00:00",
+  "model_count": 18,
   "models": [
     {
-      "id": "Qdrant/polaris-embed-base-en-v1",
-      "author": "Qdrant",
-      "name": "polaris-embed-base-en-v1",
-      "created_at": "2026-12-21T04:55:50+00:00",
-      "last_modified": null,
-      "pipeline_tag": "feature-extraction",
-      "tags": [
-        "onnx",
-        "modernbert",
-        "sentence-embeddings",
-        "text-embeddings",
-        "retrieval",
-        "qdrant",
-        "fastembed",
-        "feature-extraction",
-        "en",
-        "base_model:Alibaba-NLP/gte-modernbert-base",
-        "base_model:quantized:Alibaba-NLP/gte-modernbert-base",
-        "license:apache-2.0",
-        "text-embeddings-inference",
-        "endpoints_compatible",
-        "region:us"
-      ],
-      "license": "apache-2.0",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/Qdrant/polaris-embed-base-en-v1",
-      "description": null,
-      "languages": [
-        "en"
-      ],
-      "datasets": [],
-      "is_commercial": true,
-      "profile_match_reasons": [
-        "task match: feature-extraction",
-        "tag match: embeddings, embedding, retrieval"
-      ]
-    },
-    {
-      "id": "tysirai/Hibou-L",
-      "author": "tysirai",
-      "name": "Hibou-L",
-      "created_at": "2026-12-21T04:50:12+00:00",
-      "last_modified": null,
-      "pipeline_tag": null,
-      "tags": [
-        "tysirai",
-        "safetensors",
-        "hosted",
-        "medical/histopathology/embedding",
-        "arxiv:2406.05074",
-        "license:apache-2.0",
-        "region:us"
-      ],
-      "license": "apache-2.0",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/tysirai/Hibou-L",
-      "description": null,
-      "languages": [],
-      "datasets": [],
-      "is_commercial": true,
-      "profile_match_reasons": [
-        "tag match: embedding"
-      ]
-    },
-    {
-      "id": "tysirai/Hibou-B",
-      "author": "tysirai",
-      "name": "Hibou-B",
-      "created_at": "2026-12-21T04:50:07+00:00",
-      "last_modified": null,
-      "pipeline_tag": null,
-      "tags": [
-        "tysirai",
-        "safetensors",
-        "hosted",
-        "medical/histopathology/embedding",
-        "arxiv:2406.05074",
-        "license:apache-2.0",
-        "region:us"
-      ],
-      "license": "apache-2.0",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/tysirai/Hibou-B",
-      "description": null,
-      "languages": [],
-      "datasets": [],
-      "is_commercial": true,
-      "profile_match_reasons": [
-        "tag match: embedding"
-      ]
-    },
-    {
-      "id": "tysirai/Prov-GigaPath",
-      "author": "tysirai",
-      "name": "Prov-GigaPath",
-      "created_at": "2026-12-21T04:50:03+00:00",
-      "last_modified": null,
-      "pipeline_tag": null,
-      "tags": [
-        "tysirai",
-        "safetensors",
-        "hosted",
-        "medical/histopathology/embedding",
-        "license:apache-2.0",
-        "region:us"
-      ],
-      "license": "apache-2.0",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/tysirai/Prov-GigaPath",
-      "description": null,
-      "languages": [],
-      "datasets": [],
-      "is_commercial": true,
-      "profile_match_reasons": [
-        "tag match: embedding"
-      ]
-    },
-    {
-      "id": "tysirai/Virchow",
-      "author": "tysirai",
-      "name": "Virchow",
-      "created_at": "2026-12-21T04:49:58+00:00",
-      "last_modified": null,
-      "pipeline_tag": null,
-      "tags": [
-        "tysirai",
-        "safetensors",
-        "hosted",
-        "medical/histopathology/embedding",
-        "license:apache-2.0",
-        "region:us"
-      ],
-      "license": "apache-2.0",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/tysirai/Virchow",
-      "description": null,
-      "languages": [],
-      "datasets": [],
-      "is_commercial": true,
-      "profile_match_reasons": [
-        "tag match: embedding"
-      ]
-    },
-    {
-      "id": "tysirai/H-optimus-0",
-      "author": "tysirai",
-      "name": "H-optimus-0",
-      "created_at": "2026-12-21T04:49:52+00:00",
-      "last_modified": null,
-      "pipeline_tag": null,
-      "tags": [
-        "tysirai",
-        "safetensors",
-        "hosted",
-        "medical/histopathology/embedding",
-        "license:apache-2.0",
-        "region:us"
-      ],
-      "license": "apache-2.0",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/tysirai/H-optimus-0",
-      "description": null,
-      "languages": [],
-      "datasets": [],
-      "is_commercial": true,
-      "profile_match_reasons": [
-        "tag match: embedding"
-      ]
-    },
-    {
-      "id": "guangzhaoli/DragAV",
-      "author": "guangzhaoli",
-      "name": "DragAV",
-      "created_at": "2026-12-21T04:39:16+00:00",
-      "last_modified": null,
-      "pipeline_tag": null,
-      "tags": [
-        "dragav",
-        "audio-video-generation",
-        "motion-control",
-        "base_model:MiniMaxAI/MiniMax-H3",
-        "base_model:adapter:MiniMaxAI/MiniMax-H3",
-        "region:us"
-      ],
-      "license": null,
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/guangzhaoli/DragAV",
-      "description": null,
-      "languages": [],
-      "datasets": [],
-      "is_commercial": null,
-      "profile_match_reasons": [
-        "tag match: rag"
-      ]
-    },
-    {
-      "id": "ToolathlonBot/MyAwesomeModel-TestRepo",
-      "author": "ToolathlonBot",
+      "id": "SOTAagi2030/MyAwesomeModel-TestRepo",
+      "author": "SOTAagi2030",
       "name": "MyAwesomeModel-TestRepo",
-      "created_at": "2026-12-21T03:57:59+00:00",
+      "created_at": "2026-12-21T14:41:54+00:00",
       "last_modified": null,
       "pipeline_tag": "feature-extraction",
       "tags": [
@@ -234,13 +24,526 @@
       "downloads": 0,
       "likes": 0,
       "params_billions": null,
-      "url": "https://huggingface.co/ToolathlonBot/MyAwesomeModel-TestRepo",
+      "url": "https://huggingface.co/SOTAagi2030/MyAwesomeModel-TestRepo",
       "description": null,
       "languages": [],
       "datasets": [],
       "is_commercial": true,
       "profile_match_reasons": [
         "task match: feature-extraction"
+      ]
+    },
+    {
+      "id": "stannum13/Locus-Inkling-Industrial-Search-v1",
+      "author": "stannum13",
+      "name": "Locus-Inkling-Industrial-Search-v1",
+      "created_at": "2026-12-21T14:37:59+00:00",
+      "last_modified": null,
+      "pipeline_tag": "image-feature-extraction",
+      "tags": [
+        "safetensors",
+        "lora",
+        "image-retrieval",
+        "industrial-inspection",
+        "computer-vision",
+        "pytorch",
+        "image-feature-extraction",
+        "base_model:thinkingmachines/Inkling-2-Mini",
+        "base_model:adapter:thinkingmachines/Inkling-2-Mini",
+        "region:us"
+      ],
+      "license": null,
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/stannum13/Locus-Inkling-Industrial-Search-v1",
+      "description": null,
+      "languages": [],
+      "datasets": [],
+      "is_commercial": null,
+      "profile_match_reasons": [
+        "task match: image-feature-extraction",
+        "tag match: retrieval"
+      ]
+    },
+    {
+      "id": "david123TJP/MyAwesomeModel-TestRepo",
+      "author": "david123TJP",
+      "name": "MyAwesomeModel-TestRepo",
+      "created_at": "2026-12-21T14:34:08+00:00",
+      "last_modified": null,
+      "pipeline_tag": "feature-extraction",
+      "tags": [
+        "transformers",
+        "pytorch",
+        "bert",
+        "feature-extraction",
+        "license:mit",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "license": "mit",
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/david123TJP/MyAwesomeModel-TestRepo",
+      "description": null,
+      "languages": [],
+      "datasets": [],
+      "is_commercial": true,
+      "profile_match_reasons": [
+        "task match: feature-extraction"
+      ]
+    },
+    {
+      "id": "abooka8/ATOM-BERT-Eco-RC4",
+      "author": "abooka8",
+      "name": "ATOM-BERT-Eco-RC4",
+      "created_at": "2026-12-21T14:33:43+00:00",
+      "last_modified": null,
+      "pipeline_tag": "text-classification",
+      "tags": [
+        "onnx",
+        "bert",
+        "onnxruntime",
+        "int8",
+        "sentiment-analysis",
+        "cpu",
+        "text-classification",
+        "en",
+        "base_model:JustMon1kAa/bert-tiny-sst2-homework",
+        "base_model:quantized:JustMon1kAa/bert-tiny-sst2-homework",
+        "license:other",
+        "text-embeddings-inference",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "license": "other",
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/abooka8/ATOM-BERT-Eco-RC4",
+      "description": null,
+      "languages": [
+        "en"
+      ],
+      "datasets": [],
+      "is_commercial": null,
+      "profile_match_reasons": [
+        "tag match: embeddings, embedding"
+      ]
+    },
+    {
+      "id": "rajnish032/my-awesome-model",
+      "author": "rajnish032",
+      "name": "my-awesome-model",
+      "created_at": "2026-12-21T14:27:14+00:00",
+      "last_modified": null,
+      "pipeline_tag": "feature-extraction",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "bert",
+        "feature-extraction",
+        "arxiv:1910.09700",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "license": null,
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/rajnish032/my-awesome-model",
+      "description": null,
+      "languages": [],
+      "datasets": [],
+      "is_commercial": null,
+      "profile_match_reasons": [
+        "task match: feature-extraction"
+      ]
+    },
+    {
+      "id": "encoder-lab/civil-protection-it-e5-small-onnx-q8",
+      "author": "encoder-lab",
+      "name": "civil-protection-it-e5-small-onnx-q8",
+      "created_at": "2026-12-21T14:16:40+00:00",
+      "last_modified": null,
+      "pipeline_tag": "feature-extraction",
+      "tags": [
+        "transformers.js",
+        "onnx",
+        "bert",
+        "feature-extraction",
+        "int8",
+        "quantized",
+        "fine-tuned",
+        "encoderlab.dev",
+        "base_model:intfloat/multilingual-e5-small",
+        "base_model:quantized:intfloat/multilingual-e5-small",
+        "license:mit",
+        "region:us"
+      ],
+      "license": "mit",
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/encoder-lab/civil-protection-it-e5-small-onnx-q8",
+      "description": null,
+      "languages": [],
+      "datasets": [],
+      "is_commercial": true,
+      "profile_match_reasons": [
+        "task match: feature-extraction"
+      ]
+    },
+    {
+      "id": "RagingGirlAI/HexaDragon-Windows-hd3-core-engine",
+      "author": "RagingGirlAI",
+      "name": "HexaDragon-Windows-hd3-core-engine",
+      "created_at": "2026-12-21T14:15:16+00:00",
+      "last_modified": null,
+      "pipeline_tag": null,
+      "tags": [
+        "region:us"
+      ],
+      "license": null,
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/RagingGirlAI/HexaDragon-Windows-hd3-core-engine",
+      "description": null,
+      "languages": [],
+      "datasets": [],
+      "is_commercial": null,
+      "profile_match_reasons": [
+        "tag match: rag (name)"
+      ]
+    },
+    {
+      "id": "konji2/roberta-GE-curriculum-baseline",
+      "author": "konji2",
+      "name": "roberta-GE-curriculum-baseline",
+      "created_at": "2026-12-21T14:15:12+00:00",
+      "last_modified": null,
+      "pipeline_tag": "text-classification",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "roberta",
+        "text-classification",
+        "arxiv:1910.09700",
+        "text-embeddings-inference",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "license": null,
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/konji2/roberta-GE-curriculum-baseline",
+      "description": null,
+      "languages": [],
+      "datasets": [],
+      "is_commercial": null,
+      "profile_match_reasons": [
+        "tag match: embeddings, embedding"
+      ]
+    },
+    {
+      "id": "irasalsabila/indodialect-indobert",
+      "author": "irasalsabila",
+      "name": "indodialect-indobert",
+      "created_at": "2026-12-21T14:12:26+00:00",
+      "last_modified": null,
+      "pipeline_tag": "text-classification",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "bert",
+        "text-classification",
+        "indonesian",
+        "dialect-identification",
+        "indodialect",
+        "id",
+        "license:apache-2.0",
+        "text-embeddings-inference",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "license": "apache-2.0",
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/irasalsabila/indodialect-indobert",
+      "description": null,
+      "languages": [
+        "id"
+      ],
+      "datasets": [],
+      "is_commercial": true,
+      "profile_match_reasons": [
+        "tag match: embeddings, embedding"
+      ]
+    },
+    {
+      "id": "toolathlon-eval-04/MyAwesomeModel-TestRepo",
+      "author": "toolathlon-eval-04",
+      "name": "MyAwesomeModel-TestRepo",
+      "created_at": "2026-12-21T14:03:24+00:00",
+      "last_modified": null,
+      "pipeline_tag": "feature-extraction",
+      "tags": [
+        "transformers",
+        "pytorch",
+        "bert",
+        "feature-extraction",
+        "license:mit",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "license": "mit",
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/toolathlon-eval-04/MyAwesomeModel-TestRepo",
+      "description": null,
+      "languages": [],
+      "datasets": [],
+      "is_commercial": true,
+      "profile_match_reasons": [
+        "task match: feature-extraction"
+      ]
+    },
+    {
+      "id": "nel020513/word2energy-v3",
+      "author": "nel020513",
+      "name": "word2energy-v3",
+      "created_at": "2026-12-21T13:59:16+00:00",
+      "last_modified": null,
+      "pipeline_tag": null,
+      "tags": [
+        "safetensors",
+        "word-embedding",
+        "energy-based-model",
+        "ising",
+        "knowledge-distillation",
+        "thrml",
+        "en",
+        "region:us"
+      ],
+      "license": null,
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/nel020513/word2energy-v3",
+      "description": null,
+      "languages": [
+        "en"
+      ],
+      "datasets": [],
+      "is_commercial": null,
+      "profile_match_reasons": [
+        "tag match: embedding"
+      ]
+    },
+    {
+      "id": "tysirai/UrFound",
+      "author": "tysirai",
+      "name": "UrFound",
+      "created_at": "2026-12-21T13:53:44+00:00",
+      "last_modified": null,
+      "pipeline_tag": null,
+      "tags": [
+        "tysirai",
+        "safetensors",
+        "hosted",
+        "medical/retina/embedding",
+        "license:mit",
+        "region:us"
+      ],
+      "license": "mit",
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/tysirai/UrFound",
+      "description": null,
+      "languages": [],
+      "datasets": [],
+      "is_commercial": true,
+      "profile_match_reasons": [
+        "tag match: embedding"
+      ]
+    },
+    {
+      "id": "tysirai/RETFound-DINOv2-MEH",
+      "author": "tysirai",
+      "name": "RETFound-DINOv2-MEH",
+      "created_at": "2026-12-21T13:53:40+00:00",
+      "last_modified": null,
+      "pipeline_tag": null,
+      "tags": [
+        "tysirai",
+        "safetensors",
+        "hosted",
+        "medical/retina/embedding",
+        "license:cc-by-nc-4.0",
+        "region:us"
+      ],
+      "license": "cc-by-nc-4.0",
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/tysirai/RETFound-DINOv2-MEH",
+      "description": null,
+      "languages": [],
+      "datasets": [],
+      "is_commercial": false,
+      "profile_match_reasons": [
+        "tag match: embedding"
+      ]
+    },
+    {
+      "id": "tysirai/RETFound-MAE-CFP",
+      "author": "tysirai",
+      "name": "RETFound-MAE-CFP",
+      "created_at": "2026-12-21T13:53:36+00:00",
+      "last_modified": null,
+      "pipeline_tag": null,
+      "tags": [
+        "tysirai",
+        "safetensors",
+        "hosted",
+        "medical/retina/embedding",
+        "license:cc-by-nc-4.0",
+        "region:us"
+      ],
+      "license": "cc-by-nc-4.0",
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/tysirai/RETFound-MAE-CFP",
+      "description": null,
+      "languages": [],
+      "datasets": [],
+      "is_commercial": false,
+      "profile_match_reasons": [
+        "tag match: embedding"
+      ]
+    },
+    {
+      "id": "tysirai/FLAIR",
+      "author": "tysirai",
+      "name": "FLAIR",
+      "created_at": "2026-12-21T13:53:27+00:00",
+      "last_modified": null,
+      "pipeline_tag": null,
+      "tags": [
+        "tysirai",
+        "safetensors",
+        "hosted",
+        "medical/retina/embedding",
+        "license:apache-2.0",
+        "region:us"
+      ],
+      "license": "apache-2.0",
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/tysirai/FLAIR",
+      "description": null,
+      "languages": [],
+      "datasets": [],
+      "is_commercial": true,
+      "profile_match_reasons": [
+        "tag match: embedding"
+      ]
+    },
+    {
+      "id": "rayrachman/nutriscale-sppg-3b-gguf",
+      "author": "rayrachman",
+      "name": "nutriscale-sppg-3b-gguf",
+      "created_at": "2026-12-21T13:45:02+00:00",
+      "last_modified": null,
+      "pipeline_tag": null,
+      "tags": [
+        "gguf",
+        "qwen2",
+        "llama.cpp",
+        "llama-cpp",
+        "unsloth",
+        "qwen2.5",
+        "rag",
+        "tool-calling",
+        "indonesian",
+        "nutrition",
+        "id",
+        "dataset:rayrachman/nutriscale-sppg-dataset",
+        "base_model:unsloth/Qwen2.5-3B-Instruct",
+        "base_model:quantized:unsloth/Qwen2.5-3B-Instruct",
+        "license:apache-2.0",
+        "endpoints_compatible",
+        "region:us",
+        "conversational"
+      ],
+      "license": "apache-2.0",
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/rayrachman/nutriscale-sppg-3b-gguf",
+      "description": null,
+      "languages": [
+        "id"
+      ],
+      "datasets": [],
+      "is_commercial": true,
+      "profile_match_reasons": [
+        "tag match: rag"
+      ]
+    },
+    {
+      "id": "neocia/tetragrammaton-flr-canv3",
+      "author": "neocia",
+      "name": "tetragrammaton-flr-canv3",
+      "created_at": "2026-12-21T13:41:01+00:00",
+      "last_modified": null,
+      "pipeline_tag": null,
+      "tags": [
+        "region:us"
+      ],
+      "license": null,
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/neocia/tetragrammaton-flr-canv3",
+      "description": null,
+      "languages": [],
+      "datasets": [],
+      "is_commercial": null,
+      "profile_match_reasons": [
+        "tag match: rag (name)"
+      ]
+    },
+    {
+      "id": "ParagPhatak/wan22-fun-control-14b-4step-fp16",
+      "author": "ParagPhatak",
+      "name": "wan22-fun-control-14b-4step-fp16",
+      "created_at": "2026-12-21T13:36:32+00:00",
+      "last_modified": null,
+      "pipeline_tag": null,
+      "tags": [
+        "region:us"
+      ],
+      "license": null,
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/ParagPhatak/wan22-fun-control-14b-4step-fp16",
+      "description": null,
+      "languages": [],
+      "datasets": [],
+      "is_commercial": null,
+      "profile_match_reasons": [
+        "tag match: rag (name)"
       ]
     }
   ]
