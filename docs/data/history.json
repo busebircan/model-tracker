@@ -34902,6 +34902,101 @@
           ]
         }
       }
+    },
+    {
+      "run_at": "2026-12-22T16:34:48.157508+00:00",
+      "profiles": {
+        "agent_and_tool": {
+          "model_count": 89,
+          "top_tags": [
+            "region:us",
+            "endpoints_compatible",
+            "safetensors",
+            "conversational",
+            "text-generation",
+            "transformers",
+            "gguf",
+            "en",
+            "qwen3",
+            "math"
+          ]
+        },
+        "vision_and_edge": {
+          "model_count": 81,
+          "top_tags": [
+            "region:us",
+            "endpoints_compatible",
+            "conversational",
+            "safetensors",
+            "text-generation",
+            "gguf",
+            "transformers",
+            "en",
+            "qwen3",
+            "math"
+          ]
+        },
+        "ie_supply_chain": {
+          "model_count": 51,
+          "top_tags": [
+            "region:us",
+            "text-generation",
+            "conversational",
+            "safetensors",
+            "endpoints_compatible",
+            "transformers",
+            "gguf",
+            "math",
+            "qwen3",
+            "text-generation-inference"
+          ]
+        },
+        "rag_general": {
+          "model_count": 9,
+          "top_tags": [
+            "region:us",
+            "transformers",
+            "endpoints_compatible",
+            "pytorch",
+            "bert",
+            "feature-extraction",
+            "text-classification",
+            "en",
+            "safetensors",
+            "text-embeddings-inference"
+          ]
+        },
+        "personal_research": {
+          "model_count": 64,
+          "top_tags": [
+            "region:us",
+            "safetensors",
+            "endpoints_compatible",
+            "transformers",
+            "text-generation",
+            "conversational",
+            "unsloth",
+            "gguf",
+            "math",
+            "qwen3"
+          ]
+        },
+        "safety_security": {
+          "model_count": 75,
+          "top_tags": [
+            "region:us",
+            "endpoints_compatible",
+            "transformers",
+            "safetensors",
+            "conversational",
+            "gguf",
+            "text-generation",
+            "unsloth",
+            "en",
+            "qwen3"
+          ]
+        }
+      }
     }
   ]
 }
