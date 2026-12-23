@@ -1,145 +1,22 @@
 {
   "profile": "rag_general",
   "display_name": "Retrieval & Embeddings",
-  "run_at": "2026-12-22T22:53:09.328930+00:00",
-  "model_count": 12,
+  "run_at": "2026-12-23T05:37:40.527775+00:00",
+  "model_count": 11,
   "models": [
     {
-      "id": "slopworks/chat-trigger",
-      "author": "slopworks",
-      "name": "chat-trigger",
-      "created_at": "2026-12-22T22:52:00+00:00",
-      "last_modified": null,
-      "pipeline_tag": "text-classification",
-      "tags": [
-        "onnx",
-        "int8",
-        "text-classification",
-        "cross-encoder",
-        "proactive-bot",
-        "group-chat",
-        "telegram-bot",
-        "distillation",
-        "cpu-inference",
-        "ru",
-        "en",
-        "multilingual",
-        "base_model:deepvk/RuModernBERT-base",
-        "base_model:quantized:deepvk/RuModernBERT-base",
-        "license:apache-2.0",
-        "region:us"
-      ],
-      "license": "apache-2.0",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/slopworks/chat-trigger",
-      "description": null,
-      "languages": [
-        "ru",
-        "en",
-        "multilingual"
-      ],
-      "datasets": [],
-      "is_commercial": true,
-      "profile_match_reasons": [
-        "tag match: cross-encoder"
-      ]
-    },
-    {
-      "id": "meetara-lab/meetara-embeddinggemma-biomed-gguf",
-      "author": "meetara-lab",
-      "name": "meetara-embeddinggemma-biomed-gguf",
-      "created_at": "2026-12-22T22:36:32+00:00",
+      "id": "toolathlon-eval-07/MyAwesomeModel-TestRepo",
+      "author": "toolathlon-eval-07",
+      "name": "MyAwesomeModel-TestRepo",
+      "created_at": "2026-12-23T05:20:16+00:00",
       "last_modified": null,
       "pipeline_tag": "feature-extraction",
       "tags": [
-        "gguf",
-        "meetara",
-        "embedding",
-        "biomedical",
-        "q4-k-m",
-        "q8-0",
-        "feature-extraction",
-        "base_model:google/embeddinggemma-biomed",
-        "base_model:quantized:google/embeddinggemma-biomed",
-        "license:other",
-        "endpoints_compatible",
-        "region:us"
-      ],
-      "license": "other",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/meetara-lab/meetara-embeddinggemma-biomed-gguf",
-      "description": null,
-      "languages": [],
-      "datasets": [],
-      "is_commercial": null,
-      "profile_match_reasons": [
-        "task match: feature-extraction",
-        "tag match: embedding"
-      ]
-    },
-    {
-      "id": "slyfs/rubert-base-cased-ru-mixed-emotions",
-      "author": "slyfs",
-      "name": "rubert-base-cased-ru-mixed-emotions",
-      "created_at": "2026-12-22T22:19:31+00:00",
-      "last_modified": null,
-      "pipeline_tag": "text-classification",
-      "tags": [
         "transformers",
-        "safetensors",
+        "pytorch",
         "bert",
-        "text-classification",
-        "emotion",
-        "multi-label",
-        "russian",
-        "cedr",
-        "aist",
-        "base",
-        "ru",
-        "dataset:slyfs/mixed-ru-emotions",
-        "base_model:DeepPavlov/rubert-base-cased",
-        "base_model:finetune:DeepPavlov/rubert-base-cased",
-        "license:cc-by-4.0",
-        "text-embeddings-inference",
-        "endpoints_compatible",
-        "region:us"
-      ],
-      "license": "cc-by-4.0",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/slyfs/rubert-base-cased-ru-mixed-emotions",
-      "description": null,
-      "languages": [
-        "ru"
-      ],
-      "datasets": [],
-      "is_commercial": true,
-      "profile_match_reasons": [
-        "tag match: embeddings, embedding"
-      ]
-    },
-    {
-      "id": "Rachiifal/roBERTa-AMI-misoginia",
-      "author": "Rachiifal",
-      "name": "roBERTa-AMI-misoginia",
-      "created_at": "2026-12-22T22:08:53+00:00",
-      "last_modified": null,
-      "pipeline_tag": "text-classification",
-      "tags": [
-        "transformers",
-        "safetensors",
-        "xlm-roberta",
-        "text-classification",
-        "generated_from_trainer",
-        "base_model:FacebookAI/xlm-roberta-base",
-        "base_model:finetune:FacebookAI/xlm-roberta-base",
+        "feature-extraction",
         "license:mit",
-        "text-embeddings-inference",
         "endpoints_compatible",
         "region:us"
       ],
@@ -147,28 +24,155 @@
       "downloads": 0,
       "likes": 0,
       "params_billions": null,
-      "url": "https://huggingface.co/Rachiifal/roBERTa-AMI-misoginia",
+      "url": "https://huggingface.co/toolathlon-eval-07/MyAwesomeModel-TestRepo",
       "description": null,
       "languages": [],
       "datasets": [],
       "is_commercial": true,
       "profile_match_reasons": [
-        "tag match: embeddings, embedding"
+        "task match: feature-extraction"
       ]
     },
     {
-      "id": "GloriaSimiyu/kiswahili-news-classifier",
-      "author": "GloriaSimiyu",
-      "name": "kiswahili-news-classifier",
-      "created_at": "2026-12-22T22:08:29+00:00",
+      "id": "zhujiaying-mcpbench/MyAwesomeModel-TestRepo",
+      "author": "zhujiaying-mcpbench",
+      "name": "MyAwesomeModel-TestRepo",
+      "created_at": "2026-12-23T05:19:41+00:00",
+      "last_modified": null,
+      "pipeline_tag": "feature-extraction",
+      "tags": [
+        "transformers",
+        "pytorch",
+        "bert",
+        "feature-extraction",
+        "license:mit",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "license": "mit",
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/zhujiaying-mcpbench/MyAwesomeModel-TestRepo",
+      "description": null,
+      "languages": [],
+      "datasets": [],
+      "is_commercial": true,
+      "profile_match_reasons": [
+        "task match: feature-extraction"
+      ]
+    },
+    {
+      "id": "testorage/kokoro-82m-onnx",
+      "author": "testorage",
+      "name": "kokoro-82m-onnx",
+      "created_at": "2026-12-23T05:05:51+00:00",
+      "last_modified": null,
+      "pipeline_tag": "text-to-speech",
+      "tags": [
+        "transformers.js",
+        "onnx",
+        "style_text_to_speech_2",
+        "kokoro",
+        "text-to-speech",
+        "en",
+        "license:apache-2.0",
+        "region:us"
+      ],
+      "license": "apache-2.0",
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/testorage/kokoro-82m-onnx",
+      "description": null,
+      "languages": [
+        "en"
+      ],
+      "datasets": [],
+      "is_commercial": true,
+      "profile_match_reasons": [
+        "tag match: rag (name)"
+      ]
+    },
+    {
+      "id": "meixiu/MyAwesomeModel-TestRepo",
+      "author": "meixiu",
+      "name": "MyAwesomeModel-TestRepo",
+      "created_at": "2026-12-23T05:03:47+00:00",
+      "last_modified": null,
+      "pipeline_tag": "feature-extraction",
+      "tags": [
+        "transformers",
+        "pytorch",
+        "bert",
+        "feature-extraction",
+        "license:mit",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "license": "mit",
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/meixiu/MyAwesomeModel-TestRepo",
+      "description": null,
+      "languages": [],
+      "datasets": [],
+      "is_commercial": true,
+      "profile_match_reasons": [
+        "task match: feature-extraction"
+      ]
+    },
+    {
+      "id": "testorage/speech-align-wav2vec2",
+      "author": "testorage",
+      "name": "speech-align-wav2vec2",
+      "created_at": "2026-12-23T05:02:46+00:00",
+      "last_modified": null,
+      "pipeline_tag": "automatic-speech-recognition",
+      "tags": [
+        "onnx",
+        "wav2vec2",
+        "forced-alignment",
+        "automatic-speech-recognition",
+        "en",
+        "license:apache-2.0",
+        "region:us"
+      ],
+      "license": "apache-2.0",
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/testorage/speech-align-wav2vec2",
+      "description": null,
+      "languages": [
+        "en"
+      ],
+      "datasets": [],
+      "is_commercial": true,
+      "profile_match_reasons": [
+        "tag match: rag (name)"
+      ]
+    },
+    {
+      "id": "RamyaL/IndicBERT-Tamil-Sarcasm",
+      "author": "RamyaL",
+      "name": "IndicBERT-Tamil-Sarcasm",
+      "created_at": "2026-12-23T04:56:29+00:00",
       "last_modified": null,
       "pipeline_tag": "text-classification",
       "tags": [
         "transformers",
         "safetensors",
-        "xlm-roberta",
+        "bert",
         "text-classification",
-        "arxiv:1910.09700",
+        "tamil",
+        "sarcasm-detection",
+        "indicnlp",
+        "indicbert",
+        "ta",
+        "base_model:ai4bharat/IndicBERTv2-MLM-only",
+        "base_model:finetune:ai4bharat/IndicBERTv2-MLM-only",
         "text-embeddings-inference",
         "endpoints_compatible",
         "region:us"
@@ -177,9 +181,11 @@
       "downloads": 0,
       "likes": 0,
       "params_billions": null,
-      "url": "https://huggingface.co/GloriaSimiyu/kiswahili-news-classifier",
+      "url": "https://huggingface.co/RamyaL/IndicBERT-Tamil-Sarcasm",
       "description": null,
-      "languages": [],
+      "languages": [
+        "ta"
+      ],
       "datasets": [],
       "is_commercial": null,
       "profile_match_reasons": [
@@ -187,97 +193,10 @@
       ]
     },
     {
-      "id": "dsa1dsa12/MyAwesomeModel-TestRepo",
-      "author": "dsa1dsa12",
-      "name": "MyAwesomeModel-TestRepo",
-      "created_at": "2026-12-22T22:07:00+00:00",
-      "last_modified": null,
-      "pipeline_tag": "feature-extraction",
-      "tags": [
-        "transformers",
-        "pytorch",
-        "bert",
-        "feature-extraction",
-        "license:mit",
-        "endpoints_compatible",
-        "region:us"
-      ],
-      "license": "mit",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/dsa1dsa12/MyAwesomeModel-TestRepo",
-      "description": null,
-      "languages": [],
-      "datasets": [],
-      "is_commercial": true,
-      "profile_match_reasons": [
-        "task match: feature-extraction"
-      ]
-    },
-    {
-      "id": "DSA12DSA213/MyAwesomeModel-TestRepo",
-      "author": "DSA12DSA213",
-      "name": "MyAwesomeModel-TestRepo",
-      "created_at": "2026-12-22T22:02:46+00:00",
-      "last_modified": null,
-      "pipeline_tag": "feature-extraction",
-      "tags": [
-        "transformers",
-        "pytorch",
-        "bert",
-        "feature-extraction",
-        "license:mit",
-        "endpoints_compatible",
-        "region:us"
-      ],
-      "license": "mit",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/DSA12DSA213/MyAwesomeModel-TestRepo",
-      "description": null,
-      "languages": [],
-      "datasets": [],
-      "is_commercial": true,
-      "profile_match_reasons": [
-        "task match: feature-extraction"
-      ]
-    },
-    {
-      "id": "hspatel/vantage-Qwen3-Embedding-0.6B-GGUF",
-      "author": "hspatel",
-      "name": "vantage-Qwen3-Embedding-0.6B-GGUF",
-      "created_at": "2026-12-22T21:59:20+00:00",
-      "last_modified": null,
-      "pipeline_tag": null,
-      "tags": [
-        "gguf",
-        "base_model:Qwen/Qwen3-Embedding-0.6B-GGUF",
-        "base_model:quantized:Qwen/Qwen3-Embedding-0.6B-GGUF",
-        "license:apache-2.0",
-        "endpoints_compatible",
-        "region:us",
-        "feature-extraction"
-      ],
-      "license": "apache-2.0",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/hspatel/vantage-Qwen3-Embedding-0.6B-GGUF",
-      "description": null,
-      "languages": [],
-      "datasets": [],
-      "is_commercial": true,
-      "profile_match_reasons": [
-        "tag match: embedding"
-      ]
-    },
-    {
       "id": "ToolathlonBot/MyAwesomeModel-TestRepo",
       "author": "ToolathlonBot",
       "name": "MyAwesomeModel-TestRepo",
-      "created_at": "2026-12-22T21:57:53+00:00",
+      "created_at": "2026-12-23T04:40:28+00:00",
       "last_modified": null,
       "pipeline_tag": "feature-extraction",
       "tags": [
@@ -303,97 +222,70 @@
       ]
     },
     {
-      "id": "Aminaadev/ag-news-distilbert",
-      "author": "Aminaadev",
-      "name": "ag-news-distilbert",
-      "created_at": "2026-12-22T21:48:57+00:00",
+      "id": "mcp-testing-jonli-nvidia/MyAwesomeModel-TestRepo",
+      "author": "mcp-testing-jonli-nvidia",
+      "name": "MyAwesomeModel-TestRepo",
+      "created_at": "2026-12-23T04:39:52+00:00",
       "last_modified": null,
-      "pipeline_tag": "text-classification",
+      "pipeline_tag": "feature-extraction",
       "tags": [
         "transformers",
-        "safetensors",
-        "distilbert",
-        "text-classification",
-        "arxiv:1910.09700",
-        "text-embeddings-inference",
+        "pytorch",
+        "bert",
+        "feature-extraction",
+        "license:mit",
         "endpoints_compatible",
         "region:us"
       ],
-      "license": null,
+      "license": "mit",
       "downloads": 0,
       "likes": 0,
       "params_billions": null,
-      "url": "https://huggingface.co/Aminaadev/ag-news-distilbert",
-      "description": null,
-      "languages": [],
-      "datasets": [],
-      "is_commercial": null,
-      "profile_match_reasons": [
-        "tag match: embeddings, embedding"
-      ]
-    },
-    {
-      "id": "trec-ragtime/2026-nugget-matching-judges",
-      "author": "trec-ragtime",
-      "name": "2026-nugget-matching-judges",
-      "created_at": "2026-12-22T21:39:32+00:00",
-      "last_modified": null,
-      "pipeline_tag": null,
-      "tags": [
-        "transformers",
-        "safetensors",
-        "t5",
-        "text2text-generation",
-        "monot5",
-        "lora",
-        "nugget-matching",
-        "trec-ragtime",
-        "base_model:castorini/monot5-base-msmarco-10k",
-        "base_model:finetune:castorini/monot5-base-msmarco-10k",
-        "license:apache-2.0",
-        "text-generation-inference",
-        "endpoints_compatible",
-        "region:us"
-      ],
-      "license": "apache-2.0",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/trec-ragtime/2026-nugget-matching-judges",
+      "url": "https://huggingface.co/mcp-testing-jonli-nvidia/MyAwesomeModel-TestRepo",
       "description": null,
       "languages": [],
       "datasets": [],
       "is_commercial": true,
       "profile_match_reasons": [
-        "tag match: rag"
+        "task match: feature-extraction"
       ]
     },
     {
-      "id": "Ameame1002/CRAFT",
-      "author": "Ameame1002",
-      "name": "CRAFT",
-      "created_at": "2026-12-22T21:38:01+00:00",
+      "id": "nxtlvltech/B-Line-Mini-Inkling-2-Mini-KVQSA-Global",
+      "author": "nxtlvltech",
+      "name": "B-Line-Mini-Inkling-2-Mini-KVQSA-Global",
+      "created_at": "2026-12-23T04:33:13+00:00",
       "last_modified": null,
       "pipeline_tag": "text-generation",
       "tags": [
+        "kvqsa",
+        "sparse-attention",
+        "long-context",
+        "1m-context",
+        "inkling-2",
+        "inkling-2-mini",
+        "b-line",
+        "b-line-mini",
+        "intel-arc",
+        "intel-b70",
+        "intel-b50",
+        "intel-b580",
+        "sycl",
+        "xmx",
         "safetensors",
-        "grpo",
-        "multi-hop-question-answering",
-        "retrieval-augmented-generation",
-        "arxiv:2602.01348",
+        "clean-room",
         "text-generation",
         "en",
-        "base_model:Qwen/Qwen2.5-0.5B-Instruct",
-        "base_model:finetune:Qwen/Qwen2.5-0.5B-Instruct",
+        "base_model:thinkingmachines/Inkling-2-Mini",
+        "base_model:adapter:thinkingmachines/Inkling-2-Mini",
         "license:apache-2.0",
-        "license:other",
         "region:us"
       ],
       "license": "apache-2.0",
       "downloads": 0,
-      "likes": 1,
+      "likes": 0,
       "params_billions": null,
-      "url": "https://huggingface.co/Ameame1002/CRAFT",
+      "url": "https://huggingface.co/nxtlvltech/B-Line-Mini-Inkling-2-Mini-KVQSA-Global",
       "description": null,
       "languages": [
         "en"
@@ -401,7 +293,65 @@
       "datasets": [],
       "is_commercial": true,
       "profile_match_reasons": [
-        "tag match: retrieval"
+        "tag match: long-context"
+      ]
+    },
+    {
+      "id": "ashmita78/my-awesome-model",
+      "author": "ashmita78",
+      "name": "my-awesome-model",
+      "created_at": "2026-12-23T04:31:33+00:00",
+      "last_modified": null,
+      "pipeline_tag": "feature-extraction",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "bert",
+        "feature-extraction",
+        "arxiv:1910.09700",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "license": null,
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/ashmita78/my-awesome-model",
+      "description": null,
+      "languages": [],
+      "datasets": [],
+      "is_commercial": null,
+      "profile_match_reasons": [
+        "task match: feature-extraction"
+      ]
+    },
+    {
+      "id": "binmu203-toolathlon/MyAwesomeModel-TestRepo",
+      "author": "binmu203-toolathlon",
+      "name": "MyAwesomeModel-TestRepo",
+      "created_at": "2026-12-23T04:27:27+00:00",
+      "last_modified": null,
+      "pipeline_tag": "feature-extraction",
+      "tags": [
+        "transformers",
+        "pytorch",
+        "bert",
+        "feature-extraction",
+        "license:mit",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "license": "mit",
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/binmu203-toolathlon/MyAwesomeModel-TestRepo",
+      "description": null,
+      "languages": [],
+      "datasets": [],
+      "is_commercial": true,
+      "profile_match_reasons": [
+        "task match: feature-extraction"
       ]
     }
   ]
