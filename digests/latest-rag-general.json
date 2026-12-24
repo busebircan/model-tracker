@@ -1,14 +1,186 @@
 {
   "profile": "rag_general",
   "display_name": "Retrieval & Embeddings",
-  "run_at": "2026-12-24T01:15:43.452026+00:00",
-  "model_count": 9,
+  "run_at": "2026-12-24T10:00:06.299661+00:00",
+  "model_count": 10,
   "models": [
+    {
+      "id": "EvaRnimtb/Zaslon-Shield-v3.1",
+      "author": "EvaRnimtb",
+      "name": "Zaslon-Shield-v3.1",
+      "created_at": "2026-12-24T09:50:56+00:00",
+      "last_modified": null,
+      "pipeline_tag": "text-classification",
+      "tags": [
+        "safetensors",
+        "modernbert",
+        "security",
+        "prompt-injection",
+        "indirect-prompt-injection",
+        "mcp",
+        "agent-safety",
+        "guardrail",
+        "mmbert",
+        "long-context",
+        "text-classification",
+        "multilingual",
+        "en",
+        "fr",
+        "ru",
+        "de",
+        "es",
+        "base_model:jhu-clsp/mmBERT-base",
+        "base_model:finetune:jhu-clsp/mmBERT-base",
+        "license:apache-2.0",
+        "region:us"
+      ],
+      "license": "apache-2.0",
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/EvaRnimtb/Zaslon-Shield-v3.1",
+      "description": null,
+      "languages": [
+        "multilingual",
+        "en",
+        "fr",
+        "ru",
+        "de",
+        "es"
+      ],
+      "datasets": [],
+      "is_commercial": true,
+      "profile_match_reasons": [
+        "tag match: long-context"
+      ]
+    },
+    {
+      "id": "toolathlon-eval-01/MyAwesomeModel-TestRepo",
+      "author": "toolathlon-eval-01",
+      "name": "MyAwesomeModel-TestRepo",
+      "created_at": "2026-12-24T09:33:14+00:00",
+      "last_modified": null,
+      "pipeline_tag": "feature-extraction",
+      "tags": [
+        "transformers",
+        "pytorch",
+        "bert",
+        "feature-extraction",
+        "license:mit",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "license": "mit",
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/toolathlon-eval-01/MyAwesomeModel-TestRepo",
+      "description": null,
+      "languages": [],
+      "datasets": [],
+      "is_commercial": true,
+      "profile_match_reasons": [
+        "task match: feature-extraction"
+      ]
+    },
+    {
+      "id": "david123TJP/MyAwesomeModel-TestRepo",
+      "author": "david123TJP",
+      "name": "MyAwesomeModel-TestRepo",
+      "created_at": "2026-12-24T09:15:53+00:00",
+      "last_modified": null,
+      "pipeline_tag": "feature-extraction",
+      "tags": [
+        "transformers",
+        "pytorch",
+        "bert",
+        "feature-extraction",
+        "license:mit",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "license": "mit",
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/david123TJP/MyAwesomeModel-TestRepo",
+      "description": null,
+      "languages": [],
+      "datasets": [],
+      "is_commercial": true,
+      "profile_match_reasons": [
+        "task match: feature-extraction"
+      ]
+    },
+    {
+      "id": "123dadaddad/twitter-emotion-distilbert",
+      "author": "123dadaddad",
+      "name": "twitter-emotion-distilbert",
+      "created_at": "2026-12-24T09:15:53+00:00",
+      "last_modified": null,
+      "pipeline_tag": "text-classification",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "distilbert",
+        "text-classification",
+        "emotion-classification",
+        "en",
+        "license:apache-2.0",
+        "text-embeddings-inference",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "license": "apache-2.0",
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/123dadaddad/twitter-emotion-distilbert",
+      "description": null,
+      "languages": [
+        "en"
+      ],
+      "datasets": [],
+      "is_commercial": true,
+      "profile_match_reasons": [
+        "tag match: embeddings, embedding"
+      ]
+    },
+    {
+      "id": "Lukitohds/indobert-emosi-prdect-id",
+      "author": "Lukitohds",
+      "name": "indobert-emosi-prdect-id",
+      "created_at": "2026-12-24T09:05:13+00:00",
+      "last_modified": null,
+      "pipeline_tag": "text-classification",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "bert",
+        "text-classification",
+        "arxiv:1910.09700",
+        "text-embeddings-inference",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "license": null,
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/Lukitohds/indobert-emosi-prdect-id",
+      "description": null,
+      "languages": [],
+      "datasets": [],
+      "is_commercial": null,
+      "profile_match_reasons": [
+        "tag match: embeddings, embedding"
+      ]
+    },
     {
       "id": "ToolathlonBot/MyAwesomeModel-TestRepo",
       "author": "ToolathlonBot",
       "name": "MyAwesomeModel-TestRepo",
-      "created_at": "2026-12-24T01:02:44+00:00",
+      "created_at": "2026-12-24T09:00:44+00:00",
       "last_modified": null,
       "pipeline_tag": "feature-extraction",
       "tags": [
@@ -34,100 +206,10 @@
       ]
     },
     {
-      "id": "YTan2000RnD/Muse-Glimmer-1.5-30B-TQ-QSA",
-      "author": "YTan2000RnD",
-      "name": "Muse-Glimmer-1.5-30B-TQ-QSA",
-      "created_at": "2026-12-24T00:59:06+00:00",
-      "last_modified": null,
-      "pipeline_tag": "text-generation",
-      "tags": [
-        "gguf",
-        "muse-glimmer",
-        "tqllm",
-        "turboquant",
-        "sparse-attention",
-        "qsa",
-        "long-context",
-        "text-generation",
-        "base_model:meta-models/Muse-Glimmer-1.5-30B",
-        "base_model:quantized:meta-models/Muse-Glimmer-1.5-30B",
-        "license:apache-2.0",
-        "endpoints_compatible",
-        "region:us",
-        "conversational"
-      ],
-      "license": "apache-2.0",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/YTan2000RnD/Muse-Glimmer-1.5-30B-TQ-QSA",
-      "description": null,
-      "languages": [],
-      "datasets": [],
-      "is_commercial": true,
-      "profile_match_reasons": [
-        "tag match: long-context"
-      ]
-    },
-    {
-      "id": "yekaragoz/turkish-gemma-9b-yzo205-gguf",
-      "author": "yekaragoz",
-      "name": "turkish-gemma-9b-yzo205-gguf",
-      "created_at": "2026-12-24T00:46:06+00:00",
-      "last_modified": null,
-      "pipeline_tag": null,
-      "tags": [
-        "region:us"
-      ],
-      "license": null,
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/yekaragoz/turkish-gemma-9b-yzo205-gguf",
-      "description": null,
-      "languages": [],
-      "datasets": [],
-      "is_commercial": null,
-      "profile_match_reasons": [
-        "tag match: rag (name)"
-      ]
-    },
-    {
-      "id": "moebie/Qwen4-35B-A3B-DyadVQ",
-      "author": "moebie",
-      "name": "Qwen4-35B-A3B-DyadVQ",
-      "created_at": "2026-12-24T00:30:44+00:00",
-      "last_modified": null,
-      "pipeline_tag": null,
-      "tags": [
-        "qwen4_moe",
-        "hexis",
-        "dyadvq",
-        "hexagon-npu",
-        "snapdragon-x2-elite",
-        "quantized",
-        "qwen",
-        "license:apache-2.0",
-        "region:us"
-      ],
-      "license": "apache-2.0",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/moebie/Qwen4-35B-A3B-DyadVQ",
-      "description": null,
-      "languages": [],
-      "datasets": [],
-      "is_commercial": true,
-      "profile_match_reasons": [
-        "tag match: rag"
-      ]
-    },
-    {
-      "id": "TUaxhuiax/MyAwesomeModel-TestRepo",
-      "author": "TUaxhuiax",
+      "id": "lhz7891444/MyAwesomeModel-TestRepo",
+      "author": "lhz7891444",
       "name": "MyAwesomeModel-TestRepo",
-      "created_at": "2026-12-24T00:29:36+00:00",
+      "created_at": "2026-12-24T09:00:35+00:00",
       "last_modified": null,
       "pipeline_tag": "feature-extraction",
       "tags": [
@@ -143,7 +225,7 @@
       "downloads": 0,
       "likes": 0,
       "params_billions": null,
-      "url": "https://huggingface.co/TUaxhuiax/MyAwesomeModel-TestRepo",
+      "url": "https://huggingface.co/lhz7891444/MyAwesomeModel-TestRepo",
       "description": null,
       "languages": [],
       "datasets": [],
@@ -153,156 +235,96 @@
       ]
     },
     {
-      "id": "hawktalktech/hawk-colbert-lean4-32m-v2",
-      "author": "hawktalktech",
-      "name": "hawk-colbert-lean4-32m-v2",
-      "created_at": "2026-12-24T00:26:05+00:00",
+      "id": "miweru/AraNeoBERT-v8-merge-msa-classical-dialect-long-context",
+      "author": "miweru",
+      "name": "AraNeoBERT-v8-merge-msa-classical-dialect-long-context",
+      "created_at": "2026-12-24T08:54:20+00:00",
       "last_modified": null,
-      "pipeline_tag": null,
+      "pipeline_tag": "fill-mask",
       "tags": [
-        "onnx",
+        "transformers",
         "safetensors",
-        "modernbert",
-        "lean4",
-        "mathlib",
-        "formal-mathematics",
-        "colbert",
-        "late-interaction",
-        "reranker",
-        "cpu",
-        "en",
-        "code",
-        "base_model:jhu-clsp/ettin-encoder-32m",
-        "base_model:quantized:jhu-clsp/ettin-encoder-32m",
-        "license:apache-2.0",
+        "neobert",
+        "fill-mask",
+        "custom_code",
+        "ar",
         "region:us"
       ],
-      "license": "apache-2.0",
+      "license": null,
       "downloads": 0,
       "likes": 0,
       "params_billions": null,
-      "url": "https://huggingface.co/hawktalktech/hawk-colbert-lean4-32m-v2",
+      "url": "https://huggingface.co/miweru/AraNeoBERT-v8-merge-msa-classical-dialect-long-context",
       "description": null,
       "languages": [
-        "en",
-        "code"
+        "ar"
       ],
       "datasets": [],
-      "is_commercial": true,
+      "is_commercial": null,
       "profile_match_reasons": [
-        "tag match: reranker"
+        "tag match: long-context (name)"
       ]
     },
     {
-      "id": "hawktalktech/hawk-embed-lean4-32m-v2",
-      "author": "hawktalktech",
-      "name": "hawk-embed-lean4-32m-v2",
-      "created_at": "2026-12-24T00:25:56+00:00",
+      "id": "chengze79/MyAwesomeModel-TestRepo",
+      "author": "chengze79",
+      "name": "MyAwesomeModel-TestRepo",
+      "created_at": "2026-12-24T08:44:24+00:00",
       "last_modified": null,
-      "pipeline_tag": null,
+      "pipeline_tag": "feature-extraction",
       "tags": [
-        "sentence-transformers",
-        "onnx",
-        "safetensors",
-        "modernbert",
-        "lean4",
-        "mathlib",
-        "formal-mathematics",
-        "retrieval",
-        "matryoshka",
-        "cpu",
-        "en",
-        "code",
-        "base_model:jhu-clsp/ettin-encoder-32m",
-        "base_model:quantized:jhu-clsp/ettin-encoder-32m",
-        "license:apache-2.0",
-        "region:us"
-      ],
-      "license": "apache-2.0",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/hawktalktech/hawk-embed-lean4-32m-v2",
-      "description": null,
-      "languages": [
-        "en",
-        "code"
-      ],
-      "datasets": [],
-      "is_commercial": true,
-      "profile_match_reasons": [
-        "tag match: sentence-transformers, retrieval"
-      ]
-    },
-    {
-      "id": "hawktalktech/hawk-colbert-code-lite-v4",
-      "author": "hawktalktech",
-      "name": "hawk-colbert-code-lite-v4",
-      "created_at": "2026-12-24T00:25:50+00:00",
-      "last_modified": null,
-      "pipeline_tag": null,
-      "tags": [
-        "onnx",
-        "safetensors",
-        "code-search",
-        "colbert",
-        "late-interaction",
-        "reranker",
-        "cpu",
-        "matryoshka",
-        "retrieval",
-        "en",
-        "code",
-        "base_model:sentence-transformers/all-MiniLM-L6-v2",
-        "base_model:quantized:sentence-transformers/all-MiniLM-L6-v2",
-        "license:apache-2.0",
-        "region:us"
-      ],
-      "license": "apache-2.0",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/hawktalktech/hawk-colbert-code-lite-v4",
-      "description": null,
-      "languages": [
-        "en",
-        "code"
-      ],
-      "datasets": [],
-      "is_commercial": true,
-      "profile_match_reasons": [
-        "tag match: sentence-transformers, reranker, retrieval"
-      ]
-    },
-    {
-      "id": "Jpluethe/ZAYA1.5-8B-Diffusion-Snapdragon-X2-GGUF",
-      "author": "Jpluethe",
-      "name": "ZAYA1.5-8B-Diffusion-Snapdragon-X2-GGUF",
-      "created_at": "2026-12-23T23:39:21+00:00",
-      "last_modified": null,
-      "pipeline_tag": null,
-      "tags": [
-        "gguf",
-        "snapdragon",
-        "speculative-decoding",
-        "base_model:Zyphra/ZAYA1.5-8B-Diffusion",
-        "base_model:quantized:Zyphra/ZAYA1.5-8B-Diffusion",
-        "license:apache-2.0",
+        "transformers",
+        "pytorch",
+        "bert",
+        "feature-extraction",
+        "license:mit",
         "endpoints_compatible",
-        "region:us",
-        "conversational"
+        "region:us"
       ],
-      "license": "apache-2.0",
+      "license": "mit",
       "downloads": 0,
       "likes": 0,
       "params_billions": null,
-      "url": "https://huggingface.co/Jpluethe/ZAYA1.5-8B-Diffusion-Snapdragon-X2-GGUF",
+      "url": "https://huggingface.co/chengze79/MyAwesomeModel-TestRepo",
       "description": null,
       "languages": [],
       "datasets": [],
       "is_commercial": true,
       "profile_match_reasons": [
-        "tag match: rag"
+        "task match: feature-extraction"
+      ]
+    },
+    {
+      "id": "maximksn/campplus-zh-en-advanced-safetensors",
+      "author": "maximksn",
+      "name": "campplus-zh-en-advanced-safetensors",
+      "created_at": "2026-12-24T08:38:47+00:00",
+      "last_modified": null,
+      "pipeline_tag": null,
+      "tags": [
+        "speaker-verification",
+        "speaker-embedding",
+        "campplus",
+        "3d-speaker",
+        "zh",
+        "en",
+        "license:apache-2.0",
+        "region:us"
+      ],
+      "license": "apache-2.0",
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/maximksn/campplus-zh-en-advanced-safetensors",
+      "description": null,
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "datasets": [],
+      "is_commercial": true,
+      "profile_match_reasons": [
+        "tag match: embedding"
       ]
     }
   ]
