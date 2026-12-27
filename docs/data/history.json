@@ -34526,6 +34526,101 @@
           ]
         }
       }
+    },
+    {
+      "run_at": "2026-12-27T12:56:26.346266+00:00",
+      "profiles": {
+        "agent_and_tool": {
+          "model_count": 104,
+          "top_tags": [
+            "region:us",
+            "safetensors",
+            "conversational",
+            "gguf",
+            "text-generation",
+            "en",
+            "transformers",
+            "endpoints_compatible",
+            "image-text-to-text",
+            "multimodal"
+          ]
+        },
+        "vision_and_edge": {
+          "model_count": 104,
+          "top_tags": [
+            "region:us",
+            "gguf",
+            "conversational",
+            "safetensors",
+            "en",
+            "text-generation",
+            "endpoints_compatible",
+            "onnx",
+            "transformers",
+            "robotics"
+          ]
+        },
+        "ie_supply_chain": {
+          "model_count": 56,
+          "top_tags": [
+            "region:us",
+            "text-generation",
+            "safetensors",
+            "conversational",
+            "gguf",
+            "en",
+            "transformers",
+            "uncensored",
+            "endpoints_compatible",
+            "llama.cpp"
+          ]
+        },
+        "rag_general": {
+          "model_count": 10,
+          "top_tags": [
+            "region:us",
+            "safetensors",
+            "pytorch",
+            "en",
+            "feature-extraction",
+            "transformers",
+            "endpoints_compatible",
+            "multimodal",
+            "quantized",
+            "image-text-to-text"
+          ]
+        },
+        "personal_research": {
+          "model_count": 55,
+          "top_tags": [
+            "region:us",
+            "text-generation",
+            "safetensors",
+            "conversational",
+            "gguf",
+            "en",
+            "transformers",
+            "endpoints_compatible",
+            "uncensored",
+            "llama.cpp"
+          ]
+        },
+        "safety_security": {
+          "model_count": 58,
+          "top_tags": [
+            "region:us",
+            "gguf",
+            "conversational",
+            "endpoints_compatible",
+            "transformers",
+            "safetensors",
+            "en",
+            "image-text-to-text",
+            "text-generation",
+            "llama.cpp"
+          ]
+        }
+      }
     }
   ]
 }
