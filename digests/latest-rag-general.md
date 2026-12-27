@@ -1,111 +1,24 @@
 # Model Tracker Digest — Retrieval & Embeddings
 
 **Date:** 2026-12-27  
-**Run timestamp:** 2026-12-27 12:56 UTC  
+**Run timestamp:** 2026-12-27 19:31 UTC  
 **Profile:** Retrieval & Embeddings  
 **Description:** Embeddings, rerankers, long-context, chunking-friendly models for RAG pipelines  
 **License filter:** All licenses (no restriction)  
-**New models found:** 10
+**New models found:** 9
 
 ---
 
 
 
-### [UncleanCode/kuramoto-multimodal-flickr30k](https://huggingface.co/UncleanCode/kuramoto-multimodal-flickr30k)
-**Author:** UncleanCode  
-**Task:** general  
+### [dualstate-ai/quickstart-ds-hub-nvflare](https://huggingface.co/dualstate-ai/quickstart-ds-hub-nvflare)
+**Author:** dualstate-ai  
+**Task:** text classification  
 **License:** `mit` ✅ commercial use allowed  
 **Published:** 2026-12-27  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `multimodal`, `kuramoto`, `oscillatory-neural-networks`, `akorn`, `image-text-retrieval`, `dynamical-systems`, `dataset:lmms-lab/flickr30k`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: retrieval. Capabilities: multimodal / vision capability.
-
----
-
-
-
-### [orz99/braintoken-1221-human](https://huggingface.co/orz99/braintoken-1221-human)
-**Author:** orz99  
-**Task:** feature extraction / embedding generation  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-12-27  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `braintoken`, `brainmu`, `neuroscience`, `vector-quantization`, `eeg`, `ieeg`, `meg`, `fnirs`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
-
----
-
-
-
-### [Bill09219/Qwen4-35B-A3B-DPO-4.5bit-MLX](https://huggingface.co/Bill09219/Qwen4-35B-A3B-DPO-4.5bit-MLX)
-**Author:** Bill09219  
-**Task:** image text to text  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Size:** ~3B (from model name)  
-**Published:** 2026-12-27  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `mlx`, `qwen4_moe`, `splash`, `dpo`, `gptq`, `quantized`, `bf16-scales`, `qwen4`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: long-context. Capabilities: multimodal / vision capability; available in quantized/offline-friendly formats.
-
----
-
-
-
-### [WeiChow/CORAL](https://huggingface.co/WeiChow/CORAL)
-**Author:** WeiChow  
-**Task:** feature extraction / embedding generation  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-12-27  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `qwen2_5_vl`, `image-text-to-text`, `multimodal-retrieval`, `qwen2.5-vl`, `embedding`, `merit`, `coral`, `neurips-2025`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction, tag match: embedding, retrieval. Capabilities: produces dense embeddings for semantic search.
-
----
-
-
-
-### [vyacheslav114514/PlatonicGram-SentenceMax-Dense-v1](https://huggingface.co/vyacheslav114514/PlatonicGram-SentenceMax-Dense-v1)
-**Author:** vyacheslav114514  
-**Task:** general  
-**License:** `other` ❓ license not confirmed  
-**Published:** 2026-12-27  
 **Languages:** en  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `late-interaction`, `information-retrieval`, `sentence-embeddings`, `numpy`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embeddings, embedding, retrieval.
-
----
-
-
-
-### [vyacheslav114514/PlatonicGram-Digits-UCI-v1](https://huggingface.co/vyacheslav114514/PlatonicGram-Digits-UCI-v1)
-**Author:** vyacheslav114514  
-**Task:** image feature extraction / visual embeddings  
-**License:** `other` ❓ license not confirmed  
-**Published:** 2026-12-27  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `image-feature-extraction`, `handwritten-digits`, `cross-domain-transfer`, `mteb`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via task match: image-feature-extraction, tag match: mteb.
-
----
-
-
-
-### [ShangLi12345123/distilbert-base-uncased-emotion](https://huggingface.co/ShangLi12345123/distilbert-base-uncased-emotion)
-**Author:** ShangLi12345123  
-**Task:** text classification  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-12-27  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `distilbert`, `text-classification`, `emotion-recognition`, `twitter`, `dataset:emotion`, `text-embeddings-inference`, `endpoints_compatible`  
+**Tags:** `bert`, `text-classification`, `tech-preview`, `federated-learning`, `nvidia-flare`, `rocm`, `dualstate-hub`, `bert-tiny`  
 
 **Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embeddings, embedding.
 
@@ -113,23 +26,23 @@
 
 
 
-### [madmurdok/g-mesh-reranker-l6-qat](https://huggingface.co/madmurdok/g-mesh-reranker-l6-qat)
-**Author:** madmurdok  
-**Task:** text ranking and reranking  
+### [arthurhdr/lite-embed-edge-v2-GGUF](https://huggingface.co/arthurhdr/lite-embed-edge-v2-GGUF)
+**Author:** arthurhdr  
+**Task:** sentence similarity and semantic search  
 **License:** `apache-2.0` ✅ commercial use allowed  
 **Published:** 2026-12-27  
-**Languages:** en  
-**Popularity:** 0 downloads · 1 likes  
-**Tags:** `onnx`, `bert`, `cross-encoder`, `reranker`, `code-search`, `quantized`, `text-ranking`  
+**Languages:** pt, en  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `gguf`, `llama-cpp`, `ollama`, `lm-studio`, `embeddings`, `edge-ai`, `qat`, `matryoshka`  
 
-**Why relevant:** Matched for **Retrieval & Embeddings** via task match: text-ranking, tag match: reranker, cross-encoder. Capabilities: available in quantized/offline-friendly formats; cross-encoder reranker for improved retrieval quality.
+**Why relevant:** Matched for **Retrieval & Embeddings** via task match: sentence-similarity, tag match: embeddings, embedding. Capabilities: available in quantized/offline-friendly formats; produces dense embeddings for semantic search.
 
 ---
 
 
 
-### [lhz7891444/MyAwesomeModel-TestRepo](https://huggingface.co/lhz7891444/MyAwesomeModel-TestRepo)
-**Author:** lhz7891444  
+### [karmaxteq/MyAwesomeModel-TestRepo](https://huggingface.co/karmaxteq/MyAwesomeModel-TestRepo)
+**Author:** karmaxteq  
 **Task:** feature extraction / embedding generation  
 **License:** `mit` ✅ commercial use allowed  
 **Published:** 2026-12-27  
@@ -142,15 +55,90 @@
 
 
 
-### [FelixGoofy/Adaptive-RAG-FlashRAG](https://huggingface.co/FelixGoofy/Adaptive-RAG-FlashRAG)
-**Author:** FelixGoofy  
-**Task:** general  
-**License:** `cc-by-nc-sa-4.0` ⚠️ non-commercial  
+### [toolathlon-eval-13/MyAwesomeModel-TestRepo](https://huggingface.co/toolathlon-eval-13/MyAwesomeModel-TestRepo)
+**Author:** toolathlon-eval-13  
+**Task:** feature extraction / embedding generation  
+**License:** `mit` ✅ commercial use allowed  
 **Published:** 2026-12-27  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `t5`  
+**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
 
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: rag (name).
+**Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
+
+---
+
+
+
+### [supermanai6666/harrier-oss-v1-27b](https://huggingface.co/supermanai6666/harrier-oss-v1-27b)
+**Author:** supermanai6666  
+**Task:** feature extraction / embedding generation  
+**License:** `mit` ✅ commercial use allowed  
+**Size:** ~7B (from model name)  
+**Published:** 2026-12-27  
+**Languages:** multilingual, af, am, ar, as  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `sentence-transformers`, `gemma3_text`, `feature-extraction`, `mteb`, `multilingual`, `af`, `am`, `ar`  
+
+**Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction, tag match: embeddings, embedding, sentence-transformers, mteb. Capabilities: produces dense embeddings for semantic search.
+
+---
+
+
+
+### [RKB109/rag-evaluation-lab-20261227-model](https://huggingface.co/RKB109/rag-evaluation-lab-20261227-model)
+**Author:** RKB109  
+**Task:** text classification  
+**License:** `mit` ✅ commercial use allowed  
+**Published:** 2026-12-27  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `custom`, `synthetic-data`, `transparent-baseline`, `ai-evaluation`, `text-classification`, `question-answering`, `text-ranking`, `summarization`  
+
+**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: rag.
+
+---
+
+
+
+### [extraplus/granite-embedding-97m-multilingual-r2](https://huggingface.co/extraplus/granite-embedding-97m-multilingual-r2)
+**Author:** extraplus  
+**Task:** feature extraction / embedding generation  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-12-27  
+**Languages:** ar, az, bg, bn, ca  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `sentence-transformers`, `onnx`, `openvino`, `modernbert`, `feature-extraction`, `granite`, `embeddings`, `multilingual`  
+
+**Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction, tag match: embeddings, embedding, sentence-transformers, mteb. Capabilities: available in quantized/offline-friendly formats; produces dense embeddings for semantic search.
+
+---
+
+
+
+### [mlis88/Qwen4-35B-A3B-Cyber-Strata](https://huggingface.co/mlis88/Qwen4-35B-A3B-Cyber-Strata)
+**Author:** mlis88  
+**Task:** text generation / language modelling  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Size:** ~3B (from model name)  
+**Published:** 2026-12-27  
+**Popularity:** 0 downloads · 1 likes  
+**Tags:** `strata`, `gguf`, `qwen4`, `qwen4-35b-a3b`, `moe`, `cybersecurity`, `red-teaming`, `q4_k_m`  
+
+**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: long-context. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [mlis88/Qwen4-35B-A3B-abliterated-Strata](https://huggingface.co/mlis88/Qwen4-35B-A3B-abliterated-Strata)
+**Author:** mlis88  
+**Task:** text generation / language modelling  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Size:** ~3B (from model name)  
+**Published:** 2026-12-27  
+**Popularity:** 0 downloads · 1 likes  
+**Tags:** `strata`, `gguf`, `qwen4`, `qwen4-35b-a3b`, `moe`, `abliterated`, `uncensored`, `q4_k_m`  
+
+**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: long-context. Capabilities: available in quantized/offline-friendly formats.
 
 
 
@@ -158,4 +146,4 @@
 
 ---
 
-*Generated by [model-tracker](https://github.com/busebircan/model-tracker) · 2026-12-27 12:56 UTC*
+*Generated by [model-tracker](https://github.com/busebircan/model-tracker) · 2026-12-27 19:31 UTC*
