@@ -1,196 +1,6 @@
 {
   "runs": [
     {
-      "run_at": "2026-09-30T17:52:53.043016+00:00",
-      "profiles": {
-        "agent_and_tool": {
-          "model_count": 89,
-          "top_tags": [
-            "region:us",
-            "endpoints_compatible",
-            "transformers",
-            "safetensors",
-            "text-generation",
-            "conversational",
-            "text-generation-inference",
-            "bert",
-            "pytorch",
-            "feature-extraction"
-          ]
-        },
-        "vision_and_edge": {
-          "model_count": 40,
-          "top_tags": [
-            "region:us",
-            "endpoints_compatible",
-            "transformers",
-            "pytorch",
-            "bert",
-            "feature-extraction",
-            "gguf",
-            "conversational",
-            "safetensors",
-            "onnx"
-          ]
-        },
-        "ie_supply_chain": {
-          "model_count": 42,
-          "top_tags": [
-            "text-generation",
-            "safetensors",
-            "region:us",
-            "transformers",
-            "endpoints_compatible",
-            "text-generation-inference",
-            "conversational",
-            "gpt2",
-            "research",
-            "trl"
-          ]
-        },
-        "rag_general": {
-          "model_count": 19,
-          "top_tags": [
-            "region:us",
-            "pytorch",
-            "transformers",
-            "bert",
-            "endpoints_compatible",
-            "feature-extraction",
-            "safetensors",
-            "retrieval",
-            "text-classification",
-            "toolrank"
-          ]
-        },
-        "personal_research": {
-          "model_count": 68,
-          "top_tags": [
-            "region:us",
-            "safetensors",
-            "transformers",
-            "endpoints_compatible",
-            "text-generation",
-            "text-generation-inference",
-            "conversational",
-            "gpt2",
-            "research",
-            "trl"
-          ]
-        },
-        "safety_security": {
-          "model_count": 71,
-          "top_tags": [
-            "region:us",
-            "endpoints_compatible",
-            "transformers",
-            "safetensors",
-            "text-generation",
-            "text-generation-inference",
-            "conversational",
-            "bert",
-            "pytorch",
-            "feature-extraction"
-          ]
-        }
-      }
-    },
-    {
-      "run_at": "2026-09-30T22:05:34.820341+00:00",
-      "profiles": {
-        "agent_and_tool": {
-          "model_count": 65,
-          "top_tags": [
-            "region:us",
-            "endpoints_compatible",
-            "safetensors",
-            "transformers",
-            "text-generation",
-            "en",
-            "trl",
-            "pytorch",
-            "conversational",
-            "generated_from_trainer"
-          ]
-        },
-        "vision_and_edge": {
-          "model_count": 30,
-          "top_tags": [
-            "region:us",
-            "endpoints_compatible",
-            "transformers",
-            "safetensors",
-            "gguf",
-            "text-generation",
-            "conversational",
-            "feature-extraction",
-            "pytorch",
-            "en"
-          ]
-        },
-        "ie_supply_chain": {
-          "model_count": 31,
-          "top_tags": [
-            "region:us",
-            "text-generation",
-            "safetensors",
-            "endpoints_compatible",
-            "transformers",
-            "generated_from_trainer",
-            "trl",
-            "sft",
-            "conversational",
-            "pytorch"
-          ]
-        },
-        "rag_general": {
-          "model_count": 14,
-          "top_tags": [
-            "region:us",
-            "pytorch",
-            "endpoints_compatible",
-            "transformers",
-            "bert",
-            "diffusion-language-model",
-            "text-embeddings",
-            "text-generation",
-            "en",
-            "dataset:Skylion007/openwebtext"
-          ]
-        },
-        "personal_research": {
-          "model_count": 37,
-          "top_tags": [
-            "region:us",
-            "safetensors",
-            "text-generation",
-            "endpoints_compatible",
-            "transformers",
-            "generated_from_trainer",
-            "trl",
-            "sft",
-            "conversational",
-            "text-generation-inference"
-          ]
-        },
-        "safety_security": {
-          "model_count": 78,
-          "top_tags": [
-            "region:us",
-            "safetensors",
-            "endpoints_compatible",
-            "adversarial-training",
-            "lora",
-            "transformers",
-            "peft",
-            "text-generation",
-            "trl",
-            "conversational"
-          ]
-        }
-      }
-    },
-    {
       "run_at": "2026-10-01T05:19:53.041090+00:00",
       "profiles": {
         "agent_and_tool": {
@@ -34523,6 +34333,101 @@
             "en",
             "llama.cpp",
             "image-text-to-text"
+          ]
+        }
+      }
+    },
+    {
+      "run_at": "2026-12-29T23:19:45.695657+00:00",
+      "profiles": {
+        "agent_and_tool": {
+          "model_count": 73,
+          "top_tags": [
+            "region:us",
+            "safetensors",
+            "gguf",
+            "text-generation",
+            "en",
+            "endpoints_compatible",
+            "conversational",
+            "transformers",
+            "llama.cpp",
+            "quantized"
+          ]
+        },
+        "vision_and_edge": {
+          "model_count": 66,
+          "top_tags": [
+            "region:us",
+            "gguf",
+            "safetensors",
+            "endpoints_compatible",
+            "text-generation",
+            "llama.cpp",
+            "en",
+            "conversational",
+            "transformers",
+            "quantized"
+          ]
+        },
+        "ie_supply_chain": {
+          "model_count": 32,
+          "top_tags": [
+            "text-generation",
+            "region:us",
+            "safetensors",
+            "conversational",
+            "en",
+            "gguf",
+            "llama.cpp",
+            "transformers",
+            "endpoints_compatible",
+            "qwen3_5"
+          ]
+        },
+        "rag_general": {
+          "model_count": 9,
+          "top_tags": [
+            "feature-extraction",
+            "region:us",
+            "transformers",
+            "safetensors",
+            "pytorch",
+            "bert",
+            "endpoints_compatible",
+            "on-device",
+            "en",
+            "embeddings"
+          ]
+        },
+        "personal_research": {
+          "model_count": 37,
+          "top_tags": [
+            "region:us",
+            "text-generation",
+            "safetensors",
+            "conversational",
+            "en",
+            "endpoints_compatible",
+            "gguf",
+            "llama.cpp",
+            "transformers",
+            "qwen3_5"
+          ]
+        },
+        "safety_security": {
+          "model_count": 37,
+          "top_tags": [
+            "region:us",
+            "endpoints_compatible",
+            "safetensors",
+            "conversational",
+            "transformers",
+            "gguf",
+            "en",
+            "llama.cpp",
+            "text-generation",
+            "not-for-all-audiences"
           ]
         }
       }

@@ -1,155 +1,114 @@
 # Model Tracker Digest — Optimisation & Reasoning
 
 **Date:** 2026-12-29  
-**Run timestamp:** 2026-12-29 17:02 UTC  
+**Run timestamp:** 2026-12-29 23:19 UTC  
 **Profile:** Optimisation & Reasoning  
 **Description:** Optimization, simulation, code generation for OR/supply-chain, reasoning models  
 **License filter:** All licenses (no restriction)  
-**New models found:** 43
+**New models found:** 32
 
 ---
 
 
 
-### [ggufvault/LFM2.5-230M-Base-i1-GGUF](https://huggingface.co/ggufvault/LFM2.5-230M-Base-i1-GGUF)
-**Author:** ggufvault  
-**Task:** text generation / language modelling  
-**License:** `other` ❓ license not confirmed  
-**Published:** 2026-12-29  
-**Languages:** en, ar, zh, fr, de  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `quantized`, `llama.cpp`, `ollama`, `lmstudio`, `text-generation`, `imatrix`, `iq4_nl`  
-
-**Why relevant:** Matched for **Optimisation & Reasoning** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [Outsider69/zils-lite-v1](https://huggingface.co/Outsider69/zils-lite-v1)
-**Author:** Outsider69  
-**Task:** general  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-12-29  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `qwen3_5`, `zils`, `d3-lite`, `custom_code`  
-
-**Why relevant:** Matched for **Optimisation & Reasoning** via tag match: code.
-
----
-
-
-
-### [ggufvault/LFM2.5-230M-Base-GGUF](https://huggingface.co/ggufvault/LFM2.5-230M-Base-GGUF)
-**Author:** ggufvault  
-**Task:** text generation / language modelling  
-**License:** `other` ❓ license not confirmed  
-**Published:** 2026-12-29  
-**Languages:** en, ar, zh, fr, de  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `quantized`, `llama.cpp`, `ollama`, `lmstudio`, `text-generation`, `q8_0`, `q6_k`  
-
-**Why relevant:** Matched for **Optimisation & Reasoning** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [Noor-Khan/noor-code-review-small-v1.0](https://huggingface.co/Noor-Khan/noor-code-review-small-v1.0)
-**Author:** Noor-Khan  
-**Task:** text classification  
-**License:** `mit` ✅ commercial use allowed  
-**Published:** 2026-12-29  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `code-review`, `transformer`, `text-classification`  
-
-**Why relevant:** Matched for **Optimisation & Reasoning** via tag match: code.
-
----
-
-
-
-### [AbdulRahmanMuhammad/Yuki-Modular](https://huggingface.co/AbdulRahmanMuhammad/Yuki-Modular)
-**Author:** AbdulRahmanMuhammad  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-12-29  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `yuki_sparse_moe`, `text-generation`, `conversational`, `endpoints_compatible`  
-
-**Why relevant:** Matched for **Optimisation & Reasoning** via task match: text-generation.
-
----
-
-
-
-### [bot3145/Kimi-K3.1-Pro](https://huggingface.co/bot3145/Kimi-K3.1-Pro)
-**Author:** bot3145  
-**Task:** image text to text  
-**License:** `other` ❓ license not confirmed  
-**Published:** 2026-12-29  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `kimi_k31`, `text-generation`, `compressed-tensors`, `conversational`, `image-text-to-text`, `custom_code`, `endpoints_compatible`, `8-bit`  
-
-**Why relevant:** Matched for **Optimisation & Reasoning** via tag match: code.
-
----
-
-
-
-### [ZedHez/Nemotron-3.5-Super-VL-120B-A12B-Text-Basalt](https://huggingface.co/ZedHez/Nemotron-3.5-Super-VL-120B-A12B-Text-Basalt)
-**Author:** ZedHez  
-**Task:** text generation / language modelling  
-**License:** `other` ❓ license not confirmed  
-**Published:** 2026-12-29  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `basalt`, `nemotron`, `nvfp4`, `blackwell`, `rtx-5090`, `text-generation`  
-
-**Why relevant:** Matched for **Optimisation & Reasoning** via task match: text-generation.
-
----
-
-
-
-### [Felamity-Technologies/Minmini-1B-GGUF](https://huggingface.co/Felamity-Technologies/Minmini-1B-GGUF)
-**Author:** Felamity-Technologies  
-**Task:** text generation / language modelling  
-**License:** `gemma` ✅ commercial use allowed  
-**Size:** ~1B (from model name)  
-**Published:** 2026-12-29  
-**Languages:** ta, en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `llama.cpp`, `lm-studio`, `ollama`, `tamil`, `tanglish`, `colloquial-tamil`, `chat`  
-
-**Why relevant:** Matched for **Optimisation & Reasoning** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [ZedHez/Nemotron-3.5-Bolt-74B-A9B-24GB-Text-Basalt](https://huggingface.co/ZedHez/Nemotron-3.5-Bolt-74B-A9B-24GB-Text-Basalt)
-**Author:** ZedHez  
-**Task:** text generation / language modelling  
-**License:** `other` ❓ license not confirmed  
-**Published:** 2026-12-29  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `basalt`, `nemotron`, `nvfp4`, `blackwell`, `rtx-5090`, `text-generation`  
-
-**Why relevant:** Matched for **Optimisation & Reasoning** via task match: text-generation.
-
----
-
-
-
-### [ZedHez/Nemotron-3.5-Lightning-30B-A3B-Basalt](https://huggingface.co/ZedHez/Nemotron-3.5-Lightning-30B-A3B-Basalt)
-**Author:** ZedHez  
+### [Eyesix/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-eoc-min-GGUF](https://huggingface.co/Eyesix/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-eoc-min-GGUF)
+**Author:** Eyesix  
 **Task:** text generation / language modelling  
 **License:** `other` ❓ license not confirmed  
 **Size:** ~3B (from model name)  
 **Published:** 2026-12-29  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `basalt`, `nemotron`, `nvfp4`, `blackwell`, `rtx-5090`, `text-generation`  
+**Tags:** `gguf`, `nemotron`, `nemotron-3.5`, `llama.cpp`, `ollama`, `text-generation`, `endpoints_compatible`, `conversational`  
+
+**Why relevant:** Matched for **Optimisation & Reasoning** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [Vana-Labs/stt-tinyasr-armenian-decoder](https://huggingface.co/Vana-Labs/stt-tinyasr-armenian-decoder)
+**Author:** Vana-Labs  
+**Task:** automatic speech recognition  
+**License:** `mit` ✅ commercial use allowed  
+**Published:** 2026-12-29  
+**Languages:** hy, ka, en, ru, uk  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `automatic-speech-recognition`, `tinyasr`, `armenian`, `rust`, `on-device`, `evaluation`, `hy`, `ka`  
+
+**Why relevant:** Matched for **Optimisation & Reasoning** via tag match: code (name).
+
+---
+
+
+
+### [firstStep-forMan/HyperDelta-125M](https://huggingface.co/firstStep-forMan/HyperDelta-125M)
+**Author:** firstStep-forMan  
+**Task:** text generation / language modelling  
+**License:** `mit` ✅ commercial use allowed  
+**Published:** 2026-12-29  
+**Languages:** en  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `hyperdelta-rt`, `recurrent-transformer`, `latent-reasoning`, `zero-cot`, `deltanet`, `linear-attention`, `triton`, `test-time-compute`  
+
+**Why relevant:** Matched for **Optimisation & Reasoning** via task match: text-generation, tag match: reasoning.
+
+---
+
+
+
+### [firstStep-forMan/HyperDelta-7.2M-Sudoku](https://huggingface.co/firstStep-forMan/HyperDelta-7.2M-Sudoku)
+**Author:** firstStep-forMan  
+**Task:** other  
+**License:** `mit` ✅ commercial use allowed  
+**Published:** 2026-12-29  
+**Languages:** en  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `hyperdelta-rt`, `recurrent-transformer`, `latent-reasoning`, `zero-cot`, `sudoku-extreme`, `constraint-satisfaction`, `test-time-compute`, `adaptive-halting`  
+
+**Why relevant:** Matched for **Optimisation & Reasoning** via tag match: reasoning.
+
+---
+
+
+
+### [Blackfrost-Research/MiniCPM-o-5_5-DERISKED](https://huggingface.co/Blackfrost-Research/MiniCPM-o-5_5-DERISKED)
+**Author:** Blackfrost-Research  
+**Task:** any to any  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-12-29  
+**Languages:** en, zh  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `onnx`, `minicpmo`, `feature-extraction`, `minicpm-o`, `minicpm-o-5_5`, `omni-modal`, `full-duplex`, `voice-agent`  
+
+**Why relevant:** Matched for **Optimisation & Reasoning** via tag match: code, reasoning. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [sigaiorg/SigAI-9B-OPD](https://huggingface.co/sigaiorg/SigAI-9B-OPD)
+**Author:** sigaiorg  
+**Task:** text generation / language modelling  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-12-29  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `qwen3_5_text`, `text-generation`, `qwen3.5`, `tau2-bench`, `continual-learning`, `grpo`, `tool-use`, `reasoning`  
+
+**Why relevant:** Matched for **Optimisation & Reasoning** via task match: text-generation, tag match: reasoning. Capabilities: supports tool/function calling.
+
+---
+
+
+
+### [denjiharumi2/kitsune-qwen35-0.8b-v2-bf16](https://huggingface.co/denjiharumi2/kitsune-qwen35-0.8b-v2-bf16)
+**Author:** denjiharumi2  
+**Task:** text generation / language modelling  
+**License:** `unspecified` ❓ license not confirmed  
+**Size:** ~8B (from model name)  
+**Published:** 2026-12-29  
+**Languages:** en  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `mlx`, `qwen3_5`, `text-generation`, `conversational`  
 
 **Why relevant:** Matched for **Optimisation & Reasoning** via task match: text-generation.
 
@@ -157,23 +116,95 @@
 
 
 
-### [NovruzMammadov/nci-ai-coder-7b](https://huggingface.co/NovruzMammadov/nci-ai-coder-7b)
-**Author:** NovruzMammadov  
-**Task:** general  
-**License:** `unspecified` ❓ license not confirmed  
-**Size:** ~7B (from model name)  
+### [LGTEAMai/Nano-1.4-Fast-NNFY](https://huggingface.co/LGTEAMai/Nano-1.4-Fast-NNFY)
+**Author:** LGTEAMai  
+**Task:** text generation / language modelling  
+**License:** `apache-2.0` ✅ commercial use allowed  
 **Published:** 2026-12-29  
-**Languages:** en  
+**Languages:** en, ru  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `text-generation-inference`, `unsloth`, `qwen2`, `trl`, `endpoints_compatible`  
+**Tags:** `nnfy`, `nanonify`, `quantized`, `nano`, `lgteamai`, `small-language-model`, `chat`, `bilingual`  
 
-**Why relevant:** Matched for **Optimisation & Reasoning** via tag match: code.
+**Why relevant:** Matched for **Optimisation & Reasoning** via task match: text-generation, tag match: reasoning. Capabilities: available in quantized/offline-friendly formats.
 
 ---
 
 
 
-### [dendriteholdings/Ingot-I-Affine-35B](https://huggingface.co/dendriteholdings/Ingot-I-Affine-35B)
+### [LGTEAMai/Nano-1.4-Fast-1229-GGUF](https://huggingface.co/LGTEAMai/Nano-1.4-Fast-1229-GGUF)
+**Author:** LGTEAMai  
+**Task:** text generation / language modelling  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-12-29  
+**Languages:** en, ru  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `gguf`, `llama.cpp`, `quantized`, `nano`, `lgteamai`, `small-language-model`, `chat`, `bilingual`  
+
+**Why relevant:** Matched for **Optimisation & Reasoning** via task match: text-generation, tag match: reasoning. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [taha-fadebot/fadebot-code](https://huggingface.co/taha-fadebot/fadebot-code)
+**Author:** taha-fadebot  
+**Task:** general  
+**License:** `unspecified` ❓ license not confirmed  
+**Published:** 2026-12-29  
+**Popularity:** 0 downloads · 0 likes  
+
+**Why relevant:** Matched for **Optimisation & Reasoning** via tag match: code (name).
+
+---
+
+
+
+### [sidhrth/BI-1.3](https://huggingface.co/sidhrth/BI-1.3)
+**Author:** sidhrth  
+**Task:** any to any  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-12-29  
+**Languages:** en, hi, ml, ta, te  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `litert-lm`, `gemma4`, `multimodal`, `vision`, `audio`, `browser-agent`, `visual-reasoning`, `grounded-rag`  
+
+**Why relevant:** Matched for **Optimisation & Reasoning** via tag match: reasoning. Capabilities: multimodal / vision capability.
+
+---
+
+
+
+### [LGTEAMai/Nano-1.4-Fast-1229](https://huggingface.co/LGTEAMai/Nano-1.4-Fast-1229)
+**Author:** LGTEAMai  
+**Task:** text generation / language modelling  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-12-29  
+**Languages:** en, ru  
+**Popularity:** 0 downloads · 1 likes  
+**Tags:** `llama`, `text-generation`, `nano`, `lgteamai`, `small-language-model`, `chat`, `bilingual`, `reasoning`  
+
+**Why relevant:** Matched for **Optimisation & Reasoning** via task match: text-generation, tag match: reasoning.
+
+---
+
+
+
+### [Eyesix/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-eoc-GGUF](https://huggingface.co/Eyesix/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-eoc-GGUF)
+**Author:** Eyesix  
+**Task:** text generation / language modelling  
+**License:** `other` ❓ license not confirmed  
+**Size:** ~3B (from model name)  
+**Published:** 2026-12-29  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `gguf`, `nemotron`, `nemotron-3.5`, `llama.cpp`, `ollama`, `text-generation`, `endpoints_compatible`, `conversational`  
+
+**Why relevant:** Matched for **Optimisation & Reasoning** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [dendriteholdings/Ingot-IV-Muse-30B](https://huggingface.co/dendriteholdings/Ingot-IV-Muse-30B)
 **Author:** dendriteholdings  
 **Task:** text generation / language modelling  
 **License:** `unspecified` ❓ license not confirmed  
@@ -187,461 +218,268 @@
 
 
 
-### [ggufvault/LFM2.5-230M-i1-GGUF](https://huggingface.co/ggufvault/LFM2.5-230M-i1-GGUF)
-**Author:** ggufvault  
+### [commonsensei/NemoChonk-Nano-95B-A7B-HalfWit](https://huggingface.co/commonsensei/NemoChonk-Nano-95B-A7B-HalfWit)
+**Author:** commonsensei  
 **Task:** text generation / language modelling  
-**License:** `other` ❓ license not confirmed  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Size:** ~7B (from model name)  
 **Published:** 2026-12-29  
-**Languages:** en, ar, zh, fr, de  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `quantized`, `llama.cpp`, `ollama`, `lmstudio`, `text-generation`, `imatrix`, `iq4_nl`  
+**Tags:** `peft`, `nemochonk`, `mistral`, `reasoning`, `weight-space-programming`, `concise-thinking`, `lora`, `mlx`  
 
-**Why relevant:** Matched for **Optimisation & Reasoning** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
+**Why relevant:** Matched for **Optimisation & Reasoning** via task match: text-generation, tag match: reasoning.
 
 ---
 
 
 
-### [okyanus-11/PebbleCode-1.5B-GGUF](https://huggingface.co/okyanus-11/PebbleCode-1.5B-GGUF)
-**Author:** okyanus-11  
-**Task:** general  
-**License:** `unspecified` ❓ license not confirmed  
-**Size:** ~1.5B (from model name)  
-**Published:** 2026-12-29  
-**Popularity:** 0 downloads · 0 likes  
-
-**Why relevant:** Matched for **Optimisation & Reasoning** via tag match: code (name).
-
----
-
-
-
-### [ggufvault/LFM2.5-230M-GGUF](https://huggingface.co/ggufvault/LFM2.5-230M-GGUF)
-**Author:** ggufvault  
-**Task:** text generation / language modelling  
-**License:** `other` ❓ license not confirmed  
-**Published:** 2026-12-29  
-**Languages:** en, ar, zh, fr, de  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `quantized`, `llama.cpp`, `ollama`, `lmstudio`, `text-generation`, `q8_0`, `q6_k`  
-
-**Why relevant:** Matched for **Optimisation & Reasoning** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [collapse-python/ClassicalChinese-V2](https://huggingface.co/collapse-python/ClassicalChinese-V2)
-**Author:** collapse-python  
-**Task:** text generation / language modelling  
-**License:** `agpl-3.0` ⚠️ non-commercial  
-**Published:** 2026-12-29  
-**Languages:** zh  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `muse_glimmer_hf`, `text-generation`, `classical-chinese`, `文言文`, `繁體中文`, `簡體中文`, `Muse-Glimmer`, `conversational`  
-
-**Why relevant:** Matched for **Optimisation & Reasoning** via task match: text-generation, tag match: code.
-
----
-
-
-
-### [continuum-spectrum/spectrum-m1](https://huggingface.co/continuum-spectrum/spectrum-m1)
-**Author:** continuum-spectrum  
+### [sairaph-official/Qwen3.5-4B-598393e](https://huggingface.co/sairaph-official/Qwen3.5-4B-598393e)
+**Author:** sairaph-official  
 **Task:** text generation / language modelling  
 **License:** `apache-2.0` ✅ commercial use allowed  
 **Published:** 2026-12-29  
-**Languages:** en  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `transformers.js`, `onnx`, `qwen3`, `text-generation`, `conversational`, `dataset:openai/gsm8k`, `dataset:google-research-datasets/mbpp`, `dataset:nvidia/OpenCodeInstruct`  
+**Tags:** `litert-lm`, `litert`, `litertlm`, `on-device`, `edge`, `hybrid`, `gated-deltanet`, `qwen3_5`  
 
-**Why relevant:** Matched for **Optimisation & Reasoning** via task match: text-generation, tag match: code. Capabilities: available in quantized/offline-friendly formats.
+**Why relevant:** Matched for **Optimisation & Reasoning** via task match: text-generation.
 
 ---
 
 
 
-### [okyanus-11/PebbleCode](https://huggingface.co/okyanus-11/PebbleCode)
-**Author:** okyanus-11  
-**Task:** general  
-**License:** `unspecified` ❓ license not confirmed  
+### [sairaph-official/Qwen3.5-2B-fd68c52](https://huggingface.co/sairaph-official/Qwen3.5-2B-fd68c52)
+**Author:** sairaph-official  
+**Task:** text generation / language modelling  
+**License:** `apache-2.0` ✅ commercial use allowed  
 **Published:** 2026-12-29  
-**Popularity:** 0 downloads · 1 likes  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `litert-lm`, `litert`, `litertlm`, `on-device`, `edge`, `hybrid`, `gated-deltanet`, `qwen3_5`  
 
-**Why relevant:** Matched for **Optimisation & Reasoning** via tag match: code (name).
+**Why relevant:** Matched for **Optimisation & Reasoning** via task match: text-generation.
 
 ---
 
 
 
-### [ggufvault/DeepSeek-V4-Pro-Qwen3.5-9B-GGUF](https://huggingface.co/ggufvault/DeepSeek-V4-Pro-Qwen3.5-9B-GGUF)
+### [sairaph-official/Qwen3.5-0.8B-c35e1d1](https://huggingface.co/sairaph-official/Qwen3.5-0.8B-c35e1d1)
+**Author:** sairaph-official  
+**Task:** text generation / language modelling  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Size:** ~8B (from model name)  
+**Published:** 2026-12-29  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `litert-lm`, `litert`, `litertlm`, `on-device`, `edge`, `hybrid`, `gated-deltanet`, `qwen3_5`  
+
+**Why relevant:** Matched for **Optimisation & Reasoning** via task match: text-generation.
+
+---
+
+
+
+### [GameAsset-dev/Qwen4-35B-A3B-NVFP4-QAT](https://huggingface.co/GameAsset-dev/Qwen4-35B-A3B-NVFP4-QAT)
+**Author:** GameAsset-dev  
+**Task:** text generation / language modelling  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Size:** ~3B (from model name)  
+**Published:** 2026-12-29  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `qwen4_moe`, `image-text-to-text`, `nvfp4`, `qat`, `mr-gptq`, `modelopt`, `blackwell`, `dgx-spark`  
+
+**Why relevant:** Matched for **Optimisation & Reasoning** via task match: text-generation.
+
+---
+
+
+
+### [thkim0305-SNU/Safety_Tuning-Qwen3.5-4B-Base-GRPO-Newmix-AgentBenign-JudgeHGen-lr1e-6-p16-step975](https://huggingface.co/thkim0305-SNU/Safety_Tuning-Qwen3.5-4B-Base-GRPO-Newmix-AgentBenign-JudgeHGen-lr1e-6-p16-step975)
+**Author:** thkim0305-SNU  
+**Task:** general  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-12-29  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `qwen3_5`, `safety`, `grpo`, `reasoning`  
+
+**Why relevant:** Matched for **Optimisation & Reasoning** via tag match: reasoning.
+
+---
+
+
+
+### [superbolt-labs/DeepSeek-V4.1-Flash-1214-GGUF](https://huggingface.co/superbolt-labs/DeepSeek-V4.1-Flash-1214-GGUF)
+**Author:** superbolt-labs  
+**Task:** text generation / language modelling  
+**License:** `mit` ✅ commercial use allowed  
+**Published:** 2026-12-29  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `llama.cpp`, `gguf`, `deepseek`, `moe`, `engram`, `mxfp4`, `imatrix`, `superbolt-dynamic`  
+
+**Why relevant:** Matched for **Optimisation & Reasoning** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [xStazz/Ternary-Bonsai-27B-gguf](https://huggingface.co/xStazz/Ternary-Bonsai-27B-gguf)
+**Author:** xStazz  
+**Task:** text generation / language modelling  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Size:** ~7B (from model name)  
+**Published:** 2026-12-29  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `llama.cpp`, `gguf`, `conversational`, `ternary`, `2-bit`, `llama-cpp`, `cuda`, `metal`  
+
+**Why relevant:** Matched for **Optimisation & Reasoning** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [tamperproofai/Qwen3.5-4B-Q4_0-seal](https://huggingface.co/tamperproofai/Qwen3.5-4B-Q4_0-seal)
+**Author:** tamperproofai  
+**Task:** text generation / language modelling  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-12-29  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `mlx`, `seal`, `tamperproof`, `encrypted-weights`, `local-inference`, `ollama`, `text-generation`  
+
+**Why relevant:** Matched for **Optimisation & Reasoning** via task match: text-generation.
+
+---
+
+
+
+### [XiajieGuo/vyutpatti-tangut-8b-rlvr](https://huggingface.co/XiajieGuo/vyutpatti-tangut-8b-rlvr)
+**Author:** XiajieGuo  
+**Task:** text generation / language modelling  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Size:** ~8B (from model name)  
+**Published:** 2026-12-29  
+**Languages:** txg, zh, en  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `qwen3`, `tangut`, `xishia`, `philology`, `buddhist-studies`, `rlvr`, `grpo`, `8b`  
+
+**Why relevant:** Matched for **Optimisation & Reasoning** via task match: text-generation.
+
+---
+
+
+
+### [ggufvault/LFM2.5-VL-3B-i1-GGUF](https://huggingface.co/ggufvault/LFM2.5-VL-3B-i1-GGUF)
 **Author:** ggufvault  
+**Task:** image text to text  
+**License:** `other` ❓ license not confirmed  
+**Size:** ~3B (from model name)  
+**Published:** 2026-12-29  
+**Languages:** ar, zh, en, fr, de  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `gguf`, `quantized`, `llama.cpp`, `multimodal`, `vision`, `mmproj`, `imatrix`, `iq4_nl`  
+
+**Why relevant:** Matched for **Optimisation & Reasoning** via tag match: code. Capabilities: multimodal / vision capability; available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [cocotofficial/Qwen3.5-4B-CoCoT-DPO-Step66](https://huggingface.co/cocotofficial/Qwen3.5-4B-CoCoT-DPO-Step66)
+**Author:** cocotofficial  
 **Task:** image text to text  
 **License:** `apache-2.0` ✅ commercial use allowed  
 **Published:** 2026-12-29  
-**Languages:** en, zh, ko, ja, es  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `qwen3_5`, `image-text-to-text`, `cocot`, `threejs`, `spatial-reasoning`, `dpo`, `conversational`, `endpoints_compatible`  
+
+**Why relevant:** Matched for **Optimisation & Reasoning** via tag match: reasoning.
+
+---
+
+
+
+### [joanfabregat/spillcheck-2b](https://huggingface.co/joanfabregat/spillcheck-2b)
+**Author:** joanfabregat  
+**Task:** text generation / language modelling  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-12-29  
+**Languages:** en, fr  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `gguf`, `qwen3_5_text`, `text-generation`, `dictation`, `grammar-correction`, `llama.cpp`, `conversational`, `fr`  
+
+**Why relevant:** Matched for **Optimisation & Reasoning** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [joanfabregat/spillcheck-0.8b](https://huggingface.co/joanfabregat/spillcheck-0.8b)
+**Author:** joanfabregat  
+**Task:** text generation / language modelling  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Size:** ~8B (from model name)  
+**Published:** 2026-12-29  
+**Languages:** en, fr  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `gguf`, `qwen3_5_text`, `text-generation`, `dictation`, `grammar-correction`, `llama.cpp`, `conversational`, `fr`  
+
+**Why relevant:** Matched for **Optimisation & Reasoning** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [RogueWeights/Clean-5-27B-GeoQ4Mix](https://huggingface.co/RogueWeights/Clean-5-27B-GeoQ4Mix)
+**Author:** RogueWeights  
+**Task:** text generation / language modelling  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Size:** ~7B (from model name)  
+**Published:** 2026-12-29  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `mlx`, `qwen3_5`, `apple-silicon`, `qwen3.8`, `loopres`, `scry`, `orthogonal-merge`, `triple-gauge`  
+
+**Why relevant:** Matched for **Optimisation & Reasoning** via task match: text-generation, tag match: math.
+
+---
+
+
+
+### [RogueWeights/Noema-Riemann-27B-GeoQ4Mix](https://huggingface.co/RogueWeights/Noema-Riemann-27B-GeoQ4Mix)
+**Author:** RogueWeights  
+**Task:** text generation / language modelling  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Size:** ~7B (from model name)  
+**Published:** 2026-12-29  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `mlx`, `qwen3_5`, `apple-silicon`, `qwen3.8`, `loopres`, `scry`, `orthogonal-merge`, `triple-gauge`  
+
+**Why relevant:** Matched for **Optimisation & Reasoning** via task match: text-generation, tag match: math.
+
+---
+
+
+
+### [ggufvault/LFM2.5-VL-3B-GGUF](https://huggingface.co/ggufvault/LFM2.5-VL-3B-GGUF)
+**Author:** ggufvault  
+**Task:** image text to text  
+**License:** `other` ❓ license not confirmed  
+**Size:** ~3B (from model name)  
+**Published:** 2026-12-29  
+**Languages:** ar, zh, en, fr, de  
 **Popularity:** 0 downloads · 0 likes  
 **Tags:** `gguf`, `quantized`, `llama.cpp`, `multimodal`, `vision`, `mmproj`, `q8_0`, `q6_k`  
 
-**Why relevant:** Matched for **Optimisation & Reasoning** via tag match: reasoning. Capabilities: multimodal / vision capability; available in quantized/offline-friendly formats.
+**Why relevant:** Matched for **Optimisation & Reasoning** via tag match: code. Capabilities: multimodal / vision capability; available in quantized/offline-friendly formats.
 
 ---
 
 
 
-### [odissey/GLM-5.4](https://huggingface.co/odissey/GLM-5.4)
-**Author:** odissey  
-**Task:** text generation / language modelling  
-**License:** `other` ❓ license not confirmed  
-**Published:** 2026-12-29  
-**Languages:** en, zh  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `glm_loop`, `text-generation`, `conversational`, `zh`, `endpoints_compatible`, `mxfp8`  
-
-**Why relevant:** Matched for **Optimisation & Reasoning** via task match: text-generation.
-
----
-
-
-
-### [ArtificialFrontiers/Arc-5.8-26B-A4B](https://huggingface.co/ArtificialFrontiers/Arc-5.8-26B-A4B)
-**Author:** ArtificialFrontiers  
-**Task:** general  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-12-29  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `brink-intelligence`, `arc-5.8`, `moe`, `coding`, `cybersecurity`, `reasoning`, `3d-modeling`  
-
-**Why relevant:** Matched for **Optimisation & Reasoning** via tag match: reasoning. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [harsh86hjkdfg/my-coder-3b](https://huggingface.co/harsh86hjkdfg/my-coder-3b)
-**Author:** harsh86hjkdfg  
-**Task:** general  
-**License:** `unspecified` ❓ license not confirmed  
-**Size:** ~3B (from model name)  
-**Published:** 2026-12-29  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `qwen2`, `llama.cpp`, `llama-cpp`, `unsloth`, `endpoints_compatible`, `conversational`  
-
-**Why relevant:** Matched for **Optimisation & Reasoning** via tag match: code (name). Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [MobiusDevelopment/Dory2.0-4B-BF16](https://huggingface.co/MobiusDevelopment/Dory2.0-4B-BF16)
-**Author:** MobiusDevelopment  
-**Task:** text generation / language modelling  
-**License:** `other` ❓ license not confirmed  
-**Published:** 2026-12-29  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `llama.cpp`, `gguf`, `nvidia`, `nemotron-labs`, `dory`, `text-generation`, `dataset:nvidia/nemotron-post-training-v3`, `dataset:nvidia/nemotron-pre-training-datasets`  
-
-**Why relevant:** Matched for **Optimisation & Reasoning** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [delirious6423/Muse-Glimmer-1.5-30B-FITQ2-3.5bpw](https://huggingface.co/delirious6423/Muse-Glimmer-1.5-30B-FITQ2-3.5bpw)
-**Author:** delirious6423  
-**Task:** text generation / language modelling  
+### [hyperc/kintsugi-7](https://huggingface.co/hyperc/kintsugi-7)
+**Author:** hyperc  
+**Task:** tabular regression  
 **License:** `apache-2.0` ✅ commercial use allowed  
 **Published:** 2026-12-29  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `muse_glimmer`, `fitq`, `fitq2`, `quantized`, `text-generation`, `conversational`  
+**Tags:** `kintsugi`, `tabular`, `decision-making`, `in-context-learning`, `selection-bias`, `tabular-regression`  
 
-**Why relevant:** Matched for **Optimisation & Reasoning** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [slybase/Muse-Glimmer-1.5-30B-EXL3-4.4bpw-m24-v2](https://huggingface.co/slybase/Muse-Glimmer-1.5-30B-EXL3-4.4bpw-m24-v2)
-**Author:** slybase  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-12-29  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `tensorfold`, `muse_glimmer`, `exl3`, `exl3-int8`, `mul24`, `rocm`, `gfx1201`, `rdna4`  
-
-**Why relevant:** Matched for **Optimisation & Reasoning** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [VTXAI/vtx-n1](https://huggingface.co/VTXAI/vtx-n1)
-**Author:** VTXAI  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-12-29  
-**Languages:** en  
-**Popularity:** 0 downloads · 1 likes  
-**Tags:** `vtx_n1`, `text-generation`, `custom_code`, `tool-calling`, `looped-transformer`, `gated-deltanet`, `vtxai`, `conversational`  
-
-**Why relevant:** Matched for **Optimisation & Reasoning** via task match: text-generation, tag match: code.
-
----
-
-
-
-### [BenjaminHelle/HISS-1M-V1.0](https://huggingface.co/BenjaminHelle/HISS-1M-V1.0)
-**Author:** BenjaminHelle  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-12-29  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `hiss`, `text-generation`, `causal-lm`, `small-language-model`, `base-model`, `trained-from-scratch`, `tiny-model`, `custom-architecture`  
-
-**Why relevant:** Matched for **Optimisation & Reasoning** via task match: text-generation, tag match: code.
-
----
-
-
-
-### [BenjaminHelle/HISS-0.5M-V1.0](https://huggingface.co/BenjaminHelle/HISS-0.5M-V1.0)
-**Author:** BenjaminHelle  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-12-29  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `hiss`, `text-generation`, `causal-lm`, `small-language-model`, `base-model`, `trained-from-scratch`, `tiny-model`, `custom-architecture`  
-
-**Why relevant:** Matched for **Optimisation & Reasoning** via task match: text-generation, tag match: code.
-
----
-
-
-
-### [NTN-1/GLM-5.4-OBLITERATED](https://huggingface.co/NTN-1/GLM-5.4-OBLITERATED)
-**Author:** NTN-1  
-**Task:** text generation / language modelling  
-**License:** `other` ❓ license not confirmed  
-**Published:** 2026-12-29  
-**Languages:** en, zh  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `glm_loop`, `text-generation`, `obliterated`, `uncensored`, `glm-5.4`, `loop-transformer`, `moe`, `mxfp8`  
-
-**Why relevant:** Matched for **Optimisation & Reasoning** via task match: text-generation. Capabilities: multimodal / vision capability.
-
----
-
-
-
-### [testweew2/roforge-qwen2.5-1.5b-roblox-lora](https://huggingface.co/testweew2/roforge-qwen2.5-1.5b-roblox-lora)
-**Author:** testweew2  
-**Task:** text generation / language modelling  
-**License:** `unspecified` ❓ license not confirmed  
-**Size:** ~1.5B (from model name)  
-**Published:** 2026-12-29  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `peft`, `lora`, `text-generation`, `conversational`  
-
-**Why relevant:** Matched for **Optimisation & Reasoning** via task match: text-generation.
-
----
-
-
-
-### [alea-institute/alea-qwen35-1.5b-foundations-v2-125b](https://huggingface.co/alea-institute/alea-qwen35-1.5b-foundations-v2-125b)
-**Author:** alea-institute  
-**Task:** text generation / language modelling  
-**License:** `unspecified` ❓ license not confirmed  
-**Size:** ~1.5B (from model name)  
-**Published:** 2026-12-29  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `pretraining`, `moe`, `qwen3_5_moe`, `experimental`, `text-generation`, `dataset:alea-institute/alea-foundations`, `endpoints_compatible`  
-
-**Why relevant:** Matched for **Optimisation & Reasoning** via task match: text-generation.
-
----
-
-
-
-### [xero0000/Qwen4-35B-Alembic-v6](https://huggingface.co/xero0000/Qwen4-35B-Alembic-v6)
-**Author:** xero0000  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-12-29  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `qwen4`, `moe`, `dynamic-looping`, `mhc-loop-moe`, `test-time-compute`, `rlvr`, `coding`  
-
-**Why relevant:** Matched for **Optimisation & Reasoning** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [Javixy/parametro-golfo-minigolfo-qwen3-muon-5080](https://huggingface.co/Javixy/parametro-golfo-minigolfo-qwen3-muon-5080)
-**Author:** Javixy  
-**Task:** text generation / language modelling  
-**License:** `unspecified` ❓ license not confirmed  
-**Published:** 2026-12-29  
-**Languages:** es, ca, gl, eu  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `parametro-golfo`, `minigolfo`, `text-generation`, `es`, `ca`, `gl`, `eu`, `dataset:rubenfb23/parametro-golfo-train`  
-
-**Why relevant:** Matched for **Optimisation & Reasoning** via task match: text-generation.
-
----
-
-
-
-### [podarok/mistral5-nano-dflash2-cortex-uk](https://huggingface.co/podarok/mistral5-nano-dflash2-cortex-uk)
-**Author:** podarok  
-**Task:** general  
-**License:** `other` ❓ license not confirmed  
-**Published:** 2026-12-29  
-**Languages:** uk, en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `speculative-decoding`, `reasoning`, `ukrainian`, `splash`, `uk`, `dataset:podarok/ukrainian-kobza-prompts`  
-
-**Why relevant:** Matched for **Optimisation & Reasoning** via tag match: reasoning.
-
----
-
-
-
-### [Xylolabs/Muse-Glimmer-1.5-30B-Strata-tt-model](https://huggingface.co/Xylolabs/Muse-Glimmer-1.5-30B-Strata-tt-model)
-**Author:** Xylolabs  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-12-29  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `blackhole`, `muse-glimmer`, `strata`, `s3_k`, `p300x2`, `quietbox2`, `tenstorrent`, `thin`  
-
-**Why relevant:** Matched for **Optimisation & Reasoning** via task match: text-generation.
-
----
-
-
-
-### [Xylolabs/gemma-4-E4B-it-CoreML](https://huggingface.co/Xylolabs/gemma-4-E4B-it-CoreML)
-**Author:** Xylolabs  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-12-29  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `coreml`, `neural-engine`, `gemma4`, `text-generation`  
-
-**Why relevant:** Matched for **Optimisation & Reasoning** via task match: text-generation.
-
----
-
-
-
-### [HarleyCooper/Qwen3.6-35B-A3B-Dakota1890-SFT](https://huggingface.co/HarleyCooper/Qwen3.6-35B-A3B-Dakota1890-SFT)
-**Author:** HarleyCooper  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Size:** ~3B (from model name)  
-**Published:** 2026-12-29  
-**Languages:** dak, en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `qwen3_5_moe`, `image-text-to-text`, `dakota1890`, `historical-linguistics`, `conversational`, `text-generation`, `dak`, `endpoints_compatible`  
-
-**Why relevant:** Matched for **Optimisation & Reasoning** via task match: text-generation.
-
----
-
-
-
-### [BombyxNetwork/DeepSeek-R1-Qwen-14B-bombyx](https://huggingface.co/BombyxNetwork/DeepSeek-R1-Qwen-14B-bombyx)
-**Author:** BombyxNetwork  
-**Task:** general  
-**License:** `mit` ✅ commercial use allowed  
-**Size:** ~14B (from model name)  
-**Published:** 2026-12-29  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `qwen2`, `bombyx`, `pouw`, `int7`, `smoothquant`, `qat`, `reasoning`  
-
-**Why relevant:** Matched for **Optimisation & Reasoning** via tag match: reasoning.
-
----
-
-
-
-### [delirious6423/Nanbeige4.3-3B-FITQ2-5bpw](https://huggingface.co/delirious6423/Nanbeige4.3-3B-FITQ2-5bpw)
-**Author:** delirious6423  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Size:** ~3B (from model name)  
-**Published:** 2026-12-29  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `nanbeige`, `fitq`, `fitq2`, `quantized`, `speculative-decoding`, `dflash2`, `text-generation`, `conversational`  
-
-**Why relevant:** Matched for **Optimisation & Reasoning** via task match: text-generation, tag match: code. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [LLukas22/ferrisfeast-needle3](https://huggingface.co/LLukas22/ferrisfeast-needle3)
-**Author:** LLukas22  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-12-29  
-**Languages:** de  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `cactus-compute`, `tool-calling`, `function-calling`, `on-device`, `webassembly`, `food`, `german`, `text-generation`  
-
-**Why relevant:** Matched for **Optimisation & Reasoning** via task match: text-generation. Capabilities: supports tool/function calling.
-
----
-
-
-
-### [Reallexi-llc/lexi-coder-2b-gguf](https://huggingface.co/Reallexi-llc/lexi-coder-2b-gguf)
-**Author:** Reallexi-llc  
-**Task:** general  
-**License:** `unspecified` ❓ license not confirmed  
-**Published:** 2026-12-29  
-**Popularity:** 0 downloads · 1 likes  
-**Tags:** `gguf`, `endpoints_compatible`, `conversational`  
-
-**Why relevant:** Matched for **Optimisation & Reasoning** via tag match: code (name). Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [87361Yly/ecm2027-chamber-batch](https://huggingface.co/87361Yly/ecm2027-chamber-batch)
-**Author:** 87361Yly  
-**Task:** robotics  
-**License:** `unspecified` ❓ license not confirmed  
-**Published:** 2026-12-29  
-**Languages:** zh  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `robotics`, `simulation`, `classical-control`, `zh`  
-
-**Why relevant:** Matched for **Optimisation & Reasoning** via tag match: simulation.
-
----
-
-
-
-### [joyimut18/llama32-3b-legal-id-sft](https://huggingface.co/joyimut18/llama32-3b-legal-id-sft)
-**Author:** joyimut18  
-**Task:** text generation / language modelling  
-**License:** `unspecified` ❓ license not confirmed  
-**Size:** ~3B (from model name)  
-**Published:** 2026-12-29  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `llama`, `text-generation`, `text-generation-inference`, `unsloth`, `conversational`, `endpoints_compatible`  
-
-**Why relevant:** Matched for **Optimisation & Reasoning** via task match: text-generation.
+**Why relevant:** Matched for **Optimisation & Reasoning** via task match: tabular-regression.
 
 
 
@@ -649,4 +487,4 @@
 
 ---
 
-*Generated by [model-tracker](https://github.com/busebircan/model-tracker) · 2026-12-29 17:02 UTC*
+*Generated by [model-tracker](https://github.com/busebircan/model-tracker) · 2026-12-29 23:19 UTC*
