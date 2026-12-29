@@ -34431,6 +34431,101 @@
           ]
         }
       }
+    },
+    {
+      "run_at": "2026-12-29T17:02:26.192651+00:00",
+      "profiles": {
+        "agent_and_tool": {
+          "model_count": 85,
+          "top_tags": [
+            "region:us",
+            "text-generation",
+            "endpoints_compatible",
+            "conversational",
+            "transformers",
+            "gguf",
+            "safetensors",
+            "en",
+            "llama.cpp",
+            "quantized"
+          ]
+        },
+        "vision_and_edge": {
+          "model_count": 85,
+          "top_tags": [
+            "region:us",
+            "gguf",
+            "conversational",
+            "en",
+            "endpoints_compatible",
+            "text-generation",
+            "onnx",
+            "transformers",
+            "llama.cpp",
+            "safetensors"
+          ]
+        },
+        "ie_supply_chain": {
+          "model_count": 43,
+          "top_tags": [
+            "region:us",
+            "text-generation",
+            "safetensors",
+            "transformers",
+            "conversational",
+            "en",
+            "endpoints_compatible",
+            "gguf",
+            "llama.cpp",
+            "quantized"
+          ]
+        },
+        "rag_general": {
+          "model_count": 10,
+          "top_tags": [
+            "region:us",
+            "transformers",
+            "feature-extraction",
+            "endpoints_compatible",
+            "pytorch",
+            "bert",
+            "safetensors",
+            "text-classification",
+            "decision-model",
+            "think-then-head"
+          ]
+        },
+        "personal_research": {
+          "model_count": 51,
+          "top_tags": [
+            "region:us",
+            "text-generation",
+            "safetensors",
+            "transformers",
+            "conversational",
+            "en",
+            "endpoints_compatible",
+            "gguf",
+            "llama.cpp",
+            "quantized"
+          ]
+        },
+        "safety_security": {
+          "model_count": 56,
+          "top_tags": [
+            "region:us",
+            "endpoints_compatible",
+            "transformers",
+            "conversational",
+            "gguf",
+            "safetensors",
+            "text-generation",
+            "en",
+            "llama.cpp",
+            "image-text-to-text"
+          ]
+        }
+      }
     }
   ]
 }
