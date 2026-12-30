@@ -1,32 +1,18 @@
 # Model Tracker Digest — Retrieval & Embeddings
 
 **Date:** 2026-12-30  
-**Run timestamp:** 2026-12-30 13:56 UTC  
+**Run timestamp:** 2026-12-30 21:08 UTC  
 **Profile:** Retrieval & Embeddings  
 **Description:** Embeddings, rerankers, long-context, chunking-friendly models for RAG pipelines  
 **License filter:** All licenses (no restriction)  
-**New models found:** 12
+**New models found:** 9
 
 ---
 
 
 
-### [lalith6714/promptvex-distilroberta-v1](https://huggingface.co/lalith6714/promptvex-distilroberta-v1)
-**Author:** lalith6714  
-**Task:** text classification  
-**License:** `unspecified` ❓ license not confirmed  
-**Published:** 2026-12-30  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `roberta`, `text-classification`, `text-embeddings-inference`, `endpoints_compatible`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embeddings, embedding.
-
----
-
-
-
-### [meixiu/MyAwesomeModel-TestRepo](https://huggingface.co/meixiu/MyAwesomeModel-TestRepo)
-**Author:** meixiu  
+### [ToolathlonBot/MyAwesomeModel-TestRepo](https://huggingface.co/ToolathlonBot/MyAwesomeModel-TestRepo)
+**Author:** ToolathlonBot  
 **Task:** feature extraction / embedding generation  
 **License:** `mit` ✅ commercial use allowed  
 **Published:** 2026-12-30  
@@ -39,146 +25,117 @@
 
 
 
-### [toolathlon-eval-09/MyAwesomeModel-TestRepo](https://huggingface.co/toolathlon-eval-09/MyAwesomeModel-TestRepo)
-**Author:** toolathlon-eval-09  
-**Task:** feature extraction / embedding generation  
+### [matrixportalx/mage-flow-turbo-npu](https://huggingface.co/matrixportalx/mage-flow-turbo-npu)
+**Author:** matrixportalx  
+**Task:** general  
 **License:** `mit` ✅ commercial use allowed  
 **Published:** 2026-12-30  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
+**Tags:** `gguf`, `stable-diffusion.cpp`, `snapdragon`  
 
-**Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
+**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: rag. Capabilities: available in quantized/offline-friendly formats.
 
 ---
 
 
 
-### [thriftservers48/MyAwesomeModel-TestRepo](https://huggingface.co/thriftservers48/MyAwesomeModel-TestRepo)
-**Author:** thriftservers48  
+### [Xylolabs/WeMM-Embedding-Omni-35B-A3B-MLX-8bit](https://huggingface.co/Xylolabs/WeMM-Embedding-Omni-35B-A3B-MLX-8bit)
+**Author:** Xylolabs  
 **Task:** feature extraction / embedding generation  
-**License:** `mit` ✅ commercial use allowed  
-**Published:** 2026-12-30  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
-
----
-
-
-
-### [hypneum-lab/kiki-flow-scale50k-encoders](https://huggingface.co/hypneum-lab/kiki-flow-scale50k-encoders)
-**Author:** hypneum-lab  
-**Task:** feature extraction / embedding generation  
-**License:** `unspecified` ❓ license not confirmed  
-**Published:** 2026-12-30  
-**Languages:** fr, en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `numpy`, `feature-extraction`, `character-ngrams`, `reproducibility`, `fr`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
-
----
-
-
-
-### [hypneum-lab/micro-kiki-router-v4-minilm](https://huggingface.co/hypneum-lab/micro-kiki-router-v4-minilm)
-**Author:** hypneum-lab  
-**Task:** text classification  
 **License:** `apache-2.0` ✅ commercial use allowed  
+**Size:** ~3B (from model name)  
 **Published:** 2026-12-30  
-**Languages:** fr, en  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `routing`, `sentence-transformers`, `text-classification`, `fr`  
+**Tags:** `mlx`, `qwen3_5_moe`, `embedding`, `mrl`, `quantized`, `feature-extraction`  
 
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: sentence-transformers.
+**Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction, tag match: embedding. Capabilities: available in quantized/offline-friendly formats; produces dense embeddings for semantic search.
 
 ---
 
 
 
-### [EfeAyd/DocumentParser-Base-v1](https://huggingface.co/EfeAyd/DocumentParser-Base-v1)
-**Author:** EfeAyd  
-**Task:** feature extraction / embedding generation  
-**License:** `unspecified` ❓ license not confirmed  
-**Published:** 2026-12-30  
-**Languages:** tr, en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `document_parser`, `feature-extraction`, `document-understanding`, `spreadsheets`, `graph-neural-networks`, `custom_code`, `architecture-only`, `tr`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
-
----
-
-
-
-### [ggufvault/MiniCPM5-15B-A2.5B-SFT-i1-GGUF](https://huggingface.co/ggufvault/MiniCPM5-15B-A2.5B-SFT-i1-GGUF)
-**Author:** ggufvault  
+### [nandakishorm/srishti-qwen3.5-4b](https://huggingface.co/nandakishorm/srishti-qwen3.5-4b)
+**Author:** nandakishorm  
 **Task:** text generation / language modelling  
 **License:** `apache-2.0` ✅ commercial use allowed  
 **Published:** 2026-12-30  
-**Languages:** en, zh  
+**Languages:** en, multilingual  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `quantized`, `llama.cpp`, `ollama`, `lmstudio`, `text-generation`, `imatrix`, `iq4_nl`  
+**Tags:** `srishti`, `quantization`, `cpu`, `simd`, `continuous-learning`, `speculative-decoding`, `multi-token-prediction`, `qwen3.5`  
 
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: long-context. Capabilities: available in quantized/offline-friendly formats.
+**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: long-context.
 
 ---
 
 
 
-### [cylumi/SARAGEL_ANTHRO_AI](https://huggingface.co/cylumi/SARAGEL_ANTHRO_AI)
-**Author:** cylumi  
+### [mradermacher/MostasharQ-Gemma3-4B-Egyptian-Law-GGUF](https://huggingface.co/mradermacher/MostasharQ-Gemma3-4B-Egyptian-Law-GGUF)
+**Author:** mradermacher  
 **Task:** general  
-**License:** `unspecified` ❓ license not confirmed  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-12-30  
+**Languages:** ar, arz  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `gguf`, `egyptian-law`, `arabic`, `egyptian-arabic`, `legal`, `legal-ai`, `gemma-3`, `unsloth`  
+
+**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: rag. Capabilities: available in quantized/offline-friendly formats; designed for RAG / retrieval use cases.
+
+---
+
+
+
+### [lhz7891444/MyAwesomeModel-TestRepo](https://huggingface.co/lhz7891444/MyAwesomeModel-TestRepo)
+**Author:** lhz7891444  
+**Task:** feature extraction / embedding generation  
+**License:** `mit` ✅ commercial use allowed  
 **Published:** 2026-12-30  
 **Popularity:** 0 downloads · 0 likes  
+**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
 
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: rag (name).
+**Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
 
 ---
 
 
 
-### [salahbadd/yemai-llm-rag](https://huggingface.co/salahbadd/yemai-llm-rag)
-**Author:** salahbadd  
-**Task:** text generation / language modelling  
-**License:** `unspecified` ❓ license not confirmed  
+### [Yiming-M/PAVE](https://huggingface.co/Yiming-M/PAVE)
+**Author:** Yiming-M  
+**Task:** feature extraction / embedding generation  
+**License:** `other` ❓ license not confirmed  
 **Published:** 2026-12-30  
-**Languages:** ar, arq, fr  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `peft`, `lora`, `rag`, `retrieval-augmented-generation`, `algerian-arabic`, `darija`, `maternal-health`, `child-health`  
+**Tags:** `medical-imaging`, `self-supervised-learning`, `feature-extraction`  
 
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: retrieval, rag. Capabilities: designed for RAG / retrieval use cases.
+**Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
 
 ---
 
 
 
-### [VaidikML0508/contextual-choice-v12](https://huggingface.co/VaidikML0508/contextual-choice-v12)
-**Author:** VaidikML0508  
-**Task:** general  
-**License:** `unspecified` ❓ license not confirmed  
+### [LyricBobby/MyAwesomeModel-TestRepo](https://huggingface.co/LyricBobby/MyAwesomeModel-TestRepo)
+**Author:** LyricBobby  
+**Task:** feature extraction / embedding generation  
+**License:** `mit` ✅ commercial use allowed  
+**Published:** 2026-12-30  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
+
+**Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
+
+---
+
+
+
+### [bandr-ai/rageprompter](https://huggingface.co/bandr-ai/rageprompter)
+**Author:** bandr-ai  
+**Task:** text to speech  
+**License:** `apache-2.0` ✅ commercial use allowed  
 **Published:** 2026-12-30  
 **Languages:** en  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `personalization`, `reranking`, `cross-validation`  
+**Tags:** `voxcpm2`, `rageprompter`, `text-to-speech`  
 
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: reranker, reranking. Capabilities: cross-encoder reranker for improved retrieval quality.
-
----
-
-
-
-### [shak3008/PilotGate-NLI](https://huggingface.co/shak3008/PilotGate-NLI)
-**Author:** shak3008  
-**Task:** text classification  
-**License:** `unspecified` ❓ license not confirmed  
-**Published:** 2026-12-30  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `modernbert`, `text-classification`, `text-embeddings-inference`, `endpoints_compatible`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embeddings, embedding.
+**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: rag.
 
 
 
@@ -186,4 +143,4 @@
 
 ---
 
-*Generated by [model-tracker](https://github.com/busebircan/model-tracker) · 2026-12-30 13:56 UTC*
+*Generated by [model-tracker](https://github.com/busebircan/model-tracker) · 2026-12-30 21:08 UTC*
