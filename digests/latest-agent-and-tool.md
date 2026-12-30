@@ -1,254 +1,167 @@
 # Model Tracker Digest — Agent & Tool Use
 
 **Date:** 2026-12-30  
-**Run timestamp:** 2026-12-30 05:48 UTC  
+**Run timestamp:** 2026-12-30 13:56 UTC  
 **Profile:** Agent & Tool Use  
 **Description:** Models suitable for automated agent use — tool-use, code generation, vision, fast inference, embeddings  
 **License filter:** Commercial use only ✅  
-**New models found:** 97
+**New models found:** 77
 
 ---
 
 
 
-### [arzaan789/minicpm5-2b-instruct-data-analyst-merge](https://huggingface.co/arzaan789/minicpm5-2b-instruct-data-analyst-merge)
-**Author:** arzaan789  
+### [Ninnix96/NemoChonk-Nano-95B-A7B-Preview-MTP-GGUF](https://huggingface.co/Ninnix96/NemoChonk-Nano-95B-A7B-Preview-MTP-GGUF)
+**Author:** Ninnix96  
 **Task:** general  
-**License:** `unspecified` ❓ license not confirmed  
-**Published:** 2026-12-30  
-**Popularity:** 0 downloads · 0 likes  
-
-**Why relevant:** Matched for **Agent & Tool Use** via license unknown (may not be commercial), tag match: instruct (name).
-
----
-
-
-
-### [TareHimself/comic-ocr](https://huggingface.co/TareHimself/comic-ocr)
-**Author:** TareHimself  
-**Task:** image captioning / vision-language understanding  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-12-30  
-**Languages:** ja, en, es, ko, zh  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `vision-encoder-decoder`, `image-text-to-text`, `comics`, `manga`, `manhwa`, `manhua`, `ocr`, `image-to-text`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via commercial license, task match: image-to-text, tag match: code, vision.
-
----
-
-
-
-### [jungwook2358/HexaShell-Qwen3.5-4B-Opus1717-G2-Code-Epoch1](https://huggingface.co/jungwook2358/HexaShell-Qwen3.5-4B-Opus1717-G2-Code-Epoch1)
-**Author:** jungwook2358  
-**Task:** robotics  
-**License:** `unspecified` ❓ license not confirmed  
-**Published:** 2026-12-30  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `qwen3_5`, `image-text-to-text`, `robotics`, `visual-grounding`, `endpoints_compatible`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via license unknown (may not be commercial), tag match: code (name).
-
----
-
-
-
-### [flintglass/PrismC-9B-GGUF](https://huggingface.co/flintglass/PrismC-9B-GGUF)
-**Author:** flintglass  
-**Task:** general  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-12-30  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `c`, `c17`, `gcc`, `ubsan`, `compiler-verified`, `systems-programming`, `llama.cpp`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via commercial license, tag match: gguf, quantized. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [rubenfb23/bretema-v23-minigolfo-s101](https://huggingface.co/rubenfb23/bretema-v23-minigolfo-s101)
-**Author:** rubenfb23  
-**Task:** general  
-**License:** `unspecified` ❓ license not confirmed  
-**Published:** 2026-12-30  
-**Languages:** es, ca, gl, eu  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `minigolfo`, `custom_code`, `es`, `ca`, `gl`, `eu`, `dataset:rubenfb23/parametro-golfo-train`, `endpoints_compatible`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via license unknown (may not be commercial), tag match: code.
-
----
-
-
-
-### [Kolerr-Lab/Blazle-Guard-Lite-Prompt-Injection](https://huggingface.co/Kolerr-Lab/Blazle-Guard-Lite-Prompt-Injection)
-**Author:** Kolerr-Lab  
-**Task:** text classification  
 **License:** `other` ❓ license not confirmed  
-**Published:** 2026-12-30  
-**Languages:** en, multilingual  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `onnx`, `prompt-injection`, `jailbreak`, `ai-agent-security`, `mcp`, `llm-security`, `text-classification`, `multilingual`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via license unknown (may not be commercial), tag match: agent. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [flintglass/PrismNumPy-9B-GGUF](https://huggingface.co/flintglass/PrismNumPy-9B-GGUF)
-**Author:** flintglass  
-**Task:** general  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-12-30  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `numpy`, `scipy`, `scientific-computing`, `python`, `execution-verified`, `llama.cpp`, `ollama`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via commercial license, tag match: gguf, quantized. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [thetrung/Ember-35B-A3B](https://huggingface.co/thetrung/Ember-35B-A3B)
-**Author:** thetrung  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Size:** ~3B (from model name)  
-**Published:** 2026-12-30  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `qwen4`, `moe`, `text-generation`, `endpoints_compatible`, `imatrix`, `conversational`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via commercial license, task match: text-generation, tag match: gguf. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [mradermacher/Qwen3.8-27B-SCA-heresy-GGUF](https://huggingface.co/mradermacher/Qwen3.8-27B-SCA-heresy-GGUF)
-**Author:** mradermacher  
-**Task:** general  
-**License:** `unspecified` ❓ license not confirmed  
 **Size:** ~7B (from model name)  
 **Published:** 2026-12-30  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `endpoints_compatible`, `conversational`  
+**Tags:** `gguf`, `speculative-decoding`, `mtp`, `nemochonk`, `quarkstar`, `endpoints_compatible`  
 
-**Why relevant:** Matched for **Agent & Tool Use** via license unknown (may not be commercial), tag match: gguf. Capabilities: available in quantized/offline-friendly formats.
+**Why relevant:** Matched for **Agent & Tool Use** via license unknown (may not be commercial), tag match: coding, gguf, quantized. Capabilities: available in quantized/offline-friendly formats.
 
 ---
 
 
 
-### [jungwook2358/HexaShell-Qwen3.5-4B-Opus1717-G1-Code-Epoch1](https://huggingface.co/jungwook2358/HexaShell-Qwen3.5-4B-Opus1717-G1-Code-Epoch1)
-**Author:** jungwook2358  
-**Task:** robotics  
+### [fumetodev/fumetotranslate-manga-japanese-to-indonesian](https://huggingface.co/fumetodev/fumetotranslate-manga-japanese-to-indonesian)
+**Author:** fumetodev  
+**Task:** translation  
+**License:** `unspecified` ❓ license not confirmed  
+**Published:** 2026-12-30  
+**Languages:** ja, id  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `onnx`, `manga`, `encoder-decoder`, `translation`, `indonesian`, `ja`, `id`  
+
+**Why relevant:** Matched for **Agent & Tool Use** via license unknown (may not be commercial), tag match: code, quantized. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [lalith6714/promptvex-distilroberta-v1](https://huggingface.co/lalith6714/promptvex-distilroberta-v1)
+**Author:** lalith6714  
+**Task:** text classification  
 **License:** `unspecified` ❓ license not confirmed  
 **Published:** 2026-12-30  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `qwen3_5`, `image-text-to-text`, `robotics`, `visual-grounding`, `endpoints_compatible`  
+**Tags:** `roberta`, `text-classification`, `text-embeddings-inference`, `endpoints_compatible`  
 
-**Why relevant:** Matched for **Agent & Tool Use** via license unknown (may not be commercial), tag match: code (name).
+**Why relevant:** Matched for **Agent & Tool Use** via license unknown (may not be commercial), tag match: embeddings, embedding.
 
 ---
 
 
 
-### [cosmichackerx/qwen3-4b-cybersec-defender](https://huggingface.co/cosmichackerx/qwen3-4b-cybersec-defender)
-**Author:** cosmichackerx  
-**Task:** text generation / language modelling  
+### [meixiu/MyAwesomeModel-TestRepo](https://huggingface.co/meixiu/MyAwesomeModel-TestRepo)
+**Author:** meixiu  
+**Task:** feature extraction / embedding generation  
+**License:** `mit` ✅ commercial use allowed  
+**Published:** 2026-12-30  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
+
+**Why relevant:** Matched for **Agent & Tool Use** via commercial license, task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
+
+---
+
+
+
+### [GuoweiRong/Llama-3.1-8B-Instruct-BNRM-Policy-LoRA](https://huggingface.co/GuoweiRong/Llama-3.1-8B-Instruct-BNRM-Policy-LoRA)
+**Author:** GuoweiRong  
+**Task:** general  
+**License:** `llama3.1` ✅ commercial use allowed  
+**Size:** ~8B (from model name)  
+**Published:** 2026-12-30  
+**Popularity:** 0 downloads · 0 likes  
+
+**Why relevant:** Matched for **Agent & Tool Use** via commercial license, tag match: instruct (name).
+
+---
+
+
+
+### [IteraCompute/Sico-GUI-9B-MXFP4](https://huggingface.co/IteraCompute/Sico-GUI-9B-MXFP4)
+**Author:** IteraCompute  
+**Task:** image text to text  
+**License:** `mit` ✅ commercial use allowed  
+**Published:** 2026-12-30  
+**Languages:** en, zh  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `qwen3_5`, `image-text-to-text`, `IteraCompute`, `sico-gui`, `gui-agent`, `computer-use`, `qwen3.5`, `mxfp4`  
+
+**Why relevant:** Matched for **Agent & Tool Use** via commercial license, tag match: quantized, agent.
+
+---
+
+
+
+### [deetersa1234/val1237-public](https://huggingface.co/deetersa1234/val1237-public)
+**Author:** deetersa1234  
+**Task:** general  
+**License:** `mit` ✅ commercial use allowed  
+**Published:** 2026-12-30  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `gguf`, `llama`, `custom_code`, `endpoints_compatible`, `bitsandbytes`, `conversational`  
+
+**Why relevant:** Matched for **Agent & Tool Use** via commercial license, tag match: code, gguf. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [Pekatarina/KiwifoldTTS-Nano-v2](https://huggingface.co/Pekatarina/KiwifoldTTS-Nano-v2)
+**Author:** Pekatarina  
+**Task:** text to speech  
 **License:** `apache-2.0` ✅ commercial use allowed  
 **Published:** 2026-12-30  
 **Languages:** en  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `cybersecurity`, `cybersec`, `appsec`, `defensive-security`, `blue-team`, `soc`, `owasp`, `cwe`  
+**Tags:** `kiwifold_nano_v2`, `text-to-speech`, `tts`, `non-autoregressive`, `zero-attention`, `gated-deltanet`, `nsf-istft`, `quantized`  
 
-**Why relevant:** Matched for **Agent & Tool Use** via commercial license, task match: text-generation, tag match: code, coding, gguf, instruct. Capabilities: available in quantized/offline-friendly formats.
+**Why relevant:** Matched for **Agent & Tool Use** via commercial license, tag match: quantized. Capabilities: available in quantized/offline-friendly formats.
 
 ---
 
 
 
-### [LlewellynAlaina/MyAwesomeModel-TestRepo](https://huggingface.co/LlewellynAlaina/MyAwesomeModel-TestRepo)
-**Author:** LlewellynAlaina  
-**Task:** feature extraction / embedding generation  
+### [changedusername12312312/val1237-gated-manual](https://huggingface.co/changedusername12312312/val1237-gated-manual)
+**Author:** changedusername12312312  
+**Task:** general  
 **License:** `mit` ✅ commercial use allowed  
 **Published:** 2026-12-30  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
+**Tags:** `gguf`, `llama`, `custom_code`, `endpoints_compatible`, `bitsandbytes`, `conversational`  
 
-**Why relevant:** Matched for **Agent & Tool Use** via commercial license, task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
+**Why relevant:** Matched for **Agent & Tool Use** via commercial license, tag match: code, gguf. Capabilities: available in quantized/offline-friendly formats.
 
 ---
 
 
 
-### [mradermacher/Idiomizer-Qwen3-4B-GGUF](https://huggingface.co/mradermacher/Idiomizer-Qwen3-4B-GGUF)
-**Author:** mradermacher  
+### [deetersa1234/val1237-gated-auto](https://huggingface.co/deetersa1234/val1237-gated-auto)
+**Author:** deetersa1234  
 **Task:** general  
-**License:** `unspecified` ❓ license not confirmed  
-**Published:** 2026-12-30  
-**Popularity:** 0 downloads · 0 likes  
-
-**Why relevant:** Matched for **Agent & Tool Use** via license unknown (may not be commercial), tag match: gguf (name).
-
----
-
-
-
-### [mradermacher/SixanAI-Fast-1.1-i1-GGUF](https://huggingface.co/mradermacher/SixanAI-Fast-1.1-i1-GGUF)
-**Author:** mradermacher  
-**Task:** general  
-**License:** `unspecified` ❓ license not confirmed  
-**Published:** 2026-12-30  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via license unknown (may not be commercial), tag match: gguf. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [VixoStudio/WinLLM-Muse-3B-1.0-GGUF](https://huggingface.co/VixoStudio/WinLLM-Muse-3B-1.0-GGUF)
-**Author:** VixoStudio  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Size:** ~3B (from model name)  
-**Published:** 2026-12-30  
-**Languages:** ru, en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `winllm`, `llama.cpp`, `play`, `text-generation`, `ru`, `endpoints_compatible`, `conversational`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via commercial license, task match: text-generation, tag match: gguf, quantized, instruct. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [ToolAthlon001/MyAwesomeModel-TestRepo](https://huggingface.co/ToolAthlon001/MyAwesomeModel-TestRepo)
-**Author:** ToolAthlon001  
-**Task:** feature extraction / embedding generation  
 **License:** `mit` ✅ commercial use allowed  
 **Published:** 2026-12-30  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
+**Tags:** `gguf`, `llama`, `custom_code`, `endpoints_compatible`, `bitsandbytes`, `conversational`  
 
-**Why relevant:** Matched for **Agent & Tool Use** via commercial license, task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
+**Why relevant:** Matched for **Agent & Tool Use** via commercial license, tag match: code, gguf. Capabilities: available in quantized/offline-friendly formats.
 
 ---
 
 
 
-### [AnChill/Tintser-TransB-1.2](https://huggingface.co/AnChill/Tintser-TransB-1.2)
-**Author:** AnChill  
-**Task:** translation  
-**License:** `apache-2.0` ✅ commercial use allowed  
+### [deetersa1234/ge1230-model-f0256c](https://huggingface.co/deetersa1234/ge1230-model-f0256c)
+**Author:** deetersa1234  
+**Task:** general  
+**License:** `mit` ✅ commercial use allowed  
 **Published:** 2026-12-30  
-**Languages:** vi, en  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `translation`, `encoder-decoder`, `tintser`, `vi`  
+**Tags:** `bert`, `custom_code`, `eval-results`, `bitsandbytes`  
 
 **Why relevant:** Matched for **Agent & Tool Use** via commercial license, tag match: code.
 
@@ -256,786 +169,27 @@
 
 
 
-### [RandallAerin/MyAwesomeModel-TestRepo](https://huggingface.co/RandallAerin/MyAwesomeModel-TestRepo)
-**Author:** RandallAerin  
-**Task:** feature extraction / embedding generation  
-**License:** `mit` ✅ commercial use allowed  
-**Published:** 2026-12-30  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via commercial license, task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
-
----
-
-
-
-### [OmNavale/fraud-detector](https://huggingface.co/OmNavale/fraud-detector)
-**Author:** OmNavale  
+### [hkimia/azr-coder3b-s2-state](https://huggingface.co/hkimia/azr-coder3b-s2-state)
+**Author:** hkimia  
 **Task:** general  
 **License:** `unspecified` ❓ license not confirmed  
-**Published:** 2026-12-30  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `generated_from_trainer`, `trl`, `sft`, `endpoints_compatible`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via license unknown (may not be commercial), tag match: instruct.
-
----
-
-
-
-### [mradermacher/SixanAI-Fast-1.1-GGUF](https://huggingface.co/mradermacher/SixanAI-Fast-1.1-GGUF)
-**Author:** mradermacher  
-**Task:** general  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-12-30  
-**Languages:** multilingual  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `text-generation-inference`, `unsloth`, `trl`, `SixanAI`, `gemma4`, `multilingual`, `endpoints_compatible`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via commercial license, tag match: gguf, quantized. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [mavis-ai/Inkling2-Small-Q2.5T](https://huggingface.co/mavis-ai/Inkling2-Small-Q2.5T)
-**Author:** mavis-ai  
-**Task:** image text to text  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-12-30  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `trellis`, `inkling2`, `inkling-2`, `moe`, `quantized`, `q2.5t`, `apple-silicon`, `speculative-decoding`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via commercial license, tag match: coding, quantized. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [Fenixfire221b/Muse-Glimmer-1.5-30B-Uncensored-Abliterated](https://huggingface.co/Fenixfire221b/Muse-Glimmer-1.5-30B-Uncensored-Abliterated)
-**Author:** Fenixfire221b  
-**Task:** image text to text  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Size:** ~1B (from model name)  
-**Published:** 2026-12-30  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `uncensored`, `abliterated`, `llama.cpp`, `muse`, `muse-glimmer`, `meta`, `image-text-to-text`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via commercial license, tag match: gguf, quantized. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [FrameHold/filler-3class-v4-wavlm-onnx](https://huggingface.co/FrameHold/filler-3class-v4-wavlm-onnx)
-**Author:** FrameHold  
-**Task:** audio classification  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-12-30  
-**Languages:** en  
-**Popularity:** 0 downloads · 1 likes  
-**Tags:** `onnx`, `wavlm-filler-detector`, `onnxruntime`, `speech`, `disfluency`, `filler-words`, `wavlm`, `frame-classification`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via commercial license, tag match: quantized. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [Hithere07/vani-tinyasr-en-hi-te-roman](https://huggingface.co/Hithere07/vani-tinyasr-en-hi-te-roman)
-**Author:** Hithere07  
-**Task:** automatic speech recognition  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-12-30  
-**Languages:** en, hi, te  
-**Popularity:** 0 downloads · 1 likes  
-**Tags:** `tinyasr`, `zipformer`, `tdt`, `asr`, `speech-recognition`, `hinglish`, `tenglish`, `code-switching`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via commercial license, tag match: code, quantized. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [BehlulBulca/qwen3.5-2b-turkish-finance-gguf](https://huggingface.co/BehlulBulca/qwen3.5-2b-turkish-finance-gguf)
-**Author:** BehlulBulca  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-12-30  
-**Languages:** tr  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `q4_k_m`, `ollama`, `llama-cpp`, `qwen3.5`, `unsloth`, `qlora`, `sft`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via commercial license, task match: text-generation, tag match: gguf. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [mradermacher/Qwen3.5-4B-gpt4o-Uncensored-GGUF](https://huggingface.co/mradermacher/Qwen3.5-4B-gpt4o-Uncensored-GGUF)
-**Author:** mradermacher  
-**Task:** general  
-**License:** `unspecified` ❓ license not confirmed  
-**Published:** 2026-12-30  
-**Popularity:** 0 downloads · 0 likes  
-
-**Why relevant:** Matched for **Agent & Tool Use** via license unknown (may not be commercial), tag match: gguf (name).
-
----
-
-
-
-### [mradermacher/OAra-Instinct-2-4B-GGUF](https://huggingface.co/mradermacher/OAra-Instinct-2-4B-GGUF)
-**Author:** mradermacher  
-**Task:** general  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-12-30  
-**Languages:** en  
-**Popularity:** 0 downloads · 1 likes  
-**Tags:** `gguf`, `oara-instinct`, `oara-instinct-2`, `system-1`, `tool-calling`, `agent-routing`, `endpoints_compatible`, `conversational`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via commercial license, tag match: gguf, quantized, agent. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [gopi87/DeepSeek-V4.1-Flash-1214-UD-Q2_K_XL-RPC-Part37](https://huggingface.co/gopi87/DeepSeek-V4.1-Flash-1214-UD-Q2_K_XL-RPC-Part37)
-**Author:** gopi87  
-**Task:** image text to text  
-**License:** `mit` ✅ commercial use allowed  
-**Published:** 2026-12-30  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `deepseek`, `gguf`, `rpc`, `multi-gpu`, `maya-ds4`, `fast-multi-gpu-cpu-maya`, `unsloth`, `dspark`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via commercial license, tag match: gguf. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [Kaulaai/kaula-hilo-31m](https://huggingface.co/Kaulaai/kaula-hilo-31m)
-**Author:** Kaulaai  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-12-30  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `mlx`, `kaula_hilo_dynamic_lm`, `apple-silicon`, `adaptive-depth`, `recurrent-transformer`, `from-scratch`, `kaula`, `text-generation`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via commercial license, task match: text-generation.
-
----
-
-
-
-### [mradermacher/OAra-Instinct-2-0.8B-GGUF](https://huggingface.co/mradermacher/OAra-Instinct-2-0.8B-GGUF)
-**Author:** mradermacher  
-**Task:** general  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Size:** ~8B (from model name)  
-**Published:** 2026-12-30  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `oara-instinct`, `oara-instinct-2`, `system-1`, `tool-calling`, `agent-routing`, `endpoints_compatible`, `conversational`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via commercial license, tag match: gguf, quantized, agent. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [MrBubbaJ/Bubba-Memory](https://huggingface.co/MrBubbaJ/Bubba-Memory)
-**Author:** MrBubbaJ  
-**Task:** general  
-**License:** `unspecified` ❓ license not confirmed  
-**Published:** 2026-12-30  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `endpoints_compatible`, `feature-extraction`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via license unknown (may not be commercial), tag match: gguf. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [exaone-share/MyAwesomeModel-TestRepo](https://huggingface.co/exaone-share/MyAwesomeModel-TestRepo)
-**Author:** exaone-share  
-**Task:** feature extraction / embedding generation  
-**License:** `mit` ✅ commercial use allowed  
-**Published:** 2026-12-30  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via commercial license, task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
-
----
-
-
-
-### [mradermacher/OAra-Instinct-2-2B-GGUF](https://huggingface.co/mradermacher/OAra-Instinct-2-2B-GGUF)
-**Author:** mradermacher  
-**Task:** general  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-12-30  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `oara-instinct`, `oara-instinct-2`, `system-1`, `tool-calling`, `agent-routing`, `endpoints_compatible`, `conversational`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via commercial license, tag match: gguf, quantized, agent. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [rudrajadaun/JQTrim-0.6B](https://huggingface.co/rudrajadaun/JQTrim-0.6B)
-**Author:** rudrajadaun  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-12-30  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `qwen3`, `text-generation`, `jq`, `mcp`, `json`, `context-compression`, `agent-tools`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via commercial license, task match: text-generation, tag match: code, gguf, quantized, agent. Capabilities: strong code generation capability; available in quantized/offline-friendly formats.
-
----
-
-
-
-### [dcsyd/liz-slm_Ornith-1.5-9B-GGUF](https://huggingface.co/dcsyd/liz-slm_Ornith-1.5-9B-GGUF)
-**Author:** dcsyd  
-**Task:** general  
-**License:** `unspecified` ❓ license not confirmed  
-**Published:** 2026-12-30  
-**Popularity:** 0 downloads · 0 likes  
-
-**Why relevant:** Matched for **Agent & Tool Use** via license unknown (may not be commercial), tag match: gguf (name).
-
----
-
-
-
-### [mradermacher/DT-OCR-1.0-GGUF](https://huggingface.co/mradermacher/DT-OCR-1.0-GGUF)
-**Author:** mradermacher  
-**Task:** general  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-12-30  
-**Languages:** en, zh  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `ocr`, `document-parsing`, `table-recognition`, `formula-recognition`, `qwen3.5`, `zh`, `endpoints_compatible`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via commercial license, tag match: gguf, quantized. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [deetersa1234/sfconv-aaa811-1230](https://huggingface.co/deetersa1234/sfconv-aaa811-1230)
-**Author:** deetersa1234  
-**Task:** feature extraction / embedding generation  
-**License:** `unspecified` ❓ license not confirmed  
-**Published:** 2026-12-30  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via license unknown (may not be commercial), task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
-
----
-
-
-
-### [smokeyb2699/personaplex-franken-omni-11b-heretic](https://huggingface.co/smokeyb2699/personaplex-franken-omni-11b-heretic)
-**Author:** smokeyb2699  
-**Task:** feature extraction / embedding generation  
-**License:** `other` ❓ license not confirmed  
-**Size:** ~1B (from model name)  
-**Published:** 2026-12-30  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `personaplex_franken_omni`, `feature-extraction`, `personaplex`, `frankenmerge`, `moshi`, `qwen2_5_vl`, `multimodal`, `tool-calling`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via license unknown (may not be commercial), task match: feature-extraction, tag match: code, multimodal. Capabilities: multimodal / vision capability; produces dense embeddings for semantic search.
-
----
-
-
-
-### [arzaan789/minicpm5-2b-data-analyst](https://huggingface.co/arzaan789/minicpm5-2b-data-analyst)
-**Author:** arzaan789  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-12-30  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `llama`, `local-llm`, `apple-silicon`, `lora-fine-tune`, `text-generation`, `conversational`, `endpoints_compatible`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via commercial license, task match: text-generation, tag match: gguf, quantized. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [moonSea/qwen3-4b-rar-agentic-origin-science-lr5e-6](https://huggingface.co/moonSea/qwen3-4b-rar-agentic-origin-science-lr5e-6)
-**Author:** moonSea  
-**Task:** general  
-**License:** `unspecified` ❓ license not confirmed  
-**Published:** 2026-12-30  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `qwen3`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via license unknown (may not be commercial), tag match: agent (name).
-
----
-
-
-
-### [ToolathlonBot/MyAwesomeModel-TestRepo](https://huggingface.co/ToolathlonBot/MyAwesomeModel-TestRepo)
-**Author:** ToolathlonBot  
-**Task:** feature extraction / embedding generation  
-**License:** `mit` ✅ commercial use allowed  
-**Published:** 2026-12-30  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via commercial license, task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
-
----
-
-
-
-### [WinterCharm/nanobranch-mistral5](https://huggingface.co/WinterCharm/nanobranch-mistral5)
-**Author:** WinterCharm  
-**Task:** general  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-12-30  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `nanobranch`, `speculative-decoding`, `branch-prediction`, `lossless-decoding`, `zero-dram`, `mlx`, `llama-cpp`, `tensorfold`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via commercial license, tag match: coding.
-
----
-
-
-
-### [WinterCharm/nanobranch-deepseek-v4.1-flash-1214](https://huggingface.co/WinterCharm/nanobranch-deepseek-v4.1-flash-1214)
-**Author:** WinterCharm  
-**Task:** general  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-12-30  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `nanobranch`, `speculative-decoding`, `branch-prediction`, `lossless-decoding`, `zero-dram`, `mlx`, `llama-cpp`, `tensorfold`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via commercial license, tag match: coding.
-
----
-
-
-
-### [WinterCharm/nanobranch-glm53-flash](https://huggingface.co/WinterCharm/nanobranch-glm53-flash)
-**Author:** WinterCharm  
-**Task:** general  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-12-30  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `nanobranch`, `speculative-decoding`, `branch-prediction`, `lossless-decoding`, `zero-dram`, `mlx`, `llama-cpp`, `tensorfold`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via commercial license, tag match: coding.
-
----
-
-
-
-### [WinterCharm/nanobranch-qwen38-qwen4](https://huggingface.co/WinterCharm/nanobranch-qwen38-qwen4)
-**Author:** WinterCharm  
-**Task:** general  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-12-30  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `nanobranch`, `speculative-decoding`, `branch-prediction`, `lossless-decoding`, `zero-dram`, `mlx`, `llama-cpp`, `tensorfold`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via commercial license, tag match: coding.
-
----
-
-
-
-### [mradermacher/DimReader-4B-GGUF](https://huggingface.co/mradermacher/DimReader-4B-GGUF)
-**Author:** mradermacher  
-**Task:** reinforcement learning  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-12-30  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `vision-language-model`, `engineering-drawings`, `manufacturing`, `grpo`, `reinforcement-learning`, `qwen3-vl`, `cad`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via commercial license, tag match: vision, gguf, quantized. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [jadaspecialist/Ternary-Bonsai-2.5-27B-SwiftZero-v4-LoRA](https://huggingface.co/jadaspecialist/Ternary-Bonsai-2.5-27B-SwiftZero-v4-LoRA)
-**Author:** jadaspecialist  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Size:** ~7B (from model name)  
-**Published:** 2026-12-30  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `llama.cpp`, `gguf`, `ternary`, `2-bit`, `lora`, `peft`, `llama-cpp`, `bonsai`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via commercial license, task match: text-generation, tag match: gguf, agent. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [MrBubbaJ/Bubba-Drafters](https://huggingface.co/MrBubbaJ/Bubba-Drafters)
-**Author:** MrBubbaJ  
-**Task:** general  
-**License:** `unspecified` ❓ license not confirmed  
-**Published:** 2026-12-30  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `endpoints_compatible`, `imatrix`, `conversational`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via license unknown (may not be commercial), tag match: gguf. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [MrBubbaJ/Bubba-9B](https://huggingface.co/MrBubbaJ/Bubba-9B)
-**Author:** MrBubbaJ  
-**Task:** general  
-**License:** `unspecified` ❓ license not confirmed  
-**Published:** 2026-12-30  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `endpoints_compatible`, `imatrix`, `conversational`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via license unknown (may not be commercial), tag match: gguf. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [dionaditya/yulan-mini-loop-reasoning-lora](https://huggingface.co/dionaditya/yulan-mini-loop-reasoning-lora)
-**Author:** dionaditya  
-**Task:** general  
-**License:** `mit` ✅ commercial use allowed  
-**Published:** 2026-12-30  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `peft`, `looped-transformer`, `reasoning`, `yulan-mini`, `lora`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via commercial license, tag match: instruct.
-
----
-
-
-
-### [MrBubbaJ/Bubba-4B](https://huggingface.co/MrBubbaJ/Bubba-4B)
-**Author:** MrBubbaJ  
-**Task:** general  
-**License:** `unspecified` ❓ license not confirmed  
-**Published:** 2026-12-30  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `endpoints_compatible`, `conversational`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via license unknown (may not be commercial), tag match: gguf. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [xolang/qwen3.8-27b-q4-q3-16gb](https://huggingface.co/xolang/qwen3.8-27b-q4-q3-16gb)
-**Author:** xolang  
-**Task:** general  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Size:** ~7B (from model name)  
-**Published:** 2026-12-30  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `mlx`, `qwen3_5`, `xollm`, `xo`, `qwen3.8`, `qwen3.5`, `3bit`, `4bit`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via commercial license, tag match: quantized.
-
----
-
-
-
-### [astrla/uls-swarm-lora-gguf](https://huggingface.co/astrla/uls-swarm-lora-gguf)
-**Author:** astrla  
-**Task:** general  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-12-30  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `lora`, `llama.cpp`, `scientific-ai`, `swarm`, `qwen2.5`, `lfm2.5`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via commercial license, tag match: gguf, instruct. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [lyber-ai/Ling-3.3-Flash-Cyber-NVFP4](https://huggingface.co/lyber-ai/Ling-3.3-Flash-Cyber-NVFP4)
-**Author:** lyber-ai  
-**Task:** image text to text  
-**License:** `other` ❓ license not confirmed  
-**Published:** 2026-12-30  
-**Languages:** en, zh  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `sglang`, `bailing_moe_v3_vl`, `ling`, `ling-3.3-flash`, `ling-cyber`, `bailing-moe-v3`, `cybersecurity`, `webexploitbench`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via license unknown (may not be commercial), tag match: code, coding, vision, multimodal, agent. Capabilities: multimodal / vision capability.
-
----
-
-
-
-### [jadaspecialist/Ternary-Bonsai-2.5-27B-SwiftZero-v4-LoRA-GGUF](https://huggingface.co/jadaspecialist/Ternary-Bonsai-2.5-27B-SwiftZero-v4-LoRA-GGUF)
-**Author:** jadaspecialist  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Size:** ~7B (from model name)  
-**Published:** 2026-12-30  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `llama.cpp`, `gguf`, `ternary`, `2-bit`, `lora`, `peft`, `llama-cpp`, `bonsai`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via commercial license, task match: text-generation, tag match: gguf, agent. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [mradermacher/sarashina2.2-3b-instruct-v0.1-abliterated-GGUF](https://huggingface.co/mradermacher/sarashina2.2-3b-instruct-v0.1-abliterated-GGUF)
-**Author:** mradermacher  
-**Task:** general  
-**License:** `mit` ✅ commercial use allowed  
-**Size:** ~3B (from model name)  
-**Published:** 2026-12-30  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `abliterated`, `uncensored`, `research`, `refusal-direction`, `not-for-all-audiences`, `endpoints_compatible`, `conversational`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via commercial license, tag match: gguf, quantized, instruct. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [tokens/mcpshield-guard-v2](https://huggingface.co/tokens/mcpshield-guard-v2)
-**Author:** tokens  
-**Task:** general  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-12-30  
-**Languages:** en, fr, de, es, it  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `onnx`, `prompt-injection`, `mcp-security`, `tool-poisoning`, `guardrail`, `calibration`, `conformal-prediction`, `fr`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via commercial license, tag match: embedding, quantized. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [arklight-cc/nimbi-voice-mix4](https://huggingface.co/arklight-cc/nimbi-voice-mix4)
-**Author:** arklight-cc  
-**Task:** text to speech  
-**License:** `other` ❓ license not confirmed  
-**Published:** 2026-12-30  
-**Languages:** ja  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `text-to-speech`, `ja`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via license unknown (may not be commercial), tag match: gguf. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [rishit2802/rajbhasha-llama-3.2-hindi-v1](https://huggingface.co/rishit2802/rajbhasha-llama-3.2-hindi-v1)
-**Author:** rishit2802  
-**Task:** general  
-**License:** `unspecified` ❓ license not confirmed  
-**Published:** 2026-12-30  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `generated_from_trainer`, `sft`, `trl`, `endpoints_compatible`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via license unknown (may not be commercial), tag match: instruct.
-
----
-
-
-
-### [toolathlon-eval-07/MyAwesomeModel-TestRepo](https://huggingface.co/toolathlon-eval-07/MyAwesomeModel-TestRepo)
-**Author:** toolathlon-eval-07  
-**Task:** feature extraction / embedding generation  
-**License:** `mit` ✅ commercial use allowed  
-**Published:** 2026-12-30  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via commercial license, task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
-
----
-
-
-
-### [selfembargo/qwen2.5-3b-rag-integrity-monitor-lora](https://huggingface.co/selfembargo/qwen2.5-3b-rag-integrity-monitor-lora)
-**Author:** selfembargo  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Size:** ~3B (from model name)  
-**Published:** 2026-12-30  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `peft`, `lora`, `rag`, `rag-poisoning`, `disinformation`, `fact-checking`, `contradiction-detection`, `trust-and-safety`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via commercial license, task match: text-generation, tag match: instruct. Capabilities: designed for RAG / retrieval use cases.
-
----
-
-
-
-### [fichescarhops6b/MyAwesomeModel-TestRepo](https://huggingface.co/fichescarhops6b/MyAwesomeModel-TestRepo)
-**Author:** fichescarhops6b  
-**Task:** feature extraction / embedding generation  
-**License:** `mit` ✅ commercial use allowed  
-**Published:** 2026-12-30  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via commercial license, task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
-
----
-
-
-
-### [mradermacher/Relic-Y2K-20B-Chat-heretic-i1-GGUF](https://huggingface.co/mradermacher/Relic-Y2K-20B-Chat-heretic-i1-GGUF)
-**Author:** mradermacher  
-**Task:** general  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-12-30  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `relic`, `point-in-time`, `historical`, `y2k`, `forecasting`, `chat`, `heretic`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via commercial license, tag match: gguf, quantized. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [0xCcmndhd/DeepSeek-V4.1-Flash-1214-PLI-V8-Unbound](https://huggingface.co/0xCcmndhd/DeepSeek-V4.1-Flash-1214-PLI-V8-Unbound)
-**Author:** 0xCcmndhd  
-**Task:** text generation / language modelling  
-**License:** `other` ❓ license not confirmed  
-**Published:** 2026-12-30  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `deepseek_v41`, `mixture-of-experts`, `quantized`, `mxfp4`, `exl3`, `unbound`, `uncensored`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via license unknown (may not be commercial), task match: text-generation, tag match: coding, gguf, quantized. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [Flo976/malagasy-kenlm-4gram-v3](https://huggingface.co/Flo976/malagasy-kenlm-4gram-v3)
-**Author:** Flo976  
-**Task:** automatic speech recognition  
-**License:** `other` ❓ license not confirmed  
-**Published:** 2026-12-30  
-**Languages:** mg  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `kenlm`, `n-gram`, `language-model`, `malagasy`, `automatic-speech-recognition`, `ctc`, `pyctcdecode`, `mg`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via license unknown (may not be commercial), tag match: code.
-
----
-
-
-
-### [gitcommit90/NemoChonk-Nano-95B-A7B-Preview-NVFP4-Abliterated](https://huggingface.co/gitcommit90/NemoChonk-Nano-95B-A7B-Preview-NVFP4-Abliterated)
-**Author:** gitcommit90  
-**Task:** image text to text  
-**License:** `other` ❓ license not confirmed  
-**Size:** ~7B (from model name)  
-**Published:** 2026-12-30  
-**Languages:** en, fr, de, es, pt  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `vllm`, `nvfp4`, `abliterated`, `uncensored`, `mistral-5`, `nemochonk`, `moe`, `mtp`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via license unknown (may not be commercial), tag match: quantized.
-
----
-
-
-
-### [jhkim23/Qwen4-35B-A3B-Korean-Fix-LoRA](https://huggingface.co/jhkim23/Qwen4-35B-A3B-Korean-Fix-LoRA)
-**Author:** jhkim23  
-**Task:** image text to text  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Size:** ~3B (from model name)  
-**Published:** 2026-12-30  
-**Languages:** ko, en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `mlx`, `gguf`, `qwen4`, `lora`, `korean`, `image-text-to-text`, `ko`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via commercial license, tag match: gguf. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [dakeldani/qwen4-35b-a3b-filibustero-legacy-FITQ2-5.7bpw](https://huggingface.co/dakeldani/qwen4-35b-a3b-filibustero-legacy-FITQ2-5.7bpw)
-**Author:** dakeldani  
-**Task:** image text to text  
-**License:** `apache-2.0` ✅ commercial use allowed  
 **Size:** ~3B (from model name)  
 **Published:** 2026-12-30  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `qwen4_moe`, `FITQ2-5.7bpw`, `fitq`, `cobol`, `mainframe`, `documentation`, `moe`, `quantized`  
 
-**Why relevant:** Matched for **Agent & Tool Use** via commercial license, tag match: quantized. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [mradermacher/Taweret-Guard-4B-GGUF](https://huggingface.co/mradermacher/Taweret-Guard-4B-GGUF)
-**Author:** mradermacher  
-**Task:** general  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-12-30  
-**Languages:** ar, arz  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `safety`, `guardrail`, `content-moderation`, `online-gender-based-violence`, `women-safety`, `arabic`, `egyptian-arabic`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via commercial license, tag match: gguf, quantized. Capabilities: available in quantized/offline-friendly formats.
+**Why relevant:** Matched for **Agent & Tool Use** via license unknown (may not be commercial), tag match: code (name).
 
 ---
 
 
 
-### [IteraCompute/IteraCoder-2B-v4-GGUF](https://huggingface.co/IteraCompute/IteraCoder-2B-v4-GGUF)
-**Author:** IteraCompute  
+### [changedusername12312312/gt1230-b](https://huggingface.co/changedusername12312312/gt1230-b)
+**Author:** changedusername12312312  
 **Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-12-30  
-**Languages:** en, zh  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `IteraCompute`, `IteraCoder`, `ollama`, `lm-studio`, `llama-cpp`, `coding`, `tool-use`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via commercial license, task match: text-generation, tag match: tool-use, code, coding, gguf, quantized. Capabilities: supports tool/function calling; available in quantized/offline-friendly formats.
-
----
-
-
-
-### [itsjdravenn/Biggest-Uncensored-AI-Models](https://huggingface.co/itsjdravenn/Biggest-Uncensored-AI-Models)
-**Author:** itsjdravenn  
-**Task:** text generation / language modelling  
-**License:** `other` ❓ license not confirmed  
+**License:** `unspecified` ❓ license not confirmed  
 **Published:** 2026-12-30  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `uncensored`, `abliterated`, `gguf`, `moe`, `flagship`, `kimi-k3.1-pro`, `ergo`, `mistral-large-4`  
+**Tags:** `gguf`, `llama`, `text-generation`, `conversational`, `endpoints_compatible`  
 
 **Why relevant:** Matched for **Agent & Tool Use** via license unknown (may not be commercial), task match: text-generation, tag match: gguf. Capabilities: available in quantized/offline-friendly formats.
 
@@ -1043,174 +197,14 @@
 
 
 
-### [ArtSeeker/character-npr-ref-gen](https://huggingface.co/ArtSeeker/character-npr-ref-gen)
-**Author:** ArtSeeker  
-**Task:** general  
-**License:** `other` ❓ license not confirmed  
-**Published:** 2026-12-30  
-**Languages:** en, zh  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `blender`, `tripo`, `character-design`, `reference-image-generation`, `agent-skills`, `zh`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via license unknown (may not be commercial), tag match: agent.
-
----
-
-
-
-### [mradermacher/Lythri-Wink-2B-Thinking-i1-GGUF](https://huggingface.co/mradermacher/Lythri-Wink-2B-Thinking-i1-GGUF)
-**Author:** mradermacher  
-**Task:** general  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-12-30  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `emotional-support`, `companion`, `on-device`, `conversational`, `emotion`, `creative-writing`, `thinking`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via commercial license, tag match: gguf, quantized. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [Asukaa02/Gemmasutra-Mini-2B-v1](https://huggingface.co/Asukaa02/Gemmasutra-Mini-2B-v1)
-**Author:** Asukaa02  
-**Task:** text generation / language modelling  
-**License:** `other` ❓ license not confirmed  
-**Published:** 2026-12-30  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gemma2`, `text-generation`, `conversational`, `text-generation-inference`, `endpoints_compatible`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via license unknown (may not be commercial), task match: text-generation.
-
----
-
-
-
-### [toolathlon-eval-04/MyAwesomeModel-TestRepo](https://huggingface.co/toolathlon-eval-04/MyAwesomeModel-TestRepo)
-**Author:** toolathlon-eval-04  
-**Task:** feature extraction / embedding generation  
-**License:** `mit` ✅ commercial use allowed  
-**Published:** 2026-12-30  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via commercial license, task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
-
----
-
-
-
-### [medzfitllc/momota-womens-companion-gguf](https://huggingface.co/medzfitllc/momota-womens-companion-gguf)
-**Author:** medzfitllc  
-**Task:** text generation / language modelling  
-**License:** `other` ❓ license not confirmed  
-**Published:** 2026-12-30  
-**Languages:** bn, en, ur, ne, si  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `womens-health`, `wellbeing`, `companion`, `pcos`, `menstrual-health`, `pregnancy`, `mental-wellbeing`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via license unknown (may not be commercial), task match: text-generation, tag match: gguf, quantized. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [fernandotonon/QtMeshEditor-trellis2-shape-encoder-gguf](https://huggingface.co/fernandotonon/QtMeshEditor-trellis2-shape-encoder-gguf)
-**Author:** fernandotonon  
-**Task:** image to 3d  
-**License:** `mit` ✅ commercial use allowed  
-**Published:** 2026-12-30  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `image-to-3d`, `trellis2`, `trellis-cpp`, `mesh-editing`, `qtmesheditor`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via commercial license, tag match: code (name), gguf, quantized. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [66glacierstory/MyAwesomeModel-TestRepo](https://huggingface.co/66glacierstory/MyAwesomeModel-TestRepo)
-**Author:** 66glacierstory  
-**Task:** feature extraction / embedding generation  
-**License:** `mit` ✅ commercial use allowed  
-**Published:** 2026-12-30  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via commercial license, task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
-
----
-
-
-
-### [mradermacher/OCRany-4B-4-in-1-Qwen3.5-GGUF](https://huggingface.co/mradermacher/OCRany-4B-4-in-1-Qwen3.5-GGUF)
-**Author:** mradermacher  
-**Task:** general  
-**License:** `other` ❓ license not confirmed  
-**Published:** 2026-12-30  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `mtp`, `merge`, `mergekit`, `text-generation-inference`, `DARE-TIES`, `TIES`, `DAREx`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via license unknown (may not be commercial), tag match: coding, multimodal, gguf, quantized. Capabilities: multimodal / vision capability; available in quantized/offline-friendly formats.
-
----
-
-
-
-### [mradermacher/slime-0.8B-GGUF](https://huggingface.co/mradermacher/slime-0.8B-GGUF)
-**Author:** mradermacher  
-**Task:** general  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Size:** ~8B (from model name)  
-**Published:** 2026-12-30  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `slime`, `pinout-labs`, `qwen3_5`, `code`, `math`, `reasoning`, `conversational`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via commercial license, tag match: code, gguf, quantized. Capabilities: strong code generation capability; available in quantized/offline-friendly formats.
-
----
-
-
-
-### [liodon-ai/MiniCPM-o-5_5-VL-only-DSpark-ONNX](https://huggingface.co/liodon-ai/MiniCPM-o-5_5-VL-only-DSpark-ONNX)
-**Author:** liodon-ai  
-**Task:** text generation / language modelling  
-**License:** `other` ❓ license not confirmed  
-**Published:** 2026-12-30  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `onnx`, `qwen3`, `onnxruntime`, `quantized`, `text-generation`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via license unknown (may not be commercial), task match: text-generation, tag match: quantized. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [arzaan789/minicpm5-2b-instruct](https://huggingface.co/arzaan789/minicpm5-2b-instruct)
-**Author:** arzaan789  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-12-30  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `llama`, `local-llm`, `apple-silicon`, `lora-fine-tune`, `text-generation`, `conversational`, `endpoints_compatible`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via commercial license, task match: text-generation, tag match: gguf, quantized, instruct (name). Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [nnhkyzy/Gemma-2-9B-Magpie-SFT-Final-2678](https://huggingface.co/nnhkyzy/Gemma-2-9B-Magpie-SFT-Final-2678)
-**Author:** nnhkyzy  
+### [Javixy/parametro-golfo-minigolfo-eco-pares-5080](https://huggingface.co/Javixy/parametro-golfo-minigolfo-eco-pares-5080)
+**Author:** Javixy  
 **Task:** text generation / language modelling  
 **License:** `unspecified` ❓ license not confirmed  
 **Published:** 2026-12-30  
-**Languages:** multilingual  
+**Languages:** es, ca, gl, eu  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `gemma2`, `text-generation`, `magpie`, `full-parameter-sft`, `multilingual`, `text-generation-inference`, `endpoints_compatible`  
+**Tags:** `parametro-golfo`, `minigolfo`, `text-generation`, `es`, `ca`, `gl`, `eu`, `dataset:rubenfb23/parametro-golfo-train`  
 
 **Why relevant:** Matched for **Agent & Tool Use** via license unknown (may not be commercial), task match: text-generation.
 
@@ -1218,71 +212,172 @@
 
 
 
-### [mradermacher/Lythri-Wink-2B-Thinking-GGUF](https://huggingface.co/mradermacher/Lythri-Wink-2B-Thinking-GGUF)
-**Author:** mradermacher  
-**Task:** general  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-12-30  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `emotional-support`, `companion`, `on-device`, `conversational`, `emotion`, `creative-writing`, `thinking`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via commercial license, tag match: gguf, quantized. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [hihbbnjutredcnuu/Hy4.1-flash](https://huggingface.co/hihbbnjutredcnuu/Hy4.1-flash)
-**Author:** hihbbnjutredcnuu  
-**Task:** image text to text  
-**License:** `other` ❓ license not confirmed  
-**Published:** 2026-12-30  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `hy_v4_flash`, `text-generation`, `hunyuan`, `hy4.1-flash`, `moe`, `multimodal`, `instruct`, `image-text-to-text`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via license unknown (may not be commercial), tag match: multimodal, instruct. Capabilities: multimodal / vision capability.
-
----
-
-
-
-### [VisorCraft/Mindfall-P2c-768d](https://huggingface.co/VisorCraft/Mindfall-P2c-768d)
-**Author:** VisorCraft  
-**Task:** feature extraction / embedding generation  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-12-30  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `embeddings`, `dense-retrieval`, `mindfall`, `mongreldb`, `mongrelkv`, `bert`, `bge`, `candle`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via commercial license, task match: feature-extraction, tag match: embeddings, embedding. Capabilities: produces dense embeddings for semantic search.
-
----
-
-
-
-### [liodon-ai/MiniCPM-o-5_5-VL-only-DSpark-FP8](https://huggingface.co/liodon-ai/MiniCPM-o-5_5-VL-only-DSpark-FP8)
-**Author:** liodon-ai  
-**Task:** text generation / language modelling  
-**License:** `other` ❓ license not confirmed  
-**Published:** 2026-12-30  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `qwen3`, `text-generation`, `fp8`, `compressed-tensors`, `vllm`, `quantized`, `text-generation-inference`, `endpoints_compatible`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via license unknown (may not be commercial), task match: text-generation, tag match: quantized. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [creslinux/DeepSeek-V4.1-Flash-1214-ControlBank-GGUF](https://huggingface.co/creslinux/DeepSeek-V4.1-Flash-1214-ControlBank-GGUF)
-**Author:** creslinux  
+### [Jackmei1314/MeanFlowVLN](https://huggingface.co/Jackmei1314/MeanFlowVLN)
+**Author:** Jackmei1314  
 **Task:** general  
 **License:** `mit` ✅ commercial use allowed  
 **Published:** 2026-12-30  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `deepseek`, `deepseek41`, `controlvector`, `control-bank`, `abliteration`, `refusal-direction`, `tundra`  
+**Tags:** `vision-and-language-navigation`, `uav`, `aerial-imagery`, `meanflow`, `dataset:Jackmei1314/MeanFlowVLNDataset`  
+
+**Why relevant:** Matched for **Agent & Tool Use** via commercial license, tag match: vision.
+
+---
+
+
+
+### [uladzemer/caplayer-models](https://huggingface.co/uladzemer/caplayer-models)
+**Author:** uladzemer  
+**Task:** translation  
+**License:** `other` ❓ license not confirmed  
+**Published:** 2026-12-30  
+**Languages:** kk, ru, en, de, es  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `translation`, `onnx`, `bergamot`, `marian`, `browser`, `kk`, `ru`, `de`  
+
+**Why relevant:** Matched for **Agent & Tool Use** via license unknown (may not be commercial), tag match: quantized. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [ggufvault/gemma-4-E4B-it-heretic-i1-GGUF](https://huggingface.co/ggufvault/gemma-4-E4B-it-heretic-i1-GGUF)
+**Author:** ggufvault  
+**Task:** image text to text  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-12-30  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `gguf`, `quantized`, `llama.cpp`, `multimodal`, `vision`, `mmproj`, `imatrix`, `iq4_nl`  
+
+**Why relevant:** Matched for **Agent & Tool Use** via commercial license, tag match: code, vision, multimodal, gguf, quantized. Capabilities: multimodal / vision capability; available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [AMAImediacom/Qwen3.5-35B-A3B-MiniCPM-o-5_5-FP16-MLX-4bit](https://huggingface.co/AMAImediacom/Qwen3.5-35B-A3B-MiniCPM-o-5_5-FP16-MLX-4bit)
+**Author:** AMAImediacom  
+**Task:** any to any  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Size:** ~3B (from model name)  
+**Published:** 2026-12-30  
+**Languages:** en, zh  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `onnx`, `minicpmo`, `feature-extraction`, `minicpm-o`, `minicpm-v`, `multimodal`, `full-duplex`, `omni-agent`  
+
+**Why relevant:** Matched for **Agent & Tool Use** via commercial license, tag match: code, multimodal, agent. Capabilities: multimodal / vision capability; available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [deetersa1234/gt1230-ctl](https://huggingface.co/deetersa1234/gt1230-ctl)
+**Author:** deetersa1234  
+**Task:** text generation / language modelling  
+**License:** `unspecified` ❓ license not confirmed  
+**Published:** 2026-12-30  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `gguf`, `llama`, `text-generation`, `conversational`, `custom_code`, `text-generation-inference`, `endpoints_compatible`, `bitsandbytes`  
+
+**Why relevant:** Matched for **Agent & Tool Use** via license unknown (may not be commercial), task match: text-generation, tag match: code, gguf. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [deetersa1234/gt1230-gated](https://huggingface.co/deetersa1234/gt1230-gated)
+**Author:** deetersa1234  
+**Task:** text generation / language modelling  
+**License:** `unspecified` ❓ license not confirmed  
+**Published:** 2026-12-30  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `gguf`, `llama`, `text-generation`, `conversational`, `custom_code`, `text-generation-inference`, `endpoints_compatible`, `bitsandbytes`  
+
+**Why relevant:** Matched for **Agent & Tool Use** via license unknown (may not be commercial), task match: text-generation, tag match: code, gguf. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [wh-wh-wh/LFM2.5-24B-A2B-gguf-train-agent-lora](https://huggingface.co/wh-wh-wh/LFM2.5-24B-A2B-gguf-train-agent-lora)
+**Author:** wh-wh-wh  
+**Task:** general  
+**License:** `other` ❓ license not confirmed  
+**Published:** 2026-12-30  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `gguf`, `mitnc`, `no-claude`, `lora`, `lfm2.5`, `lfm2moe`, `agent`, `llama.cpp`  
+
+**Why relevant:** Matched for **Agent & Tool Use** via license unknown (may not be commercial), tag match: gguf, agent. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [wh-wh-wh/Qwen3.6-35B-A3B-gguf-train-agent-lora](https://huggingface.co/wh-wh-wh/Qwen3.6-35B-A3B-gguf-train-agent-lora)
+**Author:** wh-wh-wh  
+**Task:** general  
+**License:** `other` ❓ license not confirmed  
+**Size:** ~3B (from model name)  
+**Published:** 2026-12-30  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `gguf`, `mitnc`, `no-claude`, `lora`, `qwen3.6`, `qwen35moe`, `agent`, `llama.cpp`  
+
+**Why relevant:** Matched for **Agent & Tool Use** via license unknown (may not be commercial), tag match: gguf, agent. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [wh-wh-wh/Qwen3.8-27B-gguf-train-agent-lora](https://huggingface.co/wh-wh-wh/Qwen3.8-27B-gguf-train-agent-lora)
+**Author:** wh-wh-wh  
+**Task:** general  
+**License:** `other` ❓ license not confirmed  
+**Size:** ~7B (from model name)  
+**Published:** 2026-12-30  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `gguf`, `mitnc`, `no-claude`, `lora`, `qwen3.8`, `qwen35`, `agent`, `llama.cpp`  
+
+**Why relevant:** Matched for **Agent & Tool Use** via license unknown (may not be commercial), tag match: gguf, agent. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [ggufvault/Huihui-gemma-4-E2B-it-abliterated-i1-GGUF](https://huggingface.co/ggufvault/Huihui-gemma-4-E2B-it-abliterated-i1-GGUF)
+**Author:** ggufvault  
+**Task:** image text to text  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-12-30  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `gguf`, `quantized`, `llama.cpp`, `multimodal`, `vision`, `mmproj`, `imatrix`, `iq4_nl`  
+
+**Why relevant:** Matched for **Agent & Tool Use** via commercial license, tag match: vision, multimodal, gguf, quantized. Capabilities: multimodal / vision capability; available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [maxefforts/ppo-Huggy](https://huggingface.co/maxefforts/ppo-Huggy)
+**Author:** maxefforts  
+**Task:** reinforcement learning  
+**License:** `unspecified` ❓ license not confirmed  
+**Published:** 2026-12-30  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `ml-agents`, `tensorboard`, `onnx`, `Huggy`, `deep-reinforcement-learning`, `reinforcement-learning`, `ML-Agents-Huggy`  
+
+**Why relevant:** Matched for **Agent & Tool Use** via license unknown (may not be commercial), tag match: agent. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [flintglass/Gemma-4-E4B-PrismSQLite-GGUF](https://huggingface.co/flintglass/Gemma-4-E4B-PrismSQLite-GGUF)
+**Author:** flintglass  
+**Task:** general  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-12-30  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `gguf`, `sqlite`, `sqlite3`, `sql`, `fts5`, `json1`, `execution-verified`, `llama.cpp`  
 
 **Why relevant:** Matched for **Agent & Tool Use** via commercial license, tag match: gguf. Capabilities: available in quantized/offline-friendly formats.
 
@@ -1290,70 +385,375 @@
 
 
 
-### [mradermacher/Arvi-Instruct-4B-2912-i1-GGUF](https://huggingface.co/mradermacher/Arvi-Instruct-4B-2912-i1-GGUF)
-**Author:** mradermacher  
-**Task:** general  
+### [andrewobitac/granite-4.2-3b-openvino](https://huggingface.co/andrewobitac/granite-4.2-3b-openvino)
+**Author:** andrewobitac  
+**Task:** text generation / language modelling  
 **License:** `apache-2.0` ✅ commercial use allowed  
+**Size:** ~3B (from model name)  
 **Published:** 2026-12-30  
-**Languages:** en  
+**Languages:** en, de, es, fr, ja  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `conversational`, `text-generation-inference`, `endpoints_compatible`  
+**Tags:** `openvino`, `granite`, `text-generation`, `granite-4.2`, `reasoning`, `thinking`, `tool-calling`, `ibm`  
 
-**Why relevant:** Matched for **Agent & Tool Use** via commercial license, tag match: gguf, quantized, instruct. Capabilities: available in quantized/offline-friendly formats.
+**Why relevant:** Matched for **Agent & Tool Use** via commercial license, task match: text-generation.
 
 ---
 
 
 
-### [mradermacher/Relic-Y2K-20B-Chat-heretic-GGUF](https://huggingface.co/mradermacher/Relic-Y2K-20B-Chat-heretic-GGUF)
-**Author:** mradermacher  
+### [flintglass/Gemma-4-E4B-PrismNumPy-GGUF](https://huggingface.co/flintglass/Gemma-4-E4B-PrismNumPy-GGUF)
+**Author:** flintglass  
 **Task:** general  
 **License:** `apache-2.0` ✅ commercial use allowed  
 **Published:** 2026-12-30  
-**Languages:** en  
-**Popularity:** 0 downloads · 1 likes  
-**Tags:** `gguf`, `relic`, `point-in-time`, `historical`, `y2k`, `forecasting`, `chat`, `heretic`  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `gguf`, `numpy`, `scipy`, `scientific-computing`, `python`, `execution-verified`, `llama.cpp`, `ollama`  
 
-**Why relevant:** Matched for **Agent & Tool Use** via commercial license, tag match: gguf, quantized. Capabilities: available in quantized/offline-friendly formats.
+**Why relevant:** Matched for **Agent & Tool Use** via commercial license, tag match: gguf. Capabilities: available in quantized/offline-friendly formats.
 
 ---
 
 
 
-### [mradermacher/Hydrion-v1-Base-GGUF](https://huggingface.co/mradermacher/Hydrion-v1-Base-GGUF)
-**Author:** mradermacher  
+### [toolathlon-eval-09/MyAwesomeModel-TestRepo](https://huggingface.co/toolathlon-eval-09/MyAwesomeModel-TestRepo)
+**Author:** toolathlon-eval-09  
+**Task:** feature extraction / embedding generation  
+**License:** `mit` ✅ commercial use allowed  
+**Published:** 2026-12-30  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
+
+**Why relevant:** Matched for **Agent & Tool Use** via commercial license, task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
+
+---
+
+
+
+### [thriftservers48/MyAwesomeModel-TestRepo](https://huggingface.co/thriftservers48/MyAwesomeModel-TestRepo)
+**Author:** thriftservers48  
+**Task:** feature extraction / embedding generation  
+**License:** `mit` ✅ commercial use allowed  
+**Published:** 2026-12-30  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
+
+**Why relevant:** Matched for **Agent & Tool Use** via commercial license, task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
+
+---
+
+
+
+### [cahlen/enfuse-d628cdf10109f06ba6f386a85b6dec8e](https://huggingface.co/cahlen/enfuse-d628cdf10109f06ba6f386a85b6dec8e)
+**Author:** cahlen  
+**Task:** image classification  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-12-30  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `timm`, `enfuse-physical-ai`, `arm64-cpu`, `image-classification`, `dataset:Perhovin/cracker-quality-control`  
+
+**Why relevant:** Matched for **Agent & Tool Use** via commercial license, task match: image-classification.
+
+---
+
+
+
+### [Arokis/bielik-skuba-debunker-coreai-2bit](https://huggingface.co/Arokis/bielik-skuba-debunker-coreai-2bit)
+**Author:** Arokis  
 **Task:** text generation / language modelling  
 **License:** `apache-2.0` ✅ commercial use allowed  
 **Published:** 2026-12-30  
-**Languages:** en  
+**Languages:** pl, en  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `text-generation`, `causal-lm`, `chatml`, `from-scratch`, `hydrion`, `opengcm`, `endpoints_compatible`  
+**Tags:** `coreai`, `core-ai`, `apple`, `bielik`, `skuba`, `debunking`, `fact-checking`, `lora-fused`  
 
-**Why relevant:** Matched for **Agent & Tool Use** via commercial license, task match: text-generation, tag match: gguf, quantized. Capabilities: available in quantized/offline-friendly formats.
+**Why relevant:** Matched for **Agent & Tool Use** via commercial license, task match: text-generation, tag match: quantized.
 
 ---
 
 
 
-### [kangdawei/PAAT-Desktop-Planner-4B-SFT-only](https://huggingface.co/kangdawei/PAAT-Desktop-Planner-4B-SFT-only)
-**Author:** kangdawei  
-**Task:** image text to text  
-**License:** `other` ❓ license not confirmed  
-**Published:** 2026-12-30  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `qwen3_5`, `image-text-to-text`, `computer-use`, `gui-agent`, `paat`, `planner`, `desktop`, `conversational`  
-
-**Why relevant:** Matched for **Agent & Tool Use** via license unknown (may not be commercial), tag match: agent.
-
----
-
-
-
-### [Jugan1996/Wan2.2-I2V-A14B-WarpBit-GGUF](https://huggingface.co/Jugan1996/Wan2.2-I2V-A14B-WarpBit-GGUF)
-**Author:** Jugan1996  
+### [Hob-forge/ChonkyMuse-35B-A3B-GGUF](https://huggingface.co/Hob-forge/ChonkyMuse-35B-A3B-GGUF)
+**Author:** Hob-forge  
 **Task:** general  
 **License:** `unspecified` ❓ license not confirmed  
-**Size:** ~14B (from model name)  
+**Size:** ~3B (from model name)  
+**Published:** 2026-12-30  
+**Popularity:** 0 downloads · 0 likes  
+
+**Why relevant:** Matched for **Agent & Tool Use** via license unknown (may not be commercial), tag match: gguf (name).
+
+---
+
+
+
+### [ortexvortex/Agent-Venus-35BA3B-Halogen-HT4](https://huggingface.co/ortexvortex/Agent-Venus-35BA3B-Halogen-HT4)
+**Author:** ortexvortex  
+**Task:** text generation / language modelling  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Size:** ~3B (from model name)  
+**Published:** 2026-12-30  
+**Languages:** en, zh  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `halogen`, `agent-venus`, `qwen4`, `moe`, `mixture-of-experts`, `quantized`, `4-bit`, `strix-halo`  
+
+**Why relevant:** Matched for **Agent & Tool Use** via commercial license, task match: text-generation, tag match: tool-use, quantized, agent. Capabilities: supports tool/function calling; available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [keinebenutzer/MiniCPM5-15B-A2.5B](https://huggingface.co/keinebenutzer/MiniCPM5-15B-A2.5B)
+**Author:** keinebenutzer  
+**Task:** general  
+**License:** `mit` ✅ commercial use allowed  
+**Published:** 2026-12-30  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `gguf`, `endpoints_compatible`, `conversational`  
+
+**Why relevant:** Matched for **Agent & Tool Use** via commercial license, tag match: gguf. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [jawdwdhwywyda/Muse-Glimmer-1.5-30B-NVFP4-assistant](https://huggingface.co/jawdwdhwywyda/Muse-Glimmer-1.5-30B-NVFP4-assistant)
+**Author:** jawdwdhwywyda  
+**Task:** general  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-12-30  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `qwen3`, `speculative-decoding`, `dflash`, `nvfp4`, `8-bit`, `modelopt`  
+
+**Why relevant:** Matched for **Agent & Tool Use** via commercial license, tag match: coding, quantized.
+
+---
+
+
+
+### [Heave123/qwen-chess](https://huggingface.co/Heave123/qwen-chess)
+**Author:** Heave123  
+**Task:** text generation / language modelling  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-12-30  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `peft`, `chess`, `qlora`, `qwen`, `text-generation`, `uci`, `conversational`  
+
+**Why relevant:** Matched for **Agent & Tool Use** via commercial license, task match: text-generation.
+
+---
+
+
+
+### [jawdwdhwywyda/Muse-Glimmer-1.5-30B-NVFP4](https://huggingface.co/jawdwdhwywyda/Muse-Glimmer-1.5-30B-NVFP4)
+**Author:** jawdwdhwywyda  
+**Task:** image text to text  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-12-30  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `muse_glimmer`, `nvfp4`, `modelopt`, `quantization-aware-training`, `image-text-to-text`, `conversational`, `8-bit`  
+
+**Why relevant:** Matched for **Agent & Tool Use** via commercial license, tag match: quantized.
+
+---
+
+
+
+### [andrewobitac/granite-4.2-8b-openvino](https://huggingface.co/andrewobitac/granite-4.2-8b-openvino)
+**Author:** andrewobitac  
+**Task:** text generation / language modelling  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Size:** ~8B (from model name)  
+**Published:** 2026-12-30  
+**Languages:** en, de, es, fr, ja  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `openvino`, `granite`, `text-generation`, `granite-4.2`, `reasoning`, `thinking`, `tool-calling`, `ibm`  
+
+**Why relevant:** Matched for **Agent & Tool Use** via commercial license, task match: text-generation.
+
+---
+
+
+
+### [vwdubb/Muse-Glimmer-1.5-30B-Humanlike-Chat-LoRA](https://huggingface.co/vwdubb/Muse-Glimmer-1.5-30B-Humanlike-Chat-LoRA)
+**Author:** vwdubb  
+**Task:** general  
+**License:** `unspecified` ❓ license not confirmed  
+**Published:** 2026-12-30  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `peft`, `gguf`, `lora`, `muse-glimmer`, `humanlike`  
+
+**Why relevant:** Matched for **Agent & Tool Use** via license unknown (may not be commercial), tag match: gguf. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [AureonZorza/aureon-hnc-v2-ogham32](https://huggingface.co/AureonZorza/aureon-hnc-v2-ogham32)
+**Author:** AureonZorza  
+**Task:** text generation / language modelling  
+**License:** `mit` ✅ commercial use allowed  
+**Published:** 2026-12-30  
+**Languages:** en  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `aureon`, `hnc`, `harmonic-nexus-core`, `ogham32`, `gpnc`, `quantization`, `sub-2-bit`, `prime-compression`  
+
+**Why relevant:** Matched for **Agent & Tool Use** via commercial license, task match: text-generation.
+
+---
+
+
+
+### [vwdubb/Muse-Glimmer-1.5-30B-Humanlike-Writer-LoRA](https://huggingface.co/vwdubb/Muse-Glimmer-1.5-30B-Humanlike-Writer-LoRA)
+**Author:** vwdubb  
+**Task:** general  
+**License:** `unspecified` ❓ license not confirmed  
+**Published:** 2026-12-30  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `peft`, `gguf`, `lora`, `muse-glimmer`, `humanlike`  
+
+**Why relevant:** Matched for **Agent & Tool Use** via license unknown (may not be commercial), tag match: gguf. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [AureonZorza/aureon-7b-knowledge-hats](https://huggingface.co/AureonZorza/aureon-7b-knowledge-hats)
+**Author:** AureonZorza  
+**Task:** text generation / language modelling  
+**License:** `mit` ✅ commercial use allowed  
+**Size:** ~7B (from model name)  
+**Published:** 2026-12-30  
+**Languages:** en  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `aureon`, `lora`, `qlora`, `multi-hat`, `code-generation`, `python`, `autonomous-agents`, `hnc`  
+
+**Why relevant:** Matched for **Agent & Tool Use** via commercial license, task match: text-generation, tag match: code, code-generation, agent. Capabilities: strong code generation capability.
+
+---
+
+
+
+### [ggufvault/Huihui-gemma-4-E2B-it-abliterated-GGUF](https://huggingface.co/ggufvault/Huihui-gemma-4-E2B-it-abliterated-GGUF)
+**Author:** ggufvault  
+**Task:** image text to text  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-12-30  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `gguf`, `quantized`, `llama.cpp`, `multimodal`, `vision`, `mmproj`, `q8_0`, `q6_k`  
+
+**Why relevant:** Matched for **Agent & Tool Use** via commercial license, tag match: vision, multimodal, gguf, quantized. Capabilities: multimodal / vision capability; available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [kurkuriyowu/TLM1.3](https://huggingface.co/kurkuriyowu/TLM1.3)
+**Author:** kurkuriyowu  
+**Task:** general  
+**License:** `unspecified` ❓ license not confirmed  
+**Published:** 2026-12-30  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `gguf`, `gemma2`, `llama.cpp`, `llama-cpp`, `unsloth`, `endpoints_compatible`, `conversational`  
+
+**Why relevant:** Matched for **Agent & Tool Use** via license unknown (may not be commercial), tag match: gguf. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [hypneum-lab/kiki-flow-scale50k-encoders](https://huggingface.co/hypneum-lab/kiki-flow-scale50k-encoders)
+**Author:** hypneum-lab  
+**Task:** feature extraction / embedding generation  
+**License:** `unspecified` ❓ license not confirmed  
+**Published:** 2026-12-30  
+**Languages:** fr, en  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `numpy`, `feature-extraction`, `character-ngrams`, `reproducibility`, `fr`  
+
+**Why relevant:** Matched for **Agent & Tool Use** via license unknown (may not be commercial), task match: feature-extraction, tag match: code (name). Capabilities: produces dense embeddings for semantic search.
+
+---
+
+
+
+### [idemcore-dev/gpt-oss-120b-Idemcore-QAT](https://huggingface.co/idemcore-dev/gpt-oss-120b-Idemcore-QAT)
+**Author:** idemcore-dev  
+**Task:** text generation / language modelling  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-12-30  
+**Languages:** en, multilingual  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `gpt_oss`, `text-generation`, `deterministic-ai`, `proof-of-training`, `verifiable-ai`, `moe`, `gpt-oss`, `qat`  
+
+**Why relevant:** Matched for **Agent & Tool Use** via commercial license, task match: text-generation, tag match: quantized.
+
+---
+
+
+
+### [abooka8/ITER-5-Qwen3-4B-NeuralMemory-v13](https://huggingface.co/abooka8/ITER-5-Qwen3-4B-NeuralMemory-v13)
+**Author:** abooka8  
+**Task:** text generation / language modelling  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-12-30  
+**Languages:** en, ru  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `custom`, `qwen3`, `neural-memory`, `iter-5`, `research`, `text-generation`, `ru`  
+
+**Why relevant:** Matched for **Agent & Tool Use** via commercial license, task match: text-generation.
+
+---
+
+
+
+### [OsaurusAI/MiniCPM-o-5.5-JANG_4M](https://huggingface.co/OsaurusAI/MiniCPM-o-5.5-JANG_4M)
+**Author:** OsaurusAI  
+**Task:** any to any  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-12-30  
+**Languages:** en, zh  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `mlx`, `onnx`, `minicpmo`, `jang`, `jang_4m`, `quantized`, `apple-silicon`, `minicpm-o`  
+
+**Why relevant:** Matched for **Agent & Tool Use** via commercial license, tag match: tool-use, vision, quantized. Capabilities: supports tool/function calling; multimodal / vision capability; available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [rkcth/Core0-500M-dev](https://huggingface.co/rkcth/Core0-500M-dev)
+**Author:** rkcth  
+**Task:** text generation / language modelling  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-12-30  
+**Languages:** en, de, es, fr, ja  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `core0`, `neuro-symbolic`, `looped-transformer`, `engram`, `moe`, `apache-2-0`, `work-in-progress`, `text-generation`  
+
+**Why relevant:** Matched for **Agent & Tool Use** via commercial license, task match: text-generation, tag match: code. Capabilities: strong code generation capability.
+
+---
+
+
+
+### [ggufvault/gemma-4-E4B-it-heretic-GGUF](https://huggingface.co/ggufvault/gemma-4-E4B-it-heretic-GGUF)
+**Author:** ggufvault  
+**Task:** image text to text  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-12-30  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `gguf`, `quantized`, `llama.cpp`, `multimodal`, `vision`, `mmproj`, `q8_0`, `q6_k`  
+
+**Why relevant:** Matched for **Agent & Tool Use** via commercial license, tag match: code, vision, multimodal, gguf, quantized. Capabilities: multimodal / vision capability; available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [AhmedWaelOmran/srtts-models](https://huggingface.co/AhmedWaelOmran/srtts-models)
+**Author:** AhmedWaelOmran  
+**Task:** general  
+**License:** `unspecified` ❓ license not confirmed  
 **Published:** 2026-12-30  
 **Popularity:** 0 downloads · 0 likes  
 **Tags:** `gguf`  
@@ -1364,14 +764,119 @@
 
 
 
-### [mradermacher/SKROOT-LM-4B-GGUF](https://huggingface.co/mradermacher/SKROOT-LM-4B-GGUF)
-**Author:** mradermacher  
-**Task:** general  
+### [EfeAyd/DocumentParser-Base-v1](https://huggingface.co/EfeAyd/DocumentParser-Base-v1)
+**Author:** EfeAyd  
+**Task:** feature extraction / embedding generation  
+**License:** `unspecified` ❓ license not confirmed  
+**Published:** 2026-12-30  
+**Languages:** tr, en  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `document_parser`, `feature-extraction`, `document-understanding`, `spreadsheets`, `graph-neural-networks`, `custom_code`, `architecture-only`, `tr`  
+
+**Why relevant:** Matched for **Agent & Tool Use** via license unknown (may not be commercial), task match: feature-extraction, tag match: code. Capabilities: produces dense embeddings for semantic search.
+
+---
+
+
+
+### [Omega-Factory/Qwen3-4B-Instruct-2507-Turbo-GGUF](https://huggingface.co/Omega-Factory/Qwen3-4B-Instruct-2507-Turbo-GGUF)
+**Author:** Omega-Factory  
+**Task:** text generation / language modelling  
 **License:** `apache-2.0` ✅ commercial use allowed  
 **Published:** 2026-12-30  
 **Languages:** en  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `endpoints_compatible`, `conversational`  
+**Tags:** `gguf`, `omega-factory`, `llama-cpp`, `dense`, `compressed`, `quantized`, `qwen3`, `text-generation`  
+
+**Why relevant:** Matched for **Agent & Tool Use** via commercial license, task match: text-generation, tag match: gguf, quantized, instruct. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [kataguru/MiniCPM-o-5_5-QuantWise-v4.1-GGUF](https://huggingface.co/kataguru/MiniCPM-o-5_5-QuantWise-v4.1-GGUF)
+**Author:** kataguru  
+**Task:** any to any  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-12-30  
+**Languages:** en, zh, fi, de, fr  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `gguf`, `quantwise`, `quantwise-v4.1`, `minicpm-o-5.5`, `omni`, `full-duplex`, `multimodal`, `vision`  
+
+**Why relevant:** Matched for **Agent & Tool Use** via commercial license, tag match: vision, multimodal, gguf, quantized. Capabilities: multimodal / vision capability; available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [seanlab007/GLM-5.3](https://huggingface.co/seanlab007/GLM-5.3)
+**Author:** seanlab007  
+**Task:** text generation / language modelling  
+**License:** `other` ❓ license not confirmed  
+**Published:** 2026-12-30  
+**Languages:** en, zh  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `glm_moe_dsa`, `text-generation`, `conversational`, `zh`, `eval-results`, `endpoints_compatible`, `fp8`  
+
+**Why relevant:** Matched for **Agent & Tool Use** via license unknown (may not be commercial), task match: text-generation.
+
+---
+
+
+
+### [seanlab007/Ergo](https://huggingface.co/seanlab007/Ergo)
+**Author:** seanlab007  
+**Task:** text generation / language modelling  
+**License:** `other` ❓ license not confirmed  
+**Published:** 2026-12-30  
+**Languages:** en  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `ergo`, `text-generation`, `conversational`, `moe`, `coding`, `eval-results`, `endpoints_compatible`, `8-bit`  
+
+**Why relevant:** Matched for **Agent & Tool Use** via license unknown (may not be commercial), task match: text-generation, tag match: coding, quantized.
+
+---
+
+
+
+### [ggufvault/MiniCPM5-15B-A2.5B-SFT-i1-GGUF](https://huggingface.co/ggufvault/MiniCPM5-15B-A2.5B-SFT-i1-GGUF)
+**Author:** ggufvault  
+**Task:** text generation / language modelling  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-12-30  
+**Languages:** en, zh  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `gguf`, `quantized`, `llama.cpp`, `ollama`, `lmstudio`, `text-generation`, `imatrix`, `iq4_nl`  
+
+**Why relevant:** Matched for **Agent & Tool Use** via commercial license, task match: text-generation, tag match: code, gguf, quantized. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [AXERA-TECH/Gemma-4-26B-A4B-it-AX8860-llama.cpp](https://huggingface.co/AXERA-TECH/Gemma-4-26B-A4B-it-AX8860-llama.cpp)
+**Author:** AXERA-TECH  
+**Task:** image text to text  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-12-30  
+**Languages:** en, zh, multilingual  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `llama.cpp`, `gguf`, `axera`, `ax8860`, `ax8860p`, `gemma4`, `multimodal`, `moe`  
+
+**Why relevant:** Matched for **Agent & Tool Use** via commercial license, tag match: multimodal, gguf, quantized. Capabilities: multimodal / vision capability; available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [Lotargo/Qwen4-35B-A3B-SM75-Pack](https://huggingface.co/Lotargo/Qwen4-35B-A3B-SM75-Pack)
+**Author:** Lotargo  
+**Task:** general  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Size:** ~3B (from model name)  
+**Published:** 2026-12-30  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `gguf`, `qwen4`, `moe`, `sm75`, `turing`, `strata`, `quantization`, `endpoints_compatible`  
 
 **Why relevant:** Matched for **Agent & Tool Use** via commercial license, tag match: gguf, quantized. Capabilities: available in quantized/offline-friendly formats.
 
@@ -1379,45 +884,252 @@
 
 
 
-### [rexmhall09/tintype](https://huggingface.co/rexmhall09/tintype)
-**Author:** rexmhall09  
-**Task:** general  
+### [AMAImediacom/Qwen3.5-35B-A3B-MiniCPM-o-5_5-MLX-fp16](https://huggingface.co/AMAImediacom/Qwen3.5-35B-A3B-MiniCPM-o-5_5-MLX-fp16)
+**Author:** AMAImediacom  
+**Task:** any to any  
 **License:** `apache-2.0` ✅ commercial use allowed  
+**Size:** ~3B (from model name)  
+**Published:** 2026-12-30  
+**Languages:** en, zh  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `onnx`, `minicpmo`, `feature-extraction`, `minicpm-o`, `minicpm-v`, `multimodal`, `full-duplex`, `omni-agent`  
+
+**Why relevant:** Matched for **Agent & Tool Use** via commercial license, tag match: code, multimodal, agent. Capabilities: multimodal / vision capability; available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [gulucaptain/Camera-Coding-2](https://huggingface.co/gulucaptain/Camera-Coding-2)
+**Author:** gulucaptain  
+**Task:** robotics  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-12-30  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `robotics`  
+
+**Why relevant:** Matched for **Agent & Tool Use** via commercial license, tag match: coding (name).
+
+---
+
+
+
+### [salahbadd/yemai-llm-rag](https://huggingface.co/salahbadd/yemai-llm-rag)
+**Author:** salahbadd  
+**Task:** text generation / language modelling  
+**License:** `unspecified` ❓ license not confirmed  
+**Published:** 2026-12-30  
+**Languages:** ar, arq, fr  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `peft`, `lora`, `rag`, `retrieval-augmented-generation`, `algerian-arabic`, `darija`, `maternal-health`, `child-health`  
+
+**Why relevant:** Matched for **Agent & Tool Use** via license unknown (may not be commercial), task match: text-generation. Capabilities: designed for RAG / retrieval use cases.
+
+---
+
+
+
+### [smoothovalrock/Gemma-4-13B-A4B-Plato-v2-8GB-UD-IQ2_XXS-GGUF](https://huggingface.co/smoothovalrock/Gemma-4-13B-A4B-Plato-v2-8GB-UD-IQ2_XXS-GGUF)
+**Author:** smoothovalrock  
+**Task:** image text to text  
+**License:** `other` ❓ license not confirmed  
+**Size:** ~3B (from model name)  
 **Published:** 2026-12-30  
 **Languages:** en  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `onnx`, `tintype`, `text-diffusion`, `masked-diffusion`, `creative-writing`, `infilling`, `custom_code`, `endpoints_compatible`  
+**Tags:** `gguf`, `quantized`, `ollama`, `lmstudio`, `llama.cpp`, `8gb-vram`, `12gb-vram`, `gemma4`  
 
-**Why relevant:** Matched for **Agent & Tool Use** via commercial license, tag match: code. Capabilities: available in quantized/offline-friendly formats.
+**Why relevant:** Matched for **Agent & Tool Use** via license unknown (may not be commercial), tag match: coding, gguf, quantized. Capabilities: available in quantized/offline-friendly formats.
 
 ---
 
 
 
-### [proxiesspears2c/MyAwesomeModel-TestRepo](https://huggingface.co/proxiesspears2c/MyAwesomeModel-TestRepo)
-**Author:** proxiesspears2c  
-**Task:** feature extraction / embedding generation  
+### [Huan111111/Dendron](https://huggingface.co/Huan111111/Dendron)
+**Author:** Huan111111  
+**Task:** text generation / language modelling  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-12-30  
+**Languages:** en, zh  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `dendron`, `liquid-neural-networks`, `gated-linear-rnn`, `active-dendrites`, `predictive-coding`, `triton`, `qwen3.5`, `hybrid-transformer`  
+
+**Why relevant:** Matched for **Agent & Tool Use** via commercial license, task match: text-generation, tag match: coding.
+
+---
+
+
+
+### [Mia-AiLab/NemoChonk-Flash-422B-A24B-Preview-FITQ2-DERISKED-3.4bpw-no-zeros](https://huggingface.co/Mia-AiLab/NemoChonk-Flash-422B-A24B-Preview-FITQ2-DERISKED-3.4bpw-no-zeros)
+**Author:** Mia-AiLab  
+**Task:** image text to text  
+**License:** `other` ❓ license not confirmed  
+**Size:** ~22B (from model name)  
+**Published:** 2026-12-30  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `fitq`, `nemochonk`, `fitq2`, `quantized`, `derisked`, `mistral`, `moe`, `multimodality`  
+
+**Why relevant:** Matched for **Agent & Tool Use** via license unknown (may not be commercial), tag match: multimodal, quantized. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [CatGames228/cat-gguf](https://huggingface.co/CatGames228/cat-gguf)
+**Author:** CatGames228  
+**Task:** general  
+**License:** `unspecified` ❓ license not confirmed  
+**Published:** 2026-12-30  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `gguf`, `endpoints_compatible`, `conversational`  
+
+**Why relevant:** Matched for **Agent & Tool Use** via license unknown (may not be commercial), tag match: gguf. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [AXERA-TECH/MedGemma-2-26B-A4B-it-AX8860-llama.cpp](https://huggingface.co/AXERA-TECH/MedGemma-2-26B-A4B-it-AX8860-llama.cpp)
+**Author:** AXERA-TECH  
+**Task:** image text to text  
+**License:** `other` ❓ license not confirmed  
+**Published:** 2026-12-30  
+**Languages:** en, zh, multilingual  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `llama.cpp`, `gguf`, `axera`, `ax8860`, `ax8860p`, `gemma4`, `medgemma`, `medical`  
+
+**Why relevant:** Matched for **Agent & Tool Use** via license unknown (may not be commercial), tag match: multimodal, gguf, quantized. Capabilities: multimodal / vision capability; available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [FrodoBagginz/Ministral-3-3B-DGT-GGUF](https://huggingface.co/FrodoBagginz/Ministral-3-3B-DGT-GGUF)
+**Author:** FrodoBagginz  
+**Task:** general  
+**License:** `unspecified` ❓ license not confirmed  
+**Size:** ~3B (from model name)  
+**Published:** 2026-12-30  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `gguf`, `mistral3`, `llama.cpp`, `llama-cpp`, `unsloth`, `vision-language-model`, `endpoints_compatible`, `conversational`  
+
+**Why relevant:** Matched for **Agent & Tool Use** via license unknown (may not be commercial), tag match: vision, gguf. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [CodeRobo/Alchemist-DataSelection-Repro](https://huggingface.co/CodeRobo/Alchemist-DataSelection-Repro)
+**Author:** CodeRobo  
+**Task:** text to image  
+**License:** `unspecified` ❓ license not confirmed  
+**Published:** 2026-12-30  
+**Languages:** zh, en  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `alchemist`, `data-selection`, `text-to-image`, `reproducibility`, `star`, `flux`, `zh`  
+
+**Why relevant:** Matched for **Agent & Tool Use** via license unknown (may not be commercial), tag match: code (name).
+
+---
+
+
+
+### [ggufvault/MiniCPM-V-4.6-Thinking-i1-GGUF](https://huggingface.co/ggufvault/MiniCPM-V-4.6-Thinking-i1-GGUF)
+**Author:** ggufvault  
+**Task:** image text to text  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-12-30  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `gguf`, `quantized`, `llama.cpp`, `multimodal`, `vision`, `mmproj`, `imatrix`, `iq4_nl`  
+
+**Why relevant:** Matched for **Agent & Tool Use** via commercial license, tag match: vision, multimodal, gguf, quantized. Capabilities: multimodal / vision capability; available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [qwegnai/OCC-4B-QWP_8](https://huggingface.co/qwegnai/OCC-4B-QWP_8)
+**Author:** qwegnai  
+**Task:** image text to text  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-12-30  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `qwegn`, `qwen3_5`, `qwp1`, `apple-silicon`, `metal4`, `hq8`, `multimodal`, `tool-calling`  
+
+**Why relevant:** Matched for **Agent & Tool Use** via commercial license, tag match: coding, multimodal, quantized. Capabilities: multimodal / vision capability.
+
+---
+
+
+
+### [CodeRobo/videotimemachine](https://huggingface.co/CodeRobo/videotimemachine)
+**Author:** CodeRobo  
+**Task:** general  
+**License:** `unspecified` ❓ license not confirmed  
+**Published:** 2026-12-30  
+**Languages:** en, zh  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `video-editing`, `reproducibility`, `research-code`, `zh`  
+
+**Why relevant:** Matched for **Agent & Tool Use** via license unknown (may not be commercial), tag match: code.
+
+---
+
+
+
+### [BastionLab/bastion-decision](https://huggingface.co/BastionLab/bastion-decision)
+**Author:** BastionLab  
+**Task:** text classification  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-12-30  
+**Languages:** en, pl, de, fr, es  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `onnx`, `ai-security`, `agent-security`, `guardrail`, `mcp-security`, `hitl`, `int8`, `multilingual`  
+
+**Why relevant:** Matched for **Agent & Tool Use** via commercial license, tag match: quantized, agent. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [shak3008/PilotGate-NLI](https://huggingface.co/shak3008/PilotGate-NLI)
+**Author:** shak3008  
+**Task:** text classification  
+**License:** `unspecified` ❓ license not confirmed  
+**Published:** 2026-12-30  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `modernbert`, `text-classification`, `text-embeddings-inference`, `endpoints_compatible`  
+
+**Why relevant:** Matched for **Agent & Tool Use** via license unknown (may not be commercial), tag match: embeddings, embedding.
+
+---
+
+
+
+### [seanlab007/Ace-Step1.5](https://huggingface.co/seanlab007/Ace-Step1.5)
+**Author:** seanlab007  
+**Task:** text to audio  
 **License:** `mit` ✅ commercial use allowed  
 **Published:** 2026-12-30  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
+**Tags:** `diffusers`, `acestep`, `feature-extraction`, `audio`, `music`, `text2music`, `text-to-audio`, `custom_code`  
 
-**Why relevant:** Matched for **Agent & Tool Use** via commercial license, task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
+**Why relevant:** Matched for **Agent & Tool Use** via commercial license, tag match: code.
 
 ---
 
 
 
-### [TheCluster/Sage-A1.5-27B-oQ4e-mtp](https://huggingface.co/TheCluster/Sage-A1.5-27B-oQ4e-mtp)
-**Author:** TheCluster  
-**Task:** image text to text  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Size:** ~7B (from model name)  
+### [sushobhanp/qwen3-8b-academic-gguf](https://huggingface.co/sushobhanp/qwen3-8b-academic-gguf)
+**Author:** sushobhanp  
+**Task:** general  
+**License:** `unspecified` ❓ license not confirmed  
+**Size:** ~8B (from model name)  
 **Published:** 2026-12-30  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `mlx`, `qwen3_5`, `oq`, `quantized`, `mtp`, `agentic`, `code`, `tool-use`  
+**Tags:** `gguf`, `qwen3`, `llama.cpp`, `llama-cpp`, `unsloth`, `endpoints_compatible`, `conversational`  
 
-**Why relevant:** Matched for **Agent & Tool Use** via commercial license, tag match: tool-use, code, quantized, agent. Capabilities: supports tool/function calling; strong code generation capability; available in quantized/offline-friendly formats.
+**Why relevant:** Matched for **Agent & Tool Use** via license unknown (may not be commercial), tag match: gguf. Capabilities: available in quantized/offline-friendly formats.
 
 
 
@@ -1425,4 +1137,4 @@
 
 ---
 
-*Generated by [model-tracker](https://github.com/busebircan/model-tracker) · 2026-12-30 05:48 UTC*
+*Generated by [model-tracker](https://github.com/busebircan/model-tracker) · 2026-12-30 13:56 UTC*
