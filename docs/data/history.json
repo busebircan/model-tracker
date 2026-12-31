@@ -34336,6 +34336,101 @@
           ]
         }
       }
+    },
+    {
+      "run_at": "2026-12-31T14:59:49.657020+00:00",
+      "profiles": {
+        "agent_and_tool": {
+          "model_count": 82,
+          "top_tags": [
+            "region:us",
+            "safetensors",
+            "conversational",
+            "endpoints_compatible",
+            "transformers",
+            "image-text-to-text",
+            "gguf",
+            "en",
+            "text-generation",
+            "trl"
+          ]
+        },
+        "vision_and_edge": {
+          "model_count": 59,
+          "top_tags": [
+            "region:us",
+            "gguf",
+            "en",
+            "endpoints_compatible",
+            "safetensors",
+            "conversational",
+            "onnx",
+            "transformers",
+            "llama.cpp",
+            "text-generation"
+          ]
+        },
+        "ie_supply_chain": {
+          "model_count": 36,
+          "top_tags": [
+            "region:us",
+            "safetensors",
+            "text-generation",
+            "en",
+            "conversational",
+            "transformers",
+            "peft",
+            "image-text-to-text",
+            "custom_code",
+            "endpoints_compatible"
+          ]
+        },
+        "rag_general": {
+          "model_count": 9,
+          "top_tags": [
+            "region:us",
+            "pytorch",
+            "feature-extraction",
+            "endpoints_compatible",
+            "transformers",
+            "bert",
+            "en",
+            "muse_glimmer",
+            "muse-glimmer",
+            "muse-1.5"
+          ]
+        },
+        "personal_research": {
+          "model_count": 41,
+          "top_tags": [
+            "region:us",
+            "safetensors",
+            "text-generation",
+            "en",
+            "conversational",
+            "pytorch",
+            "learning-without-clocks",
+            "clock-free-events",
+            "peft",
+            "transformers"
+          ]
+        },
+        "safety_security": {
+          "model_count": 47,
+          "top_tags": [
+            "region:us",
+            "endpoints_compatible",
+            "safetensors",
+            "transformers",
+            "conversational",
+            "image-text-to-text",
+            "gguf",
+            "trl",
+            "text-generation-inference",
+            "generated_from_trainer"
+          ]
+        }
+      }
     }
   ]
 }
