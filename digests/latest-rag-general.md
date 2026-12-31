@@ -1,7 +1,7 @@
 # Model Tracker Digest — Retrieval & Embeddings
 
 **Date:** 2026-12-31  
-**Run timestamp:** 2026-12-31 14:11 UTC  
+**Run timestamp:** 2026-12-31 21:16 UTC  
 **Profile:** Retrieval & Embeddings  
 **Description:** Embeddings, rerankers, long-context, chunking-friendly models for RAG pipelines  
 **License filter:** All licenses (no restriction)  
@@ -11,12 +11,55 @@
 
 
 
-### [inference-storage-7x/v2-42283047264943729371930184222322](https://huggingface.co/inference-storage-7x/v2-42283047264943729371930184222322)
-**Author:** inference-storage-7x  
-**Task:** general  
+### [chengze79/MyAwesomeModel-TestRepo](https://huggingface.co/chengze79/MyAwesomeModel-TestRepo)
+**Author:** chengze79  
+**Task:** feature extraction / embedding generation  
 **License:** `mit` ✅ commercial use allowed  
 **Published:** 2026-12-31  
 **Popularity:** 0 downloads · 0 likes  
+**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
+
+**Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
+
+---
+
+
+
+### [Jomanne3/MyAwesomeModel-TestRepo](https://huggingface.co/Jomanne3/MyAwesomeModel-TestRepo)
+**Author:** Jomanne3  
+**Task:** feature extraction / embedding generation  
+**License:** `mit` ✅ commercial use allowed  
+**Published:** 2026-12-31  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
+
+**Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
+
+---
+
+
+
+### [tagoreagent/MyAwesomeModel-TestRepo](https://huggingface.co/tagoreagent/MyAwesomeModel-TestRepo)
+**Author:** tagoreagent  
+**Task:** feature extraction / embedding generation  
+**License:** `mit` ✅ commercial use allowed  
+**Published:** 2026-12-31  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
+
+**Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
+
+---
+
+
+
+### [SLM-Records/SupraLabs__SupraGDN-5M](https://huggingface.co/SLM-Records/SupraLabs__SupraGDN-5M)
+**Author:** SLM-Records  
+**Task:** general  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-12-31  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `gatedflow`, `custom_code`  
 
 **Why relevant:** Matched for **Retrieval & Embeddings** via tag match: rag (name).
 
@@ -24,115 +67,74 @@
 
 
 
-### [howie92/MyAwesomeModel-TestRepo](https://huggingface.co/howie92/MyAwesomeModel-TestRepo)
-**Author:** howie92  
-**Task:** feature extraction / embedding generation  
-**License:** `mit` ✅ commercial use allowed  
-**Published:** 2026-12-31  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
-
----
-
-
-
-### [yugeshkarunamurthy/Larva](https://huggingface.co/yugeshkarunamurthy/Larva)
-**Author:** yugeshkarunamurthy  
-**Task:** text classification  
+### [SLM-Records/BananaMind__BananaMind-2.1-Pico-Preview](https://huggingface.co/SLM-Records/BananaMind__BananaMind-2.1-Pico-Preview)
+**Author:** SLM-Records  
+**Task:** text generation / language modelling  
 **License:** `apache-2.0` ✅ commercial use allowed  
 **Published:** 2026-12-31  
 **Languages:** en  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `larva`, `system-one`, `non-autoregressive`, `typed-decisions`, `cross-encoder`, `byte-level`, `quantization`, `bitnet`  
+**Tags:** `bananamind21_test`, `text-generation`, `causal-lm`, `language-model`, `base-model`, `small-language-model`, `bananamind`, `bananamind2`  
 
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: cross-encoder.
+**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embedding.
 
 ---
 
 
 
-### [codexofc/kept-embedding-v1](https://huggingface.co/codexofc/kept-embedding-v1)
-**Author:** codexofc  
-**Task:** feature extraction / embedding generation  
+### [timm/naflexvit_huge_patch16_radio_v5.c_radio](https://huggingface.co/timm/naflexvit_huge_patch16_radio_v5.c_radio)
+**Author:** timm  
+**Task:** image feature extraction / visual embeddings  
+**License:** `other` ❓ license not confirmed  
+**Published:** 2026-12-31  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `timm`, `image-feature-extraction`  
+
+**Why relevant:** Matched for **Retrieval & Embeddings** via task match: image-feature-extraction.
+
+---
+
+
+
+### [timm/naflexvit_base_patch16_radio_v5.c_radio](https://huggingface.co/timm/naflexvit_base_patch16_radio_v5.c_radio)
+**Author:** timm  
+**Task:** image feature extraction / visual embeddings  
+**License:** `other` ❓ license not confirmed  
+**Published:** 2026-12-31  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `timm`, `image-feature-extraction`  
+
+**Why relevant:** Matched for **Retrieval & Embeddings** via task match: image-feature-extraction.
+
+---
+
+
+
+### [SLM-Records/GODELEV__Rose-Pro](https://huggingface.co/SLM-Records/GODELEV__Rose-Pro)
+**Author:** SLM-Records  
+**Task:** text generation / language modelling  
 **License:** `apache-2.0` ✅ commercial use allowed  
 **Published:** 2026-12-31  
-**Languages:** en, fr  
+**Languages:** en  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `onnx`, `retrieval`, `sparse-encoder`, `code`, `feature-extraction`, `fr`, `dataset:HuggingFaceFW/fineweb`, `dataset:HuggingFaceFW/fineweb-2`  
+**Tags:** `rose_x1`, `rose`, `custom_arch`, `refresh_gates`, `original_token_embeddings_reinjection`, `150M_param`, `80B_token_pretrained`, `Pretrained_from_scratch`  
 
-**Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction, tag match: embedding, retrieval. Capabilities: strong code generation capability; available in quantized/offline-friendly formats; designed for RAG / retrieval use cases; produces dense embeddings for semantic search.
+**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embeddings, embedding.
 
 ---
 
 
 
-### [exaone-share/MyAwesomeModel-TestRepo](https://huggingface.co/exaone-share/MyAwesomeModel-TestRepo)
-**Author:** exaone-share  
-**Task:** feature extraction / embedding generation  
-**License:** `mit` ✅ commercial use allowed  
-**Published:** 2026-12-31  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
-
----
-
-
-
-### [makkzone/makkzone-reranker-4b](https://huggingface.co/makkzone/makkzone-reranker-4b)
-**Author:** makkzone  
-**Task:** general  
-**License:** `unspecified` ❓ license not confirmed  
-**Published:** 2026-12-31  
-**Popularity:** 0 downloads · 0 likes  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: reranker (name).
-
----
-
-
-
-### [AnVill17/distillrag-grader-qwen3-1.7b-gguf](https://huggingface.co/AnVill17/distillrag-grader-qwen3-1.7b-gguf)
-**Author:** AnVill17  
-**Task:** general  
-**License:** `unspecified` ❓ license not confirmed  
-**Size:** ~7B (from model name)  
-**Published:** 2026-12-31  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `qwen3`, `llama.cpp`, `llama-cpp`, `unsloth`, `endpoints_compatible`, `conversational`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: rag (name). Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [ciruai/Muse-Glimmer-1.5-30B-Unbound-Ciru-CROWN](https://huggingface.co/ciruai/Muse-Glimmer-1.5-30B-Unbound-Ciru-CROWN)
-**Author:** ciruai  
-**Task:** image text to text  
+### [SLM-Records/SupraLabs__Supra-1.5-50M-base-exp](https://huggingface.co/SLM-Records/SupraLabs__Supra-1.5-50M-base-exp)
+**Author:** SLM-Records  
+**Task:** text generation / language modelling  
 **License:** `apache-2.0` ✅ commercial use allowed  
 **Published:** 2026-12-31  
+**Languages:** en  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `muse_glimmer`, `muse-glimmer`, `muse-1.5`, `unbound`, `uncensored`, `abliterated`, `nokeep-labs`, `quantized`  
+**Tags:** `llama`, `text-generation`, `supra`, `supra-1.5`, `50m`, `base`, `continued-pretraining`, `long-context`  
 
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: long-context. Capabilities: multimodal / vision capability; available in quantized/offline-friendly formats.
-
----
-
-
-
-### [ciruai/Muse-Glimmer-1.5-30B-Unbound-Ciru-MASTERCLASS](https://huggingface.co/ciruai/Muse-Glimmer-1.5-30B-Unbound-Ciru-MASTERCLASS)
-**Author:** ciruai  
-**Task:** image text to text  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-12-31  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `muse_glimmer`, `muse-glimmer`, `muse-1.5`, `unbound`, `uncensored`, `abliterated`, `nokeep-labs`, `quantized`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: long-context. Capabilities: multimodal / vision capability; available in quantized/offline-friendly formats.
+**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: long-context.
 
 
 
@@ -140,4 +142,4 @@
 
 ---
 
-*Generated by [model-tracker](https://github.com/busebircan/model-tracker) · 2026-12-31 14:11 UTC*
+*Generated by [model-tracker](https://github.com/busebircan/model-tracker) · 2026-12-31 21:16 UTC*
