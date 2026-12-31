@@ -1,14 +1,325 @@
 {
   "profile": "rag_general",
   "display_name": "Retrieval & Embeddings",
-  "run_at": "2026-12-30T21:08:55.570099+00:00",
-  "model_count": 9,
+  "run_at": "2026-12-31T05:50:25.991684+00:00",
+  "model_count": 13,
   "models": [
+    {
+      "id": "lilrag10/qwen2-vl-2b-latex-ocr",
+      "author": "lilrag10",
+      "name": "qwen2-vl-2b-latex-ocr",
+      "created_at": "2026-12-31T05:39:38+00:00",
+      "last_modified": null,
+      "pipeline_tag": "image-text-to-text",
+      "tags": [
+        "safetensors",
+        "qwen2_vl",
+        "vision-language",
+        "qlora",
+        "latex",
+        "ocr",
+        "math",
+        "qwen2-vl",
+        "image-text-to-text",
+        "conversational",
+        "en",
+        "dataset:unsloth/LaTeX_OCR",
+        "base_model:Qwen/Qwen2-VL-2B-Instruct",
+        "base_model:finetune:Qwen/Qwen2-VL-2B-Instruct",
+        "license:apache-2.0",
+        "region:us"
+      ],
+      "license": "apache-2.0",
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/lilrag10/qwen2-vl-2b-latex-ocr",
+      "description": null,
+      "languages": [
+        "en"
+      ],
+      "datasets": [],
+      "is_commercial": true,
+      "profile_match_reasons": [
+        "tag match: rag (name)"
+      ]
+    },
+    {
+      "id": "njutbao3/industrial-net-embed-06b-mlx-fp16",
+      "author": "njutbao3",
+      "name": "industrial-net-embed-06b-mlx-fp16",
+      "created_at": "2026-12-31T05:28:59+00:00",
+      "last_modified": null,
+      "pipeline_tag": "feature-extraction",
+      "tags": [
+        "mlx",
+        "safetensors",
+        "qwen3",
+        "embedding",
+        "industrial-networking",
+        "bilingual",
+        "zh-en",
+        "fp16",
+        "mrl",
+        "feature-extraction",
+        "zh",
+        "en",
+        "base_model:Qwen/Qwen3-Embedding-0.6B",
+        "base_model:finetune:Qwen/Qwen3-Embedding-0.6B",
+        "license:apache-2.0",
+        "region:us"
+      ],
+      "license": "apache-2.0",
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/njutbao3/industrial-net-embed-06b-mlx-fp16",
+      "description": null,
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "datasets": [],
+      "is_commercial": true,
+      "profile_match_reasons": [
+        "task match: feature-extraction",
+        "tag match: embedding"
+      ]
+    },
+    {
+      "id": "aio-toolathlon-rsi/MyAwesomeModel-TestRepo",
+      "author": "aio-toolathlon-rsi",
+      "name": "MyAwesomeModel-TestRepo",
+      "created_at": "2026-12-31T05:28:03+00:00",
+      "last_modified": null,
+      "pipeline_tag": "feature-extraction",
+      "tags": [
+        "transformers",
+        "pytorch",
+        "bert",
+        "feature-extraction",
+        "license:mit",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "license": "mit",
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/aio-toolathlon-rsi/MyAwesomeModel-TestRepo",
+      "description": null,
+      "languages": [],
+      "datasets": [],
+      "is_commercial": true,
+      "profile_match_reasons": [
+        "task match: feature-extraction"
+      ]
+    },
+    {
+      "id": "Apostate-Research/Witness-0.6B",
+      "author": "Apostate-Research",
+      "name": "Witness-0.6B",
+      "created_at": "2026-12-31T05:24:10+00:00",
+      "last_modified": null,
+      "pipeline_tag": "text-classification",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "qwen3",
+        "text-classification",
+        "evidence",
+        "local",
+        "experimental",
+        "en",
+        "dataset:Apostate-Research/Witness",
+        "dataset:rajpurkar/squad_v2",
+        "base_model:Qwen/Qwen3-Reranker-0.6B",
+        "base_model:finetune:Qwen/Qwen3-Reranker-0.6B",
+        "license:apache-2.0",
+        "text-embeddings-inference",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "license": "apache-2.0",
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/Apostate-Research/Witness-0.6B",
+      "description": null,
+      "languages": [
+        "en"
+      ],
+      "datasets": [],
+      "is_commercial": true,
+      "profile_match_reasons": [
+        "tag match: embeddings, embedding, reranker"
+      ]
+    },
+    {
+      "id": "studio-rizi/Sekhmet-0.4-beta-Code-VL-BF16",
+      "author": "studio-rizi",
+      "name": "Sekhmet-0.4-beta-Code-VL-BF16",
+      "created_at": "2026-12-31T05:22:07+00:00",
+      "last_modified": null,
+      "pipeline_tag": "image-text-to-text",
+      "tags": [
+        "mlx",
+        "safetensors",
+        "qwen3_5",
+        "qwen3.5",
+        "vision-language",
+        "code",
+        "mtp",
+        "sekhmet",
+        "bf16",
+        "image-text-to-text",
+        "conversational",
+        "en",
+        "ja",
+        "base_model:ragilispec/Sekhmet-0.3-beta-Code-VL-MTP-BF16",
+        "base_model:finetune:ragilispec/Sekhmet-0.3-beta-Code-VL-MTP-BF16",
+        "license:mit",
+        "region:us"
+      ],
+      "license": "mit",
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/studio-rizi/Sekhmet-0.4-beta-Code-VL-BF16",
+      "description": null,
+      "languages": [
+        "en",
+        "ja"
+      ],
+      "datasets": [],
+      "is_commercial": true,
+      "profile_match_reasons": [
+        "tag match: rag"
+      ]
+    },
+    {
+      "id": "studio-rizi/Sekhmet-0.4-beta-Code-VL-oQ6e-mtp",
+      "author": "studio-rizi",
+      "name": "Sekhmet-0.4-beta-Code-VL-oQ6e-mtp",
+      "created_at": "2026-12-31T05:22:06+00:00",
+      "last_modified": null,
+      "pipeline_tag": "image-text-to-text",
+      "tags": [
+        "mlx",
+        "safetensors",
+        "qwen3_5",
+        "qwen3.5",
+        "vision-language",
+        "code",
+        "mtp",
+        "sekhmet",
+        "oq6e",
+        "omlx",
+        "6-bit",
+        "image-text-to-text",
+        "conversational",
+        "en",
+        "ja",
+        "base_model:ragilispec/Sekhmet-0.3-beta-Code-VL-MTP-BF16",
+        "base_model:quantized:ragilispec/Sekhmet-0.3-beta-Code-VL-MTP-BF16",
+        "license:mit",
+        "region:us"
+      ],
+      "license": "mit",
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/studio-rizi/Sekhmet-0.4-beta-Code-VL-oQ6e-mtp",
+      "description": null,
+      "languages": [
+        "en",
+        "ja"
+      ],
+      "datasets": [],
+      "is_commercial": true,
+      "profile_match_reasons": [
+        "tag match: rag"
+      ]
+    },
+    {
+      "id": "studio-rizi/Sekhmet-0.4-beta-Code-VL-oQ4e-mtp",
+      "author": "studio-rizi",
+      "name": "Sekhmet-0.4-beta-Code-VL-oQ4e-mtp",
+      "created_at": "2026-12-31T05:22:05+00:00",
+      "last_modified": null,
+      "pipeline_tag": "image-text-to-text",
+      "tags": [
+        "mlx",
+        "safetensors",
+        "qwen3_5",
+        "qwen3.5",
+        "vision-language",
+        "code",
+        "mtp",
+        "sekhmet",
+        "oq4e",
+        "omlx",
+        "4-bit",
+        "image-text-to-text",
+        "conversational",
+        "en",
+        "ja",
+        "base_model:ragilispec/Sekhmet-0.3-beta-Code-VL-MTP-BF16",
+        "base_model:quantized:ragilispec/Sekhmet-0.3-beta-Code-VL-MTP-BF16",
+        "license:mit",
+        "region:us"
+      ],
+      "license": "mit",
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/studio-rizi/Sekhmet-0.4-beta-Code-VL-oQ4e-mtp",
+      "description": null,
+      "languages": [
+        "en",
+        "ja"
+      ],
+      "datasets": [],
+      "is_commercial": true,
+      "profile_match_reasons": [
+        "tag match: rag"
+      ]
+    },
+    {
+      "id": "hiteshjha24/deberta-v3-small-prompt-injection-firewall",
+      "author": "hiteshjha24",
+      "name": "deberta-v3-small-prompt-injection-firewall",
+      "created_at": "2026-12-31T05:22:00+00:00",
+      "last_modified": null,
+      "pipeline_tag": "text-classification",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "deberta-v2",
+        "text-classification",
+        "arxiv:1910.09700",
+        "text-embeddings-inference",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "license": null,
+      "downloads": 0,
+      "likes": 1,
+      "params_billions": null,
+      "url": "https://huggingface.co/hiteshjha24/deberta-v3-small-prompt-injection-firewall",
+      "description": null,
+      "languages": [],
+      "datasets": [],
+      "is_commercial": null,
+      "profile_match_reasons": [
+        "tag match: embeddings, embedding"
+      ]
+    },
     {
       "id": "ToolathlonBot/MyAwesomeModel-TestRepo",
       "author": "ToolathlonBot",
       "name": "MyAwesomeModel-TestRepo",
-      "created_at": "2026-12-30T20:48:30+00:00",
+      "created_at": "2026-12-31T05:20:08+00:00",
       "last_modified": null,
       "pipeline_tag": "feature-extraction",
       "tags": [
@@ -34,158 +345,10 @@
       ]
     },
     {
-      "id": "matrixportalx/mage-flow-turbo-npu",
-      "author": "matrixportalx",
-      "name": "mage-flow-turbo-npu",
-      "created_at": "2026-12-30T20:44:47+00:00",
-      "last_modified": null,
-      "pipeline_tag": null,
-      "tags": [
-        "gguf",
-        "stable-diffusion.cpp",
-        "snapdragon",
-        "license:mit",
-        "region:us"
-      ],
-      "license": "mit",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/matrixportalx/mage-flow-turbo-npu",
-      "description": null,
-      "languages": [],
-      "datasets": [],
-      "is_commercial": true,
-      "profile_match_reasons": [
-        "tag match: rag"
-      ]
-    },
-    {
-      "id": "Xylolabs/WeMM-Embedding-Omni-35B-A3B-MLX-8bit",
-      "author": "Xylolabs",
-      "name": "WeMM-Embedding-Omni-35B-A3B-MLX-8bit",
-      "created_at": "2026-12-30T20:36:07+00:00",
-      "last_modified": null,
-      "pipeline_tag": "feature-extraction",
-      "tags": [
-        "mlx",
-        "safetensors",
-        "qwen3_5_moe",
-        "embedding",
-        "mrl",
-        "quantized",
-        "feature-extraction",
-        "base_model:tencent/WeMM-Embedding-Omni-35B-A3B",
-        "base_model:quantized:tencent/WeMM-Embedding-Omni-35B-A3B",
-        "license:apache-2.0",
-        "region:us"
-      ],
-      "license": "apache-2.0",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/Xylolabs/WeMM-Embedding-Omni-35B-A3B-MLX-8bit",
-      "description": null,
-      "languages": [],
-      "datasets": [],
-      "is_commercial": true,
-      "profile_match_reasons": [
-        "task match: feature-extraction",
-        "tag match: embedding"
-      ]
-    },
-    {
-      "id": "nandakishorm/srishti-qwen3.5-4b",
-      "author": "nandakishorm",
-      "name": "srishti-qwen3.5-4b",
-      "created_at": "2026-12-30T20:28:46+00:00",
-      "last_modified": null,
-      "pipeline_tag": "text-generation",
-      "tags": [
-        "srishti",
-        "quantization",
-        "cpu",
-        "simd",
-        "continuous-learning",
-        "speculative-decoding",
-        "multi-token-prediction",
-        "qwen3.5",
-        "long-context",
-        "text-generation",
-        "en",
-        "multilingual",
-        "base_model:Qwen/Qwen3.5-4B",
-        "base_model:finetune:Qwen/Qwen3.5-4B",
-        "license:apache-2.0",
-        "region:us"
-      ],
-      "license": "apache-2.0",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/nandakishorm/srishti-qwen3.5-4b",
-      "description": null,
-      "languages": [
-        "en",
-        "multilingual"
-      ],
-      "datasets": [],
-      "is_commercial": true,
-      "profile_match_reasons": [
-        "tag match: long-context"
-      ]
-    },
-    {
-      "id": "mradermacher/MostasharQ-Gemma3-4B-Egyptian-Law-GGUF",
-      "author": "mradermacher",
-      "name": "MostasharQ-Gemma3-4B-Egyptian-Law-GGUF",
-      "created_at": "2026-12-30T20:01:30+00:00",
-      "last_modified": null,
-      "pipeline_tag": null,
-      "tags": [
-        "transformers",
-        "gguf",
-        "egyptian-law",
-        "arabic",
-        "egyptian-arabic",
-        "legal",
-        "legal-ai",
-        "gemma-3",
-        "unsloth",
-        "vllm",
-        "sft",
-        "rag",
-        "mostasharq",
-        "ar",
-        "arz",
-        "base_model:theg4br/MostasharQ-Gemma3-4B-Egyptian-Law",
-        "base_model:quantized:theg4br/MostasharQ-Gemma3-4B-Egyptian-Law",
-        "license:apache-2.0",
-        "endpoints_compatible",
-        "region:us",
-        "conversational"
-      ],
-      "license": "apache-2.0",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/mradermacher/MostasharQ-Gemma3-4B-Egyptian-Law-GGUF",
-      "description": null,
-      "languages": [
-        "ar",
-        "arz"
-      ],
-      "datasets": [],
-      "is_commercial": true,
-      "profile_match_reasons": [
-        "tag match: rag"
-      ]
-    },
-    {
-      "id": "lhz7891444/MyAwesomeModel-TestRepo",
-      "author": "lhz7891444",
+      "id": "ToolAthlon001/MyAwesomeModel-TestRepo",
+      "author": "ToolAthlon001",
       "name": "MyAwesomeModel-TestRepo",
-      "created_at": "2026-12-30T19:57:51+00:00",
+      "created_at": "2026-12-31T05:19:40+00:00",
       "last_modified": null,
       "pipeline_tag": "feature-extraction",
       "tags": [
@@ -201,7 +364,7 @@
       "downloads": 0,
       "likes": 0,
       "params_billions": null,
-      "url": "https://huggingface.co/lhz7891444/MyAwesomeModel-TestRepo",
+      "url": "https://huggingface.co/ToolAthlon001/MyAwesomeModel-TestRepo",
       "description": null,
       "languages": [],
       "datasets": [],
@@ -211,80 +374,21 @@
       ]
     },
     {
-      "id": "Yiming-M/PAVE",
-      "author": "Yiming-M",
-      "name": "PAVE",
-      "created_at": "2026-12-30T19:54:55+00:00",
+      "id": "sdivyanshu90/loophole-judge-model",
+      "author": "sdivyanshu90",
+      "name": "loophole-judge-model",
+      "created_at": "2026-12-31T05:11:52+00:00",
       "last_modified": null,
-      "pipeline_tag": "feature-extraction",
+      "pipeline_tag": "text-classification",
       "tags": [
-        "safetensors",
-        "medical-imaging",
-        "self-supervised-learning",
-        "feature-extraction",
-        "pytorch",
-        "base_model:timm/vit_base_patch16_dinov3.lvd1689m",
-        "base_model:finetune:timm/vit_base_patch16_dinov3.lvd1689m",
-        "license:other",
-        "region:us"
-      ],
-      "license": "other",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/Yiming-M/PAVE",
-      "description": null,
-      "languages": [],
-      "datasets": [],
-      "is_commercial": null,
-      "profile_match_reasons": [
-        "task match: feature-extraction"
-      ]
-    },
-    {
-      "id": "LyricBobby/MyAwesomeModel-TestRepo",
-      "author": "LyricBobby",
-      "name": "MyAwesomeModel-TestRepo",
-      "created_at": "2026-12-30T19:52:45+00:00",
-      "last_modified": null,
-      "pipeline_tag": "feature-extraction",
-      "tags": [
-        "transformers",
-        "pytorch",
-        "bert",
-        "feature-extraction",
-        "license:mit",
-        "endpoints_compatible",
-        "region:us"
-      ],
-      "license": "mit",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/LyricBobby/MyAwesomeModel-TestRepo",
-      "description": null,
-      "languages": [],
-      "datasets": [],
-      "is_commercial": true,
-      "profile_match_reasons": [
-        "task match: feature-extraction"
-      ]
-    },
-    {
-      "id": "bandr-ai/rageprompter",
-      "author": "bandr-ai",
-      "name": "rageprompter",
-      "created_at": "2026-12-30T19:40:34+00:00",
-      "last_modified": null,
-      "pipeline_tag": "text-to-speech",
-      "tags": [
-        "safetensors",
-        "voxcpm2",
-        "rageprompter",
-        "text-to-speech",
+        "code",
+        "verification",
+        "onnx",
+        "text-classification",
         "en",
-        "base_model:openbmb/VoxCPM2",
-        "base_model:finetune:openbmb/VoxCPM2",
+        "dataset:sdivyanshu90/loophole-judge-data",
+        "base_model:ibm-granite/granite-embedding-97m-multilingual-r2",
+        "base_model:finetune:ibm-granite/granite-embedding-97m-multilingual-r2",
         "license:apache-2.0",
         "region:us"
       ],
@@ -292,7 +396,7 @@
       "downloads": 0,
       "likes": 0,
       "params_billions": null,
-      "url": "https://huggingface.co/bandr-ai/rageprompter",
+      "url": "https://huggingface.co/sdivyanshu90/loophole-judge-model",
       "description": null,
       "languages": [
         "en"
@@ -300,7 +404,88 @@
       "datasets": [],
       "is_commercial": true,
       "profile_match_reasons": [
-        "tag match: rag"
+        "tag match: embedding"
+      ]
+    },
+    {
+      "id": "vrshali/gte-small",
+      "author": "vrshali",
+      "name": "gte-small",
+      "created_at": "2026-12-31T04:51:28+00:00",
+      "last_modified": null,
+      "pipeline_tag": "sentence-similarity",
+      "tags": [
+        "sentence-transformers",
+        "safetensors",
+        "bert",
+        "mteb",
+        "sentence-similarity",
+        "Sentence Transformers",
+        "en",
+        "arxiv:2308.03281",
+        "license:mit",
+        "model-index",
+        "text-embeddings-inference",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "license": "mit",
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/vrshali/gte-small",
+      "description": null,
+      "languages": [
+        "en"
+      ],
+      "datasets": [],
+      "is_commercial": true,
+      "profile_match_reasons": [
+        "task match: sentence-similarity",
+        "tag match: embeddings, embedding, sentence-transformers, mteb"
+      ]
+    },
+    {
+      "id": "AXERA-TECH/Qwen3-Embedding-0.6B-AX650-llama.cpp",
+      "author": "AXERA-TECH",
+      "name": "Qwen3-Embedding-0.6B-AX650-llama.cpp",
+      "created_at": "2026-12-31T04:40:29+00:00",
+      "last_modified": null,
+      "pipeline_tag": "feature-extraction",
+      "tags": [
+        "llama.cpp",
+        "gguf",
+        "axera",
+        "ax650",
+        "ax650n",
+        "qwen3-embedding",
+        "embeddings",
+        "feature-extraction",
+        "zh",
+        "en",
+        "multilingual",
+        "base_model:Qwen/Qwen3-Embedding-0.6B",
+        "base_model:quantized:Qwen/Qwen3-Embedding-0.6B",
+        "license:apache-2.0",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "license": "apache-2.0",
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/AXERA-TECH/Qwen3-Embedding-0.6B-AX650-llama.cpp",
+      "description": null,
+      "languages": [
+        "zh",
+        "en",
+        "multilingual"
+      ],
+      "datasets": [],
+      "is_commercial": true,
+      "profile_match_reasons": [
+        "task match: feature-extraction",
+        "tag match: embeddings, embedding"
       ]
     }
   ]
