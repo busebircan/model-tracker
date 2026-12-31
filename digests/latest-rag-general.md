@@ -1,24 +1,22 @@
 # Model Tracker Digest — Retrieval & Embeddings
 
 **Date:** 2026-12-31  
-**Run timestamp:** 2026-12-31 05:50 UTC  
+**Run timestamp:** 2026-12-31 14:11 UTC  
 **Profile:** Retrieval & Embeddings  
 **Description:** Embeddings, rerankers, long-context, chunking-friendly models for RAG pipelines  
 **License filter:** All licenses (no restriction)  
-**New models found:** 13
+**New models found:** 9
 
 ---
 
 
 
-### [lilrag10/qwen2-vl-2b-latex-ocr](https://huggingface.co/lilrag10/qwen2-vl-2b-latex-ocr)
-**Author:** lilrag10  
-**Task:** image text to text  
-**License:** `apache-2.0` ✅ commercial use allowed  
+### [inference-storage-7x/v2-42283047264943729371930184222322](https://huggingface.co/inference-storage-7x/v2-42283047264943729371930184222322)
+**Author:** inference-storage-7x  
+**Task:** general  
+**License:** `mit` ✅ commercial use allowed  
 **Published:** 2026-12-31  
-**Languages:** en  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `qwen2_vl`, `vision-language`, `qlora`, `latex`, `ocr`, `math`, `qwen2-vl`, `image-text-to-text`  
 
 **Why relevant:** Matched for **Retrieval & Embeddings** via tag match: rag (name).
 
@@ -26,23 +24,8 @@
 
 
 
-### [njutbao3/industrial-net-embed-06b-mlx-fp16](https://huggingface.co/njutbao3/industrial-net-embed-06b-mlx-fp16)
-**Author:** njutbao3  
-**Task:** feature extraction / embedding generation  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-12-31  
-**Languages:** zh, en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `mlx`, `qwen3`, `embedding`, `industrial-networking`, `bilingual`, `zh-en`, `fp16`, `mrl`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction, tag match: embedding. Capabilities: produces dense embeddings for semantic search.
-
----
-
-
-
-### [aio-toolathlon-rsi/MyAwesomeModel-TestRepo](https://huggingface.co/aio-toolathlon-rsi/MyAwesomeModel-TestRepo)
-**Author:** aio-toolathlon-rsi  
+### [howie92/MyAwesomeModel-TestRepo](https://huggingface.co/howie92/MyAwesomeModel-TestRepo)
+**Author:** howie92  
 **Task:** feature extraction / embedding generation  
 **License:** `mit` ✅ commercial use allowed  
 **Published:** 2026-12-31  
@@ -55,148 +38,101 @@
 
 
 
-### [Apostate-Research/Witness-0.6B](https://huggingface.co/Apostate-Research/Witness-0.6B)
-**Author:** Apostate-Research  
+### [yugeshkarunamurthy/Larva](https://huggingface.co/yugeshkarunamurthy/Larva)
+**Author:** yugeshkarunamurthy  
 **Task:** text classification  
 **License:** `apache-2.0` ✅ commercial use allowed  
 **Published:** 2026-12-31  
 **Languages:** en  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `qwen3`, `text-classification`, `evidence`, `local`, `experimental`, `dataset:Apostate-Research/Witness`, `dataset:rajpurkar/squad_v2`, `text-embeddings-inference`  
+**Tags:** `larva`, `system-one`, `non-autoregressive`, `typed-decisions`, `cross-encoder`, `byte-level`, `quantization`, `bitnet`  
 
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embeddings, embedding, reranker.
+**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: cross-encoder.
 
 ---
 
 
 
-### [studio-rizi/Sekhmet-0.4-beta-Code-VL-BF16](https://huggingface.co/studio-rizi/Sekhmet-0.4-beta-Code-VL-BF16)
-**Author:** studio-rizi  
-**Task:** image text to text  
+### [codexofc/kept-embedding-v1](https://huggingface.co/codexofc/kept-embedding-v1)
+**Author:** codexofc  
+**Task:** feature extraction / embedding generation  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2026-12-31  
+**Languages:** en, fr  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `onnx`, `retrieval`, `sparse-encoder`, `code`, `feature-extraction`, `fr`, `dataset:HuggingFaceFW/fineweb`, `dataset:HuggingFaceFW/fineweb-2`  
+
+**Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction, tag match: embedding, retrieval. Capabilities: strong code generation capability; available in quantized/offline-friendly formats; designed for RAG / retrieval use cases; produces dense embeddings for semantic search.
+
+---
+
+
+
+### [exaone-share/MyAwesomeModel-TestRepo](https://huggingface.co/exaone-share/MyAwesomeModel-TestRepo)
+**Author:** exaone-share  
+**Task:** feature extraction / embedding generation  
 **License:** `mit` ✅ commercial use allowed  
 **Published:** 2026-12-31  
-**Languages:** en, ja  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `mlx`, `qwen3_5`, `qwen3.5`, `vision-language`, `code`, `mtp`, `sekhmet`, `bf16`  
+**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
 
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: rag. Capabilities: strong code generation capability.
+**Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
 
 ---
 
 
 
-### [studio-rizi/Sekhmet-0.4-beta-Code-VL-oQ6e-mtp](https://huggingface.co/studio-rizi/Sekhmet-0.4-beta-Code-VL-oQ6e-mtp)
-**Author:** studio-rizi  
-**Task:** image text to text  
-**License:** `mit` ✅ commercial use allowed  
-**Published:** 2026-12-31  
-**Languages:** en, ja  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `mlx`, `qwen3_5`, `qwen3.5`, `vision-language`, `code`, `mtp`, `sekhmet`, `oq6e`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: rag. Capabilities: strong code generation capability.
-
----
-
-
-
-### [studio-rizi/Sekhmet-0.4-beta-Code-VL-oQ4e-mtp](https://huggingface.co/studio-rizi/Sekhmet-0.4-beta-Code-VL-oQ4e-mtp)
-**Author:** studio-rizi  
-**Task:** image text to text  
-**License:** `mit` ✅ commercial use allowed  
-**Published:** 2026-12-31  
-**Languages:** en, ja  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `mlx`, `qwen3_5`, `qwen3.5`, `vision-language`, `code`, `mtp`, `sekhmet`, `oq4e`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: rag. Capabilities: strong code generation capability.
-
----
-
-
-
-### [hiteshjha24/deberta-v3-small-prompt-injection-firewall](https://huggingface.co/hiteshjha24/deberta-v3-small-prompt-injection-firewall)
-**Author:** hiteshjha24  
-**Task:** text classification  
+### [makkzone/makkzone-reranker-4b](https://huggingface.co/makkzone/makkzone-reranker-4b)
+**Author:** makkzone  
+**Task:** general  
 **License:** `unspecified` ❓ license not confirmed  
 **Published:** 2026-12-31  
-**Popularity:** 0 downloads · 1 likes  
-**Tags:** `deberta-v2`, `text-classification`, `text-embeddings-inference`, `endpoints_compatible`  
+**Popularity:** 0 downloads · 0 likes  
 
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embeddings, embedding.
+**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: reranker (name).
 
 ---
 
 
 
-### [ToolathlonBot/MyAwesomeModel-TestRepo](https://huggingface.co/ToolathlonBot/MyAwesomeModel-TestRepo)
-**Author:** ToolathlonBot  
-**Task:** feature extraction / embedding generation  
-**License:** `mit` ✅ commercial use allowed  
+### [AnVill17/distillrag-grader-qwen3-1.7b-gguf](https://huggingface.co/AnVill17/distillrag-grader-qwen3-1.7b-gguf)
+**Author:** AnVill17  
+**Task:** general  
+**License:** `unspecified` ❓ license not confirmed  
+**Size:** ~7B (from model name)  
 **Published:** 2026-12-31  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
+**Tags:** `gguf`, `qwen3`, `llama.cpp`, `llama-cpp`, `unsloth`, `endpoints_compatible`, `conversational`  
 
-**Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
-
----
-
-
-
-### [ToolAthlon001/MyAwesomeModel-TestRepo](https://huggingface.co/ToolAthlon001/MyAwesomeModel-TestRepo)
-**Author:** ToolAthlon001  
-**Task:** feature extraction / embedding generation  
-**License:** `mit` ✅ commercial use allowed  
-**Published:** 2026-12-31  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
+**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: rag (name). Capabilities: available in quantized/offline-friendly formats.
 
 ---
 
 
 
-### [sdivyanshu90/loophole-judge-model](https://huggingface.co/sdivyanshu90/loophole-judge-model)
-**Author:** sdivyanshu90  
-**Task:** text classification  
+### [ciruai/Muse-Glimmer-1.5-30B-Unbound-Ciru-CROWN](https://huggingface.co/ciruai/Muse-Glimmer-1.5-30B-Unbound-Ciru-CROWN)
+**Author:** ciruai  
+**Task:** image text to text  
 **License:** `apache-2.0` ✅ commercial use allowed  
 **Published:** 2026-12-31  
-**Languages:** en  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `code`, `verification`, `onnx`, `text-classification`, `dataset:sdivyanshu90/loophole-judge-data`  
+**Tags:** `muse_glimmer`, `muse-glimmer`, `muse-1.5`, `unbound`, `uncensored`, `abliterated`, `nokeep-labs`, `quantized`  
 
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embedding. Capabilities: strong code generation capability; available in quantized/offline-friendly formats.
+**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: long-context. Capabilities: multimodal / vision capability; available in quantized/offline-friendly formats.
 
 ---
 
 
 
-### [vrshali/gte-small](https://huggingface.co/vrshali/gte-small)
-**Author:** vrshali  
-**Task:** sentence similarity and semantic search  
-**License:** `mit` ✅ commercial use allowed  
-**Published:** 2026-12-31  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `sentence-transformers`, `bert`, `mteb`, `sentence-similarity`, `Sentence Transformers`, `model-index`, `text-embeddings-inference`, `endpoints_compatible`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via task match: sentence-similarity, tag match: embeddings, embedding, sentence-transformers, mteb. Capabilities: produces dense embeddings for semantic search.
-
----
-
-
-
-### [AXERA-TECH/Qwen3-Embedding-0.6B-AX650-llama.cpp](https://huggingface.co/AXERA-TECH/Qwen3-Embedding-0.6B-AX650-llama.cpp)
-**Author:** AXERA-TECH  
-**Task:** feature extraction / embedding generation  
+### [ciruai/Muse-Glimmer-1.5-30B-Unbound-Ciru-MASTERCLASS](https://huggingface.co/ciruai/Muse-Glimmer-1.5-30B-Unbound-Ciru-MASTERCLASS)
+**Author:** ciruai  
+**Task:** image text to text  
 **License:** `apache-2.0` ✅ commercial use allowed  
 **Published:** 2026-12-31  
-**Languages:** zh, en, multilingual  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `llama.cpp`, `gguf`, `axera`, `ax650`, `ax650n`, `qwen3-embedding`, `embeddings`, `feature-extraction`  
+**Tags:** `muse_glimmer`, `muse-glimmer`, `muse-1.5`, `unbound`, `uncensored`, `abliterated`, `nokeep-labs`, `quantized`  
 
-**Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction, tag match: embeddings, embedding. Capabilities: available in quantized/offline-friendly formats; produces dense embeddings for semantic search.
+**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: long-context. Capabilities: multimodal / vision capability; available in quantized/offline-friendly formats.
 
 
 
@@ -204,4 +140,4 @@
 
 ---
 
-*Generated by [model-tracker](https://github.com/busebircan/model-tracker) · 2026-12-31 05:50 UTC*
+*Generated by [model-tracker](https://github.com/busebircan/model-tracker) · 2026-12-31 14:11 UTC*
