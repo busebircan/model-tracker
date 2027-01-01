@@ -1,21 +1,21 @@
 # Model Tracker Digest — Retrieval & Embeddings
 
-**Date:** 2026-12-31  
-**Run timestamp:** 2026-12-31 21:16 UTC  
+**Date:** 2027-01-01  
+**Run timestamp:** 2027-01-01 06:12 UTC  
 **Profile:** Retrieval & Embeddings  
 **Description:** Embeddings, rerankers, long-context, chunking-friendly models for RAG pipelines  
 **License filter:** All licenses (no restriction)  
-**New models found:** 9
+**New models found:** 8
 
 ---
 
 
 
-### [chengze79/MyAwesomeModel-TestRepo](https://huggingface.co/chengze79/MyAwesomeModel-TestRepo)
-**Author:** chengze79  
+### [ToolathlonBot/MyAwesomeModel-TestRepo](https://huggingface.co/ToolathlonBot/MyAwesomeModel-TestRepo)
+**Author:** ToolathlonBot  
 **Task:** feature extraction / embedding generation  
 **License:** `mit` ✅ commercial use allowed  
-**Published:** 2026-12-31  
+**Published:** 2027-01-01  
 **Popularity:** 0 downloads · 0 likes  
 **Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
 
@@ -25,11 +25,83 @@
 
 
 
-### [Jomanne3/MyAwesomeModel-TestRepo](https://huggingface.co/Jomanne3/MyAwesomeModel-TestRepo)
-**Author:** Jomanne3  
+### [toolathlon-eval-07/MyAwesomeModel-TestRepo](https://huggingface.co/toolathlon-eval-07/MyAwesomeModel-TestRepo)
+**Author:** toolathlon-eval-07  
 **Task:** feature extraction / embedding generation  
 **License:** `mit` ✅ commercial use allowed  
-**Published:** 2026-12-31  
+**Published:** 2027-01-01  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
+
+**Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
+
+---
+
+
+
+### [Srimannarayana24/word-embedding-explorer-models](https://huggingface.co/Srimannarayana24/word-embedding-explorer-models)
+**Author:** Srimannarayana24  
+**Task:** general  
+**License:** `unspecified` ❓ license not confirmed  
+**Published:** 2027-01-01  
+**Popularity:** 0 downloads · 0 likes  
+
+**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embedding (name).
+
+---
+
+
+
+### [claaat/nomic-embed-text-v1.5-onnx-int8](https://huggingface.co/claaat/nomic-embed-text-v1.5-onnx-int8)
+**Author:** claaat  
+**Task:** sentence similarity and semantic search  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2027-01-01  
+**Languages:** en  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `sentence-transformers`, `onnx`, `nomic_bert`, `feature-extraction`, `int8`, `cpu`, `nomic`, `sentence-similarity`  
+
+**Why relevant:** Matched for **Retrieval & Embeddings** via task match: sentence-similarity, tag match: embeddings, embedding, sentence-transformers, retrieval, rag. Capabilities: available in quantized/offline-friendly formats; designed for RAG / retrieval use cases; produces dense embeddings for semantic search.
+
+---
+
+
+
+### [williamboy868/Drago-138M-chat-en](https://huggingface.co/williamboy868/Drago-138M-chat-en)
+**Author:** williamboy868  
+**Task:** text generation / language modelling  
+**License:** `cc-by-nc-4.0` ⚠️ non-commercial  
+**Published:** 2027-01-01  
+**Languages:** en, ak  
+**Popularity:** 0 downloads · 1 likes  
+**Tags:** `research-preview`, `failed-acceptance`, `chat`, `akan`, `twi`, `built-with-llama`, `text-generation`, `ak`  
+
+**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: rag (name).
+
+---
+
+
+
+### [Voltline/vimeml-ja-v7](https://huggingface.co/Voltline/vimeml-ja-v7)
+**Author:** Voltline  
+**Task:** text generation / language modelling  
+**License:** `gpl-3.0` ⚠️ non-commercial  
+**Published:** 2027-01-01  
+**Languages:** ja  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `coreml`, `japanese`, `kana-kanji`, `input-method`, `causal-lm`, `mqa`, `rope`, `contextual-reranking`  
+
+**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: reranking.
+
+---
+
+
+
+### [toolathlon-eval-02/MyAwesomeModel-TestRepo](https://huggingface.co/toolathlon-eval-02/MyAwesomeModel-TestRepo)
+**Author:** toolathlon-eval-02  
+**Task:** feature extraction / embedding generation  
+**License:** `mit` ✅ commercial use allowed  
+**Published:** 2027-01-01  
 **Popularity:** 0 downloads · 0 likes  
 **Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
 
@@ -43,103 +115,16 @@
 **Author:** tagoreagent  
 **Task:** feature extraction / embedding generation  
 **License:** `mit` ✅ commercial use allowed  
-**Published:** 2026-12-31  
+**Published:** 2027-01-01  
 **Popularity:** 0 downloads · 0 likes  
 **Tags:** `bert`, `feature-extraction`, `endpoints_compatible`  
 
 **Why relevant:** Matched for **Retrieval & Embeddings** via task match: feature-extraction. Capabilities: produces dense embeddings for semantic search.
 
----
-
-
-
-### [SLM-Records/SupraLabs__SupraGDN-5M](https://huggingface.co/SLM-Records/SupraLabs__SupraGDN-5M)
-**Author:** SLM-Records  
-**Task:** general  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-12-31  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gatedflow`, `custom_code`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: rag (name).
-
----
-
-
-
-### [SLM-Records/BananaMind__BananaMind-2.1-Pico-Preview](https://huggingface.co/SLM-Records/BananaMind__BananaMind-2.1-Pico-Preview)
-**Author:** SLM-Records  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-12-31  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `bananamind21_test`, `text-generation`, `causal-lm`, `language-model`, `base-model`, `small-language-model`, `bananamind`, `bananamind2`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embedding.
-
----
-
-
-
-### [timm/naflexvit_huge_patch16_radio_v5.c_radio](https://huggingface.co/timm/naflexvit_huge_patch16_radio_v5.c_radio)
-**Author:** timm  
-**Task:** image feature extraction / visual embeddings  
-**License:** `other` ❓ license not confirmed  
-**Published:** 2026-12-31  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `timm`, `image-feature-extraction`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via task match: image-feature-extraction.
-
----
-
-
-
-### [timm/naflexvit_base_patch16_radio_v5.c_radio](https://huggingface.co/timm/naflexvit_base_patch16_radio_v5.c_radio)
-**Author:** timm  
-**Task:** image feature extraction / visual embeddings  
-**License:** `other` ❓ license not confirmed  
-**Published:** 2026-12-31  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `timm`, `image-feature-extraction`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via task match: image-feature-extraction.
-
----
-
-
-
-### [SLM-Records/GODELEV__Rose-Pro](https://huggingface.co/SLM-Records/GODELEV__Rose-Pro)
-**Author:** SLM-Records  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-12-31  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `rose_x1`, `rose`, `custom_arch`, `refresh_gates`, `original_token_embeddings_reinjection`, `150M_param`, `80B_token_pretrained`, `Pretrained_from_scratch`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: embeddings, embedding.
-
----
-
-
-
-### [SLM-Records/SupraLabs__Supra-1.5-50M-base-exp](https://huggingface.co/SLM-Records/SupraLabs__Supra-1.5-50M-base-exp)
-**Author:** SLM-Records  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2026-12-31  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `llama`, `text-generation`, `supra`, `supra-1.5`, `50m`, `base`, `continued-pretraining`, `long-context`  
-
-**Why relevant:** Matched for **Retrieval & Embeddings** via tag match: long-context.
-
 
 
 
 
 ---
 
-*Generated by [model-tracker](https://github.com/busebircan/model-tracker) · 2026-12-31 21:16 UTC*
+*Generated by [model-tracker](https://github.com/busebircan/model-tracker) · 2027-01-01 06:12 UTC*

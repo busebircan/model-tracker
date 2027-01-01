@@ -1,14 +1,14 @@
 {
   "profile": "rag_general",
   "display_name": "Retrieval & Embeddings",
-  "run_at": "2026-12-31T21:16:22.664962+00:00",
-  "model_count": 9,
+  "run_at": "2027-01-01T06:12:52.363532+00:00",
+  "model_count": 8,
   "models": [
     {
-      "id": "chengze79/MyAwesomeModel-TestRepo",
-      "author": "chengze79",
+      "id": "ToolathlonBot/MyAwesomeModel-TestRepo",
+      "author": "ToolathlonBot",
       "name": "MyAwesomeModel-TestRepo",
-      "created_at": "2026-12-31T21:14:37+00:00",
+      "created_at": "2027-01-01T05:59:54+00:00",
       "last_modified": null,
       "pipeline_tag": "feature-extraction",
       "tags": [
@@ -24,7 +24,7 @@
       "downloads": 0,
       "likes": 0,
       "params_billions": null,
-      "url": "https://huggingface.co/chengze79/MyAwesomeModel-TestRepo",
+      "url": "https://huggingface.co/ToolathlonBot/MyAwesomeModel-TestRepo",
       "description": null,
       "languages": [],
       "datasets": [],
@@ -34,10 +34,10 @@
       ]
     },
     {
-      "id": "Jomanne3/MyAwesomeModel-TestRepo",
-      "author": "Jomanne3",
+      "id": "toolathlon-eval-07/MyAwesomeModel-TestRepo",
+      "author": "toolathlon-eval-07",
       "name": "MyAwesomeModel-TestRepo",
-      "created_at": "2026-12-31T21:14:11+00:00",
+      "created_at": "2027-01-01T05:53:14+00:00",
       "last_modified": null,
       "pipeline_tag": "feature-extraction",
       "tags": [
@@ -53,7 +53,179 @@
       "downloads": 0,
       "likes": 0,
       "params_billions": null,
-      "url": "https://huggingface.co/Jomanne3/MyAwesomeModel-TestRepo",
+      "url": "https://huggingface.co/toolathlon-eval-07/MyAwesomeModel-TestRepo",
+      "description": null,
+      "languages": [],
+      "datasets": [],
+      "is_commercial": true,
+      "profile_match_reasons": [
+        "task match: feature-extraction"
+      ]
+    },
+    {
+      "id": "Srimannarayana24/word-embedding-explorer-models",
+      "author": "Srimannarayana24",
+      "name": "word-embedding-explorer-models",
+      "created_at": "2027-01-01T05:53:11+00:00",
+      "last_modified": null,
+      "pipeline_tag": null,
+      "tags": [
+        "region:us"
+      ],
+      "license": null,
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/Srimannarayana24/word-embedding-explorer-models",
+      "description": null,
+      "languages": [],
+      "datasets": [],
+      "is_commercial": null,
+      "profile_match_reasons": [
+        "tag match: embedding (name)"
+      ]
+    },
+    {
+      "id": "claaat/nomic-embed-text-v1.5-onnx-int8",
+      "author": "claaat",
+      "name": "nomic-embed-text-v1.5-onnx-int8",
+      "created_at": "2027-01-01T05:26:40+00:00",
+      "last_modified": null,
+      "pipeline_tag": "sentence-similarity",
+      "tags": [
+        "sentence-transformers",
+        "onnx",
+        "nomic_bert",
+        "feature-extraction",
+        "int8",
+        "cpu",
+        "nomic",
+        "sentence-similarity",
+        "text-embeddings",
+        "semantic-search",
+        "retrieval",
+        "rag",
+        "transformers.js",
+        "en",
+        "base_model:nomic-ai/nomic-embed-text-v1.5",
+        "base_model:quantized:nomic-ai/nomic-embed-text-v1.5",
+        "license:apache-2.0",
+        "text-embeddings-inference",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "license": "apache-2.0",
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/claaat/nomic-embed-text-v1.5-onnx-int8",
+      "description": null,
+      "languages": [
+        "en"
+      ],
+      "datasets": [],
+      "is_commercial": true,
+      "profile_match_reasons": [
+        "task match: sentence-similarity",
+        "tag match: embeddings, embedding, sentence-transformers, retrieval, rag"
+      ]
+    },
+    {
+      "id": "williamboy868/Drago-138M-chat-en",
+      "author": "williamboy868",
+      "name": "Drago-138M-chat-en",
+      "created_at": "2027-01-01T04:31:43+00:00",
+      "last_modified": null,
+      "pipeline_tag": "text-generation",
+      "tags": [
+        "safetensors",
+        "research-preview",
+        "failed-acceptance",
+        "chat",
+        "akan",
+        "twi",
+        "built-with-llama",
+        "text-generation",
+        "en",
+        "ak",
+        "license:cc-by-nc-4.0",
+        "region:us"
+      ],
+      "license": "cc-by-nc-4.0",
+      "downloads": 0,
+      "likes": 1,
+      "params_billions": null,
+      "url": "https://huggingface.co/williamboy868/Drago-138M-chat-en",
+      "description": null,
+      "languages": [
+        "en",
+        "ak"
+      ],
+      "datasets": [],
+      "is_commercial": false,
+      "profile_match_reasons": [
+        "tag match: rag (name)"
+      ]
+    },
+    {
+      "id": "Voltline/vimeml-ja-v7",
+      "author": "Voltline",
+      "name": "vimeml-ja-v7",
+      "created_at": "2027-01-01T04:29:45+00:00",
+      "last_modified": null,
+      "pipeline_tag": "text-generation",
+      "tags": [
+        "coreml",
+        "pytorch",
+        "japanese",
+        "kana-kanji",
+        "input-method",
+        "causal-lm",
+        "mqa",
+        "rope",
+        "contextual-reranking",
+        "tiny-gpt",
+        "text-generation",
+        "ja",
+        "license:gpl-3.0",
+        "region:us"
+      ],
+      "license": "gpl-3.0",
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/Voltline/vimeml-ja-v7",
+      "description": null,
+      "languages": [
+        "ja"
+      ],
+      "datasets": [],
+      "is_commercial": false,
+      "profile_match_reasons": [
+        "tag match: reranking"
+      ]
+    },
+    {
+      "id": "toolathlon-eval-02/MyAwesomeModel-TestRepo",
+      "author": "toolathlon-eval-02",
+      "name": "MyAwesomeModel-TestRepo",
+      "created_at": "2027-01-01T04:28:16+00:00",
+      "last_modified": null,
+      "pipeline_tag": "feature-extraction",
+      "tags": [
+        "transformers",
+        "pytorch",
+        "bert",
+        "feature-extraction",
+        "license:mit",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "license": "mit",
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/toolathlon-eval-02/MyAwesomeModel-TestRepo",
       "description": null,
       "languages": [],
       "datasets": [],
@@ -66,7 +238,7 @@
       "id": "tagoreagent/MyAwesomeModel-TestRepo",
       "author": "tagoreagent",
       "name": "MyAwesomeModel-TestRepo",
-      "created_at": "2026-12-31T21:12:45+00:00",
+      "created_at": "2027-01-01T04:20:19+00:00",
       "last_modified": null,
       "pipeline_tag": "feature-extraction",
       "tags": [
@@ -89,235 +261,6 @@
       "is_commercial": true,
       "profile_match_reasons": [
         "task match: feature-extraction"
-      ]
-    },
-    {
-      "id": "SLM-Records/SupraLabs__SupraGDN-5M",
-      "author": "SLM-Records",
-      "name": "SupraLabs__SupraGDN-5M",
-      "created_at": "2026-12-31T21:08:17+00:00",
-      "last_modified": null,
-      "pipeline_tag": null,
-      "tags": [
-        "safetensors",
-        "gatedflow",
-        "custom_code",
-        "license:apache-2.0",
-        "region:us"
-      ],
-      "license": "apache-2.0",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/SLM-Records/SupraLabs__SupraGDN-5M",
-      "description": null,
-      "languages": [],
-      "datasets": [],
-      "is_commercial": true,
-      "profile_match_reasons": [
-        "tag match: rag (name)"
-      ]
-    },
-    {
-      "id": "SLM-Records/BananaMind__BananaMind-2.1-Pico-Preview",
-      "author": "SLM-Records",
-      "name": "BananaMind__BananaMind-2.1-Pico-Preview",
-      "created_at": "2026-12-31T21:06:57+00:00",
-      "last_modified": null,
-      "pipeline_tag": "text-generation",
-      "tags": [
-        "transformers",
-        "safetensors",
-        "bananamind21_test",
-        "text-generation",
-        "causal-lm",
-        "language-model",
-        "base-model",
-        "small-language-model",
-        "bananamind",
-        "bananamind2",
-        "bananamind21",
-        "bananamind21-pico",
-        "preview",
-        "looped-transformer",
-        "weight-sharing",
-        "xsa",
-        "ngram-embedding",
-        "pretrained",
-        "2b-tokens",
-        "pytorch",
-        "custom-code",
-        "trust-remote-code",
-        "custom-architecture",
-        "custom_code",
-        "en",
-        "dataset:HuggingFaceFW/fineweb-edu",
-        "license:apache-2.0",
-        "region:us"
-      ],
-      "license": "apache-2.0",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/SLM-Records/BananaMind__BananaMind-2.1-Pico-Preview",
-      "description": null,
-      "languages": [
-        "en"
-      ],
-      "datasets": [],
-      "is_commercial": true,
-      "profile_match_reasons": [
-        "tag match: embedding"
-      ]
-    },
-    {
-      "id": "timm/naflexvit_huge_patch16_radio_v5.c_radio",
-      "author": "timm",
-      "name": "naflexvit_huge_patch16_radio_v5.c_radio",
-      "created_at": "2026-12-31T21:04:46+00:00",
-      "last_modified": null,
-      "pipeline_tag": "image-feature-extraction",
-      "tags": [
-        "timm",
-        "safetensors",
-        "image-feature-extraction",
-        "transformers",
-        "arxiv:2601.17237",
-        "arxiv:2412.07679",
-        "arxiv:2502.16025",
-        "arxiv:2410.01680",
-        "arxiv:2312.06709",
-        "base_model:nvidia/C-RADIOv5-H",
-        "base_model:finetune:nvidia/C-RADIOv5-H",
-        "license:other",
-        "region:us"
-      ],
-      "license": "other",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/timm/naflexvit_huge_patch16_radio_v5.c_radio",
-      "description": null,
-      "languages": [],
-      "datasets": [],
-      "is_commercial": null,
-      "profile_match_reasons": [
-        "task match: image-feature-extraction"
-      ]
-    },
-    {
-      "id": "timm/naflexvit_base_patch16_radio_v5.c_radio",
-      "author": "timm",
-      "name": "naflexvit_base_patch16_radio_v5.c_radio",
-      "created_at": "2026-12-31T21:04:38+00:00",
-      "last_modified": null,
-      "pipeline_tag": "image-feature-extraction",
-      "tags": [
-        "timm",
-        "safetensors",
-        "image-feature-extraction",
-        "transformers",
-        "arxiv:2601.17237",
-        "arxiv:2412.07679",
-        "arxiv:2502.16025",
-        "arxiv:2410.01680",
-        "arxiv:2312.06709",
-        "base_model:nvidia/C-RADIOv5-B",
-        "base_model:finetune:nvidia/C-RADIOv5-B",
-        "license:other",
-        "region:us"
-      ],
-      "license": "other",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/timm/naflexvit_base_patch16_radio_v5.c_radio",
-      "description": null,
-      "languages": [],
-      "datasets": [],
-      "is_commercial": null,
-      "profile_match_reasons": [
-        "task match: image-feature-extraction"
-      ]
-    },
-    {
-      "id": "SLM-Records/GODELEV__Rose-Pro",
-      "author": "SLM-Records",
-      "name": "GODELEV__Rose-Pro",
-      "created_at": "2026-12-31T20:56:06+00:00",
-      "last_modified": null,
-      "pipeline_tag": "text-generation",
-      "tags": [
-        "safetensors",
-        "rose_x1",
-        "rose",
-        "custom_arch",
-        "refresh_gates",
-        "original_token_embeddings_reinjection",
-        "150M_param",
-        "80B_token_pretrained",
-        "Pretrained_from_scratch",
-        "text-generation",
-        "custom_code",
-        "en",
-        "license:apache-2.0",
-        "region:us"
-      ],
-      "license": "apache-2.0",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/SLM-Records/GODELEV__Rose-Pro",
-      "description": null,
-      "languages": [
-        "en"
-      ],
-      "datasets": [],
-      "is_commercial": true,
-      "profile_match_reasons": [
-        "tag match: embeddings, embedding"
-      ]
-    },
-    {
-      "id": "SLM-Records/SupraLabs__Supra-1.5-50M-base-exp",
-      "author": "SLM-Records",
-      "name": "SupraLabs__Supra-1.5-50M-base-exp",
-      "created_at": "2026-12-31T20:45:13+00:00",
-      "last_modified": null,
-      "pipeline_tag": "text-generation",
-      "tags": [
-        "transformers",
-        "safetensors",
-        "llama",
-        "text-generation",
-        "supra",
-        "supra-1.5",
-        "50m",
-        "base",
-        "continued-pretraining",
-        "long-context",
-        "5k-context",
-        "Supra",
-        "Supra-50M",
-        "en",
-        "license:apache-2.0",
-        "text-generation-inference",
-        "endpoints_compatible",
-        "region:us"
-      ],
-      "license": "apache-2.0",
-      "downloads": 0,
-      "likes": 0,
-      "params_billions": null,
-      "url": "https://huggingface.co/SLM-Records/SupraLabs__Supra-1.5-50M-base-exp",
-      "description": null,
-      "languages": [
-        "en"
-      ],
-      "datasets": [],
-      "is_commercial": true,
-      "profile_match_reasons": [
-        "tag match: long-context"
       ]
     }
   ]
