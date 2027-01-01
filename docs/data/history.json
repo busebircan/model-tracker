@@ -1,97 +1,6 @@
 {
   "runs": [
     {
-      "run_at": "2026-10-03T20:53:14.074441+00:00",
-      "profiles": {
-        "agent_and_tool": {
-          "model_count": 58,
-          "top_tags": [
-            "region:us",
-            "safetensors",
-            "transformers",
-            "text-generation",
-            "endpoints_compatible",
-            "conversational",
-            "en",
-            "custom_code",
-            "gpjtgpt2",
-            "lore"
-          ]
-        },
-        "vision_and_edge": {
-          "model_count": 51,
-          "top_tags": [
-            "region:us",
-            "safetensors",
-            "pytorch",
-            "conversational",
-            "endpoints_compatible",
-            "en",
-            "transformers",
-            "text-generation",
-            "mlx",
-            "onnx"
-          ]
-        },
-        "ie_supply_chain": {
-          "model_count": 37,
-          "top_tags": [
-            "region:us",
-            "safetensors",
-            "text-generation",
-            "transformers",
-            "conversational",
-            "custom_code",
-            "gpjtgpt2",
-            "lore",
-            "low-rank",
-            "causal-lm"
-          ]
-        },
-        "rag_general": {
-          "model_count": 6,
-          "top_tags": [
-            "transformers",
-            "pytorch",
-            "bert",
-            "feature-extraction",
-            "endpoints_compatible",
-            "region:us"
-          ]
-        },
-        "personal_research": {
-          "model_count": 52,
-          "top_tags": [
-            "region:us",
-            "safetensors",
-            "text-generation",
-            "transformers",
-            "conversational",
-            "endpoints_compatible",
-            "custom_code",
-            "en",
-            "gpjtgpt2",
-            "lore"
-          ]
-        },
-        "safety_security": {
-          "model_count": 30,
-          "top_tags": [
-            "region:us",
-            "endpoints_compatible",
-            "transformers",
-            "safetensors",
-            "pytorch",
-            "text-generation",
-            "gguf",
-            "conversational",
-            "en",
-            "bert"
-          ]
-        }
-      }
-    },
-    {
       "run_at": "2026-10-03T23:41:43.879114+00:00",
       "profiles": {
         "agent_and_tool": {
@@ -34238,6 +34147,101 @@
             "text-generation",
             "bert",
             "image-text-to-text"
+          ]
+        }
+      }
+    },
+    {
+      "run_at": "2027-01-01T23:26:02.918670+00:00",
+      "profiles": {
+        "agent_and_tool": {
+          "model_count": 97,
+          "top_tags": [
+            "region:us",
+            "safetensors",
+            "en",
+            "gguf",
+            "quantized",
+            "text-generation",
+            "moe",
+            "image-text-to-text",
+            "conversational",
+            "endpoints_compatible"
+          ]
+        },
+        "vision_and_edge": {
+          "model_count": 100,
+          "top_tags": [
+            "region:us",
+            "en",
+            "safetensors",
+            "gguf",
+            "quantized",
+            "moe",
+            "onnx",
+            "text-generation",
+            "pytorch",
+            "image-text-to-text"
+          ]
+        },
+        "ie_supply_chain": {
+          "model_count": 63,
+          "top_tags": [
+            "en",
+            "region:us",
+            "astronomy",
+            "text-generation",
+            "tabular-classification",
+            "safetensors",
+            "gguf",
+            "quantized",
+            "zh",
+            "moe"
+          ]
+        },
+        "rag_general": {
+          "model_count": 18,
+          "top_tags": [
+            "region:us",
+            "pytorch",
+            "safetensors",
+            "onnx",
+            "en",
+            "bioforensics",
+            "biomedical",
+            "scientific-figures",
+            "image-forensics",
+            "research-integrity"
+          ]
+        },
+        "personal_research": {
+          "model_count": 44,
+          "top_tags": [
+            "region:us",
+            "safetensors",
+            "en",
+            "text-generation",
+            "gguf",
+            "quantized",
+            "zh",
+            "moe",
+            "uncensored",
+            "conversational"
+          ]
+        },
+        "safety_security": {
+          "model_count": 45,
+          "top_tags": [
+            "region:us",
+            "en",
+            "endpoints_compatible",
+            "gguf",
+            "text-generation",
+            "transformers",
+            "safetensors",
+            "conversational",
+            "pytorch",
+            "moe"
           ]
         }
       }
