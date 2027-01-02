@@ -34055,6 +34055,101 @@
           ]
         }
       }
+    },
+    {
+      "run_at": "2027-01-02T14:12:09.657257+00:00",
+      "profiles": {
+        "agent_and_tool": {
+          "model_count": 79,
+          "top_tags": [
+            "region:us",
+            "safetensors",
+            "text-generation",
+            "transformers",
+            "en",
+            "endpoints_compatible",
+            "conversational",
+            "gguf",
+            "image-text-to-text",
+            "braindecode"
+          ]
+        },
+        "vision_and_edge": {
+          "model_count": 57,
+          "top_tags": [
+            "region:us",
+            "safetensors",
+            "gguf",
+            "text-generation",
+            "endpoints_compatible",
+            "transformers",
+            "quantized",
+            "en",
+            "conversational",
+            "image-text-to-text"
+          ]
+        },
+        "ie_supply_chain": {
+          "model_count": 56,
+          "top_tags": [
+            "region:us",
+            "text-generation",
+            "safetensors",
+            "transformers",
+            "conversational",
+            "en",
+            "endpoints_compatible",
+            "braindecode",
+            "neuralbench",
+            "eeg"
+          ]
+        },
+        "rag_general": {
+          "model_count": 6,
+          "top_tags": [
+            "transformers",
+            "region:us",
+            "feature-extraction",
+            "endpoints_compatible",
+            "safetensors",
+            "pytorch",
+            "bert",
+            "sentence-transformers",
+            "en",
+            "agnes_moe"
+          ]
+        },
+        "personal_research": {
+          "model_count": 49,
+          "top_tags": [
+            "region:us",
+            "text-generation",
+            "safetensors",
+            "en",
+            "conversational",
+            "transformers",
+            "endpoints_compatible",
+            "gguf",
+            "moe",
+            "zh"
+          ]
+        },
+        "safety_security": {
+          "model_count": 37,
+          "top_tags": [
+            "region:us",
+            "endpoints_compatible",
+            "transformers",
+            "text-generation",
+            "en",
+            "safetensors",
+            "gguf",
+            "conversational",
+            "image-text-to-text",
+            "zh"
+          ]
+        }
+      }
     }
   ]
 }
