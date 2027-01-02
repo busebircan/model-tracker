@@ -1,129 +1,23 @@
 # Model Tracker Digest — Research & Summarisation
 
 **Date:** 2027-01-02  
-**Run timestamp:** 2027-01-02 05:40 UTC  
+**Run timestamp:** 2027-01-02 13:22 UTC  
 **Profile:** Research & Summarisation  
 **Description:** Summarization, research paper analysis, ArXiv monitoring, general research tools  
 **License filter:** All licenses (no restriction)  
-**New models found:** 118
+**New models found:** 49
 
 ---
 
 
 
-### [Swastidip/astro-slm-2b](https://huggingface.co/Swastidip/astro-slm-2b)
-**Author:** Swastidip  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `astronomy`, `llama.cpp`, `offline`, `text-generation`, `endpoints_compatible`, `conversational`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation, tag match: arxiv. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [asterbraid/sedweave-0.5b-synthetic-v2](https://huggingface.co/asterbraid/sedweave-0.5b-synthetic-v2)
-**Author:** asterbraid  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Size:** ~0.5B (from model name)  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `qwen2`, `text-generation`, `sed`, `code-generation`, `text-to-code`, `qwen`, `local`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: strong code generation capability; available in quantized/offline-friendly formats.
-
----
-
-
-
-### [qwegnai/DeepSeek-V4.1-Flash-1214-DSpine2-QWP-Mixed](https://huggingface.co/qwegnai/DeepSeek-V4.1-Flash-1214-DSpine2-QWP-Mixed)
-**Author:** qwegnai  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en, zh  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `qwegn`, `deepseek_v41`, `qwp1`, `apple-silicon`, `metal-4`, `quantized`, `mixed-precision`, `shvq2`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [Luigi/Supra2.7-M3-Base-ONNX](https://huggingface.co/Luigi/Supra2.7-M3-Base-ONNX)
-**Author:** Luigi  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 1 likes  
-**Tags:** `onnx`, `mamba3_siso`, `mamba`, `mamba-3`, `ssm`, `state-space`, `onnxruntime-web`, `quantized`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [codebucketsolutions/sravaani-1.5-onnx](https://huggingface.co/codebucketsolutions/sravaani-1.5-onnx)
-**Author:** codebucketsolutions  
-**Task:** automatic speech recognition  
-**License:** `mit` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** hi, as, bn, brx, doi  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `onnxruntime`, `onnx`, `fastconformer`, `tdt`, `indic`, `automatic-speech-recognition`, `hi`, `as`  
-
-**Why relevant:** Matched for **Research & Summarisation** via tag match: arxiv. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [ardakshalkar/narxoz-mascot-1.7b-browser](https://huggingface.co/ardakshalkar/narxoz-mascot-1.7b-browser)
-**Author:** ardakshalkar  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Size:** ~7B (from model name)  
-**Published:** 2027-01-02  
-**Languages:** kk, ru, en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `transformers.js`, `onnx`, `qwen3`, `text-generation`, `narxoz`, `mascot`, `browser-llm`, `webgpu`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [SamShumChun/lerobot_grab_a_smolvla_180k](https://huggingface.co/SamShumChun/lerobot_grab_a_smolvla_180k)
-**Author:** SamShumChun  
-**Task:** robotics  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `lerobot`, `smolvla`, `robotics`, `dataset:SamShumChun/lerobot_grab_a_20261221_171650`  
-
-**Why relevant:** Matched for **Research & Summarisation** via tag match: arxiv.
-
----
-
-
-
-### [davetha/Agnes-3.1-Pro-DERISKED-Radiance-IQ3R-V4](https://huggingface.co/davetha/Agnes-3.1-Pro-DERISKED-Radiance-IQ3R-V4)
-**Author:** davetha  
+### [Err424/Renge-Lora](https://huggingface.co/Err424/Renge-Lora)
+**Author:** Err424  
 **Task:** general  
 **License:** `other` ❓ license not confirmed  
 **Published:** 2027-01-02  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `radiance`, `agnes`, `qwen4`, `moe`, `derisked`, `uncensored`, `iq3r-v4`, `3-bit`  
+**Tags:** `lora`, `sdxl`, `illustrious`, `character`, `anime`  
 
 **Why relevant:** Matched for **Research & Summarisation** via tag match: research.
 
@@ -131,176 +25,28 @@
 
 
 
-### [davetha/Agnes-3.1-Pro-DERISKED-Radiance-IQR-V4](https://huggingface.co/davetha/Agnes-3.1-Pro-DERISKED-Radiance-IQR-V4)
-**Author:** davetha  
+### [Amr-185/llava-rad](https://huggingface.co/Amr-185/llava-rad)
+**Author:** Amr-185  
 **Task:** general  
 **License:** `other` ❓ license not confirmed  
 **Published:** 2027-01-02  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `radiance`, `agnes`, `qwen4`, `moe`, `derisked`, `uncensored`, `iqr-v4`, `dflash2`  
+**Tags:** `llava`  
 
-**Why relevant:** Matched for **Research & Summarisation** via tag match: research.
-
----
-
-
-
-### [dbirks/SkyCUA-27B-NVFP4](https://huggingface.co/dbirks/SkyCUA-27B-NVFP4)
-**Author:** dbirks  
-**Task:** image text to text  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Size:** ~7B (from model name)  
-**Published:** 2027-01-02  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `skycua`, `computer-use`, `gui-agent`, `vision-language`, `nvfp4`, `blackwell`, `quantized`, `image-text-to-text`  
-
-**Why relevant:** Matched for **Research & Summarisation** via tag match: arxiv. Capabilities: available in quantized/offline-friendly formats.
+**Why relevant:** Matched for **Research & Summarisation** via tag match: arxiv.
 
 ---
 
 
 
-### [4ka-nsha/English-intent](https://huggingface.co/4ka-nsha/English-intent)
-**Author:** 4ka-nsha  
-**Task:** text classification  
-**License:** `other` ❓ license not confirmed  
+### [gshs43-junyeong/wizard-v1.2-flash](https://huggingface.co/gshs43-junyeong/wizard-v1.2-flash)
+**Author:** gshs43-junyeong  
+**Task:** text generation / language modelling  
+**License:** `mit` ✅ commercial use allowed  
 **Published:** 2027-01-02  
 **Languages:** en  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `intent-detection`, `speech-act`, `multi-label`, `speech-translation`, `evaluation`, `text-classification`  
-
-**Why relevant:** Matched for **Research & Summarisation** via tag match: arxiv.
-
----
-
-
-
-### [j-karthic/Cadence-Fast-CoreML](https://huggingface.co/j-karthic/Cadence-Fast-CoreML)
-**Author:** j-karthic  
-**Task:** token classification  
-**License:** `mit` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en, as, bn, brx, doi  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `coreml`, `cadence_punctuation`, `coremltools`, `apple`, `macos`, `punctuation-restoration`, `multilingual`, `indic-languages`  
-
-**Why relevant:** Matched for **Research & Summarisation** via tag match: arxiv. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [AegonInfer/Nemotron-Dory2.0-4B-XS-aegon](https://huggingface.co/AegonInfer/Nemotron-Dory2.0-4B-XS-aegon)
-**Author:** AegonInfer  
-**Task:** text generation / language modelling  
-**License:** `other` ❓ license not confirmed  
-**Published:** 2027-01-02  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `aegon`, `on-device`, `android`, `quantized`, `hexagon`, `vulkan`, `cpu`, `fitq`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [AegonInfer/MiniCPM5-2B-XS-aegon](https://huggingface.co/AegonInfer/MiniCPM5-2B-XS-aegon)
-**Author:** AegonInfer  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `aegon`, `on-device`, `android`, `quantized`, `hexagon`, `vulkan`, `cpu`, `q4`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [j-karthic/SraVaani-1.0-CoreML](https://huggingface.co/j-karthic/SraVaani-1.0-CoreML)
-**Author:** j-karthic  
-**Task:** automatic speech recognition  
-**License:** `mit` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** hi, kn, ml, te, en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `coreml`, `sravaani_tdt`, `coremltools`, `apple`, `macos`, `asr`, `speech`, `indic`  
-
-**Why relevant:** Matched for **Research & Summarisation** via tag match: arxiv.
-
----
-
-
-
-### [AegonInfer/LFM3-1.7B-XS-aegon](https://huggingface.co/AegonInfer/LFM3-1.7B-XS-aegon)
-**Author:** AegonInfer  
-**Task:** text generation / language modelling  
-**License:** `other` ❓ license not confirmed  
-**Size:** ~7B (from model name)  
-**Published:** 2027-01-02  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `aegon`, `on-device`, `android`, `quantized`, `hexagon`, `vulkan`, `cpu`, `q4`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [4ka-nsha/hindi-punctuator](https://huggingface.co/4ka-nsha/hindi-punctuator)
-**Author:** 4ka-nsha  
-**Task:** token classification  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** hi  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `bert`, `token-classification`, `punctuation`, `punctuation-restoration`, `hindi`, `devanagari`, `asr`, `muril`  
-
-**Why relevant:** Matched for **Research & Summarisation** via tag match: arxiv.
-
----
-
-
-
-### [4ka-nsha/hindi-verbatim-whisper](https://huggingface.co/4ka-nsha/hindi-verbatim-whisper)
-**Author:** 4ka-nsha  
-**Task:** automatic speech recognition  
-**License:** `cc-by-nc-4.0` ⚠️ non-commercial  
-**Published:** 2027-01-02  
-**Languages:** hi  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `peft`, `lora`, `whisper`, `crisperwhisper`, `verbatim`, `disfluency`, `filler-detection`, `stutter-detection`  
-
-**Why relevant:** Matched for **Research & Summarisation** via tag match: arxiv.
-
----
-
-
-
-### [NTRanch/voxcpm2](https://huggingface.co/NTRanch/voxcpm2)
-**Author:** NTRanch  
-**Task:** text to speech  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** zh, en, ar, my, da  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `voxcpm`, `text-to-speech`, `tts`, `multilingual`, `voice-cloning`, `voice-design`, `diffusion`, `audio`  
-
-**Why relevant:** Matched for **Research & Summarisation** via tag match: arxiv.
-
----
-
-
-
-### [dwsdubey/GPT-X3.1-150M-4bit](https://huggingface.co/dwsdubey/GPT-X3.1-150M-4bit)
-**Author:** dwsdubey  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `gptx3`, `GDN2`, `hybrid`, `4-bit`, `gptq`, `text-generation`  
+**Tags:** `small-language-model`, `conversational`, `from-scratch`, `rust`, `text-generation`, `dataset:HuggingFaceFW/fineweb-edu`, `dataset:HuggingFaceTB/cosmopedia`, `dataset:SimpleStories/SimpleStories`  
 
 **Why relevant:** Matched for **Research & Summarisation** via task match: text-generation.
 
@@ -308,13 +54,13 @@
 
 
 
-### [qompass/ace-step-1.5-weights](https://huggingface.co/qompass/ace-step-1.5-weights)
-**Author:** qompass  
-**Task:** text to audio  
-**License:** `mit` ✅ commercial use allowed  
+### [SFAgen/robotwin_lift_pot_recorded_1_sfagen_49_3cam_headpart_pot_rest_smolvla_b32](https://huggingface.co/SFAgen/robotwin_lift_pot_recorded_1_sfagen_49_3cam_headpart_pot_rest_smolvla_b32)
+**Author:** SFAgen  
+**Task:** robotics  
+**License:** `apache-2.0` ✅ commercial use allowed  
 **Published:** 2027-01-02  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `diffusers`, `acestep`, `feature-extraction`, `audio`, `music`, `text2music`, `text-to-audio`, `custom_code`  
+**Tags:** `lerobot`, `smolvla`, `robotics`, `dataset:SFAgen/robotwin_lift_pot_recorded_1_sfagen_49_3cam_headpart_pot_rest`  
 
 **Why relevant:** Matched for **Research & Summarisation** via tag match: arxiv.
 
@@ -322,14 +68,72 @@
 
 
 
-### [sheldonrobinson/veyra2-mango-30m-instruct-ct2](https://huggingface.co/sheldonrobinson/veyra2-mango-30m-instruct-ct2)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
+### [SFAgen/robotwin_lift_pot_recorded_1_sfagen_49_3cam_headpart_arms_rest_smolvla_b32](https://huggingface.co/SFAgen/robotwin_lift_pot_recorded_1_sfagen_49_3cam_headpart_arms_rest_smolvla_b32)
+**Author:** SFAgen  
+**Task:** robotics  
 **License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2027-01-02  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `lerobot`, `robotics`, `smolvla`, `dataset:SFAgen/robotwin_lift_pot_recorded_1_sfagen_49_3cam_headpart_arms_rest`  
+
+**Why relevant:** Matched for **Research & Summarisation** via tag match: arxiv.
+
+---
+
+
+
+### [TristanWong/learning-without-clocks](https://huggingface.co/TristanWong/learning-without-clocks)
+**Author:** TristanWong  
+**Task:** general  
+**License:** `mit` ✅ commercial use allowed  
 **Published:** 2027-01-02  
 **Languages:** en  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `llama`, `text-generation`, `conversational`  
+**Tags:** `learning-without-clocks`, `clock-free-events`, `event-based-learning`  
+
+**Why relevant:** Matched for **Research & Summarisation** via tag match: arxiv.
+
+---
+
+
+
+### [SFAgen/robotwin_lift_pot_recorded_1_sfagen_49_3cam_headpart_arms_pot_smolvla_b32](https://huggingface.co/SFAgen/robotwin_lift_pot_recorded_1_sfagen_49_3cam_headpart_arms_pot_smolvla_b32)
+**Author:** SFAgen  
+**Task:** robotics  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2027-01-02  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `lerobot`, `smolvla`, `robotics`, `dataset:SFAgen/robotwin_lift_pot_recorded_1_sfagen_49_3cam_headpart_arms_pot`  
+
+**Why relevant:** Matched for **Research & Summarisation** via tag match: arxiv.
+
+---
+
+
+
+### [hyun5ooo/nanochat-d24-rl](https://huggingface.co/hyun5ooo/nanochat-d24-rl)
+**Author:** hyun5ooo  
+**Task:** text generation / language modelling  
+**License:** `cc-by-nc-4.0` ⚠️ non-commercial  
+**Published:** 2027-01-02  
+**Languages:** en  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `nanochat`, `gpt`, `reinforcement-learning`, `gsm8k`, `text-generation`, `dataset:karpathy/climbmix-400b-shuffle`, `dataset:HuggingFaceTB/smol-smoltalk`, `dataset:cais/mmlu`  
+
+**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation.
+
+---
+
+
+
+### [unifiedenergy11/Qwen4-35B-A3B-Namtar-Purified-LoRA](https://huggingface.co/unifiedenergy11/Qwen4-35B-A3B-Namtar-Purified-LoRA)
+**Author:** unifiedenergy11  
+**Task:** text generation / language modelling  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Size:** ~3B (from model name)  
+**Published:** 2027-01-02  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `llama.cpp`, `gguf`, `lora`, `qwen4`, `qwen4exp`, `moe`, `abliterated`, `heretic`  
 
 **Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
 
@@ -337,14 +141,437 @@
 
 
 
-### [Q1-Only/Qwen3-Embedding-55M](https://huggingface.co/Q1-Only/Qwen3-Embedding-55M)
+### [vaultpls/Muse-Glimmer-1.5-30B-NVFP4-Looped](https://huggingface.co/vaultpls/Muse-Glimmer-1.5-30B-NVFP4-Looped)
+**Author:** vaultpls  
+**Task:** text generation / language modelling  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2027-01-02  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `muse_glimmer`, `image-text-to-text`, `looped`, `nvfp4`, `hybrid`, `muse-glimmer`, `text-generation`, `conversational`  
+
+**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation.
+
+---
+
+
+
+### [ggufvault/gemma-4-19B-A4B-it-INSTRUCT-Heretic-Uncensored-i1-GGUF](https://huggingface.co/ggufvault/gemma-4-19B-A4B-it-INSTRUCT-Heretic-Uncensored-i1-GGUF)
+**Author:** ggufvault  
+**Task:** text generation / language modelling  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2027-01-02  
+**Languages:** en  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `gguf`, `quantized`, `llama.cpp`, `ollama`, `lmstudio`, `text-generation`, `imatrix`, `iq4_xs`  
+
+**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [kusuriya-labs/Agent-Agnes-3.1-Flash-abliterated-EXL3-INT8-3.05bpw](https://huggingface.co/kusuriya-labs/Agent-Agnes-3.1-Flash-abliterated-EXL3-INT8-3.05bpw)
+**Author:** kusuriya-labs  
+**Task:** image text to text  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2027-01-02  
+**Languages:** en, zh, ja  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `agnes_moe`, `image-text-to-text`, `agnes-ai`, `agnes-3.1-flash`, `qwen4exp`, `abliterated`, `uncensored`, `conversational`  
+
+**Why relevant:** Matched for **Research & Summarisation** via tag match: reasoning, long-context. Capabilities: multimodal / vision capability.
+
+---
+
+
+
+### [PGRG/Qwen3-8B-SFT-KK-Joint-seed42](https://huggingface.co/PGRG/Qwen3-8B-SFT-KK-Joint-seed42)
+**Author:** PGRG  
+**Task:** text generation / language modelling  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Size:** ~8B (from model name)  
+**Published:** 2027-01-02  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `qwen3`, `text-generation`, `conversational`, `text-generation-inference`, `endpoints_compatible`  
+
+**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation.
+
+---
+
+
+
+### [talzoomanzoo/aime25-26-uid_conj](https://huggingface.co/talzoomanzoo/aime25-26-uid_conj)
+**Author:** talzoomanzoo  
+**Task:** text generation / language modelling  
+**License:** `unspecified` ❓ license not confirmed  
+**Published:** 2027-01-02  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `peft`, `lora`, `qwen3`, `text-generation`  
+
+**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation.
+
+---
+
+
+
+### [talzoomanzoo/aime25-26-sc](https://huggingface.co/talzoomanzoo/aime25-26-sc)
+**Author:** talzoomanzoo  
+**Task:** text generation / language modelling  
+**License:** `unspecified` ❓ license not confirmed  
+**Published:** 2027-01-02  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `peft`, `lora`, `qwen3`, `text-generation`  
+
+**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation.
+
+---
+
+
+
+### [talzoomanzoo/aime25-26-random](https://huggingface.co/talzoomanzoo/aime25-26-random)
+**Author:** talzoomanzoo  
+**Task:** text generation / language modelling  
+**License:** `unspecified` ❓ license not confirmed  
+**Published:** 2027-01-02  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `peft`, `lora`, `qwen3`, `text-generation`  
+
+**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation.
+
+---
+
+
+
+### [karwin7664/XQ-Muse-Glimmer-1.5-30B-VXQ-Mixed-2.25](https://huggingface.co/karwin7664/XQ-Muse-Glimmer-1.5-30B-VXQ-Mixed-2.25)
+**Author:** karwin7664  
+**Task:** text generation / language modelling  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2027-01-02  
+**Languages:** en, ko, zh, ja  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `cudaxceed`, `gguf`, `xq`, `xq-v4`, `vxq`, `quantized`, `muse-glimmer`, `dense`  
+
+**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [bahaztariq/colpali-v1.3](https://huggingface.co/bahaztariq/colpali-v1.3)
+**Author:** bahaztariq  
+**Task:** visual document retrieval  
+**License:** `mit` ✅ commercial use allowed  
+**Published:** 2027-01-02  
+**Languages:** en  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `colpali`, `vidore`, `vidore-experimental`, `sentence-transformers`, `multi-vector`, `visual-document-retrieval`, `dataset:vidore/colpali_train_set`  
+
+**Why relevant:** Matched for **Research & Summarisation** via tag match: arxiv.
+
+---
+
+
+
+### [iltaf92/Unlimited-OCR](https://huggingface.co/iltaf92/Unlimited-OCR)
+**Author:** iltaf92  
+**Task:** image text to text  
+**License:** `mit` ✅ commercial use allowed  
+**Published:** 2027-01-02  
+**Languages:** multilingual  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `unlimited_ocr`, `feature-extraction`, `baidu`, `vision-language`, `ocr`, `custom_code`, `image-text-to-text`, `conversational`  
+
+**Why relevant:** Matched for **Research & Summarisation** via tag match: arxiv.
+
+---
+
+
+
+### [psychometrics-ai/seedling-124m-deltanet-seed2026](https://huggingface.co/psychometrics-ai/seedling-124m-deltanet-seed2026)
+**Author:** psychometrics-ai  
+**Task:** text generation / language modelling  
+**License:** `mit` ✅ commercial use allowed  
+**Published:** 2027-01-02  
+**Languages:** en  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `text-generation`, `endpoints_compatible`  
+
+**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation.
+
+---
+
+
+
+### [SFAgen/robotwin_lift_pot_recorded_1_sfagen_49_3cam_headpart_rest_smolvla_b32](https://huggingface.co/SFAgen/robotwin_lift_pot_recorded_1_sfagen_49_3cam_headpart_rest_smolvla_b32)
+**Author:** SFAgen  
+**Task:** robotics  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2027-01-02  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `lerobot`, `smolvla`, `robotics`, `dataset:SFAgen/robotwin_lift_pot_recorded_1_sfagen_49_3cam_headpart_rest`  
+
+**Why relevant:** Matched for **Research & Summarisation** via tag match: arxiv.
+
+---
+
+
+
+### [psychometrics-ai/seedling-124m-deltanet-seed2015](https://huggingface.co/psychometrics-ai/seedling-124m-deltanet-seed2015)
+**Author:** psychometrics-ai  
+**Task:** text generation / language modelling  
+**License:** `mit` ✅ commercial use allowed  
+**Published:** 2027-01-02  
+**Languages:** en  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `text-generation`, `endpoints_compatible`  
+
+**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation.
+
+---
+
+
+
+### [SFAgen/robotwin_lift_pot_recorded_1_sfagen_49_3cam_headpart_pot_smolvla_b32](https://huggingface.co/SFAgen/robotwin_lift_pot_recorded_1_sfagen_49_3cam_headpart_pot_smolvla_b32)
+**Author:** SFAgen  
+**Task:** robotics  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2027-01-02  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `lerobot`, `smolvla`, `robotics`, `dataset:SFAgen/robotwin_lift_pot_recorded_1_sfagen_49_3cam_headpart_pot`  
+
+**Why relevant:** Matched for **Research & Summarisation** via tag match: arxiv.
+
+---
+
+
+
+### [psychometrics-ai/seedling-124m-deltanet-seed2012](https://huggingface.co/psychometrics-ai/seedling-124m-deltanet-seed2012)
+**Author:** psychometrics-ai  
+**Task:** text generation / language modelling  
+**License:** `mit` ✅ commercial use allowed  
+**Published:** 2027-01-02  
+**Languages:** en  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `text-generation`, `endpoints_compatible`  
+
+**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation.
+
+---
+
+
+
+### [psychometrics-ai/seedling-124m-deltanet](https://huggingface.co/psychometrics-ai/seedling-124m-deltanet)
+**Author:** psychometrics-ai  
+**Task:** text generation / language modelling  
+**License:** `mit` ✅ commercial use allowed  
+**Published:** 2027-01-02  
+**Languages:** en  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `text-generation`, `endpoints_compatible`  
+
+**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation.
+
+---
+
+
+
+### [Xylolabs/granite-4.2-8b-MLX-6bit](https://huggingface.co/Xylolabs/granite-4.2-8b-MLX-6bit)
+**Author:** Xylolabs  
+**Task:** text generation / language modelling  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Size:** ~8B (from model name)  
+**Published:** 2027-01-02  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `mlx`, `granite`, `quantized`, `text-generation`, `conversational`, `6-bit`  
+
+**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [liyf20250221/Xing4.1-Preview-IQ2_XS-Q6_K-Dense-GGUF](https://huggingface.co/liyf20250221/Xing4.1-Preview-IQ2_XS-Q6_K-Dense-GGUF)
+**Author:** liyf20250221  
+**Task:** text generation / language modelling  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2027-01-02  
+**Languages:** en, zh  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `gguf`, `text-generation`, `moe`, `iq2_xs`, `q6_k`, `conversational`, `zh`, `endpoints_compatible`  
+
+**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [nxtlvltech/Qwen4-35B-A3B-B-Line-int4-RCO-v2](https://huggingface.co/nxtlvltech/Qwen4-35B-A3B-B-Line-int4-RCO-v2)
+**Author:** nxtlvltech  
+**Task:** text generation / language modelling  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Size:** ~3B (from model name)  
+**Published:** 2027-01-02  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `qwen4_moe`, `image-text-to-text`, `b-line-pro`, `qwen4`, `4-bit`, `intel-arc`, `text-generation`, `endpoints_compatible`  
+
+**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation.
+
+---
+
+
+
+### [joshuaswarren/Muse-Glimmer-1.5-30B-Heretic-NVFP4](https://huggingface.co/joshuaswarren/Muse-Glimmer-1.5-30B-Heretic-NVFP4)
+**Author:** joshuaswarren  
+**Task:** text generation / language modelling  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2027-01-02  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `muse_glimmer`, `muse-glimmer`, `nvfp4`, `modelopt`, `sglang`, `text-generation`, `conversational`, `8-bit`  
+
+**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation.
+
+---
+
+
+
+### [ufzoo/dreamling-1-preview](https://huggingface.co/ufzoo/dreamling-1-preview)
+**Author:** ufzoo  
+**Task:** text generation / language modelling  
+**License:** `unspecified` ❓ license not confirmed  
+**Published:** 2027-01-02  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `gguf`, `gpt2`, `text-generation`, `endpoints_compatible`  
+
+**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [kristofferkjeldby/Danla-1.7B-v0.9-Summarization](https://huggingface.co/kristofferkjeldby/Danla-1.7B-v0.9-Summarization)
+**Author:** kristofferkjeldby  
+**Task:** text generation / language modelling  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Size:** ~7B (from model name)  
+**Published:** 2027-01-02  
+**Languages:** da  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `qwen3`, `danish`, `danla`, `summarization`, `text-generation`, `conversational`, `da`, `dataset:kristofferkjeldby/danla-summ-news-long`  
+
+**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation, tag match: summarization.
+
+---
+
+
+
+### [thkim0305-SNU/Safety_Tuning-Qwen3.5-4B-Base-GRPO-Newmix-JudgeHGen-lr2e-6-kl0-p16-step780](https://huggingface.co/thkim0305-SNU/Safety_Tuning-Qwen3.5-4B-Base-GRPO-Newmix-JudgeHGen-lr2e-6-kl0-p16-step780)
+**Author:** thkim0305-SNU  
+**Task:** general  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Published:** 2027-01-02  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `qwen3_5`, `safety`, `grpo`, `reasoning`  
+
+**Why relevant:** Matched for **Research & Summarisation** via tag match: reasoning.
+
+---
+
+
+
+### [braindecode/neurduoeeg-replicated-bci2a](https://huggingface.co/braindecode/neurduoeeg-replicated-bci2a)
+**Author:** braindecode  
+**Task:** general  
+**License:** `mit` ✅ commercial use allowed  
+**Published:** 2027-01-02  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `braindecode`, `neuralbench`, `eeg`, `bci2a`  
+
+**Why relevant:** Matched for **Research & Summarisation** via tag match: arxiv.
+
+---
+
+
+
+### [braindecode/mtm-replicated-mcmaze](https://huggingface.co/braindecode/mtm-replicated-mcmaze)
+**Author:** braindecode  
+**Task:** general  
+**License:** `mit` ✅ commercial use allowed  
+**Published:** 2027-01-02  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `braindecode`, `neuralbench`, `spikes`, `mcmaze`  
+
+**Why relevant:** Matched for **Research & Summarisation** via tag match: arxiv.
+
+---
+
+
+
+### [braindecode/mendr-replicated-bci2a](https://huggingface.co/braindecode/mendr-replicated-bci2a)
+**Author:** braindecode  
+**Task:** general  
+**License:** `mit` ✅ commercial use allowed  
+**Published:** 2027-01-02  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `braindecode`, `spd_learn`, `neuralbench`, `eeg`, `bci2a`  
+
+**Why relevant:** Matched for **Research & Summarisation** via tag match: arxiv.
+
+---
+
+
+
+### [braindecode/cambrain-replicated-bci2a](https://huggingface.co/braindecode/cambrain-replicated-bci2a)
+**Author:** braindecode  
+**Task:** general  
+**License:** `mit` ✅ commercial use allowed  
+**Published:** 2027-01-02  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `braindecode`, `neuralbench`, `eeg`, `bci2a`  
+
+**Why relevant:** Matched for **Research & Summarisation** via tag match: arxiv.
+
+---
+
+
+
+### [braindecode/biocodec-replicated-bci2a](https://huggingface.co/braindecode/biocodec-replicated-bci2a)
+**Author:** braindecode  
+**Task:** general  
+**License:** `mit` ✅ commercial use allowed  
+**Published:** 2027-01-02  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `braindecode`, `neuralbench`, `eeg`, `bci2a`  
+
+**Why relevant:** Matched for **Research & Summarisation** via tag match: arxiv.
+
+---
+
+
+
+### [karwin7664/XQ-Qwen4-35B-A3B-BXQ-MXFP8](https://huggingface.co/karwin7664/XQ-Qwen4-35B-A3B-BXQ-MXFP8)
+**Author:** karwin7664  
+**Task:** text generation / language modelling  
+**License:** `apache-2.0` ✅ commercial use allowed  
+**Size:** ~3B (from model name)  
+**Published:** 2027-01-02  
+**Languages:** en, ko, zh, ja  
+**Popularity:** 0 downloads · 0 likes  
+**Tags:** `cudaxceed`, `gguf`, `xq`, `xq-v4`, `bxq`, `quantized`, `qwen4`, `qwen4exp`  
+
+**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
+
+---
+
+
+
+### [Q1-Only/Qwen3-Embedding-5M](https://huggingface.co/Q1-Only/Qwen3-Embedding-5M)
 **Author:** Q1-Only  
 **Task:** feature extraction / embedding generation  
 **License:** `apache-2.0` ✅ commercial use allowed  
 **Published:** 2027-01-02  
 **Languages:** en, zh  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `sentence-transformers`, `qwen3`, `feature-extraction`, `sentence-similarity`, `text-embedding`, `model-pruning`, `knowledge-distillation`, `zh`  
+**Tags:** `sentence-transformers`, `qwen3`, `feature-extraction`, `sentence-similarity`, `text-embedding`, `knowledge-distillation`, `zh`, `text-embeddings-inference`  
 
 **Why relevant:** Matched for **Research & Summarisation** via tag match: arxiv. Capabilities: produces dense embeddings for semantic search.
 
@@ -352,1304 +579,30 @@
 
 
 
-### [sheldonrobinson/veyra2-mango-30m-instruct-ct2-bfloat16](https://huggingface.co/sheldonrobinson/veyra2-mango-30m-instruct-ct2-bfloat16)
-**Author:** sheldonrobinson  
+### [Yashcoder/sarvam-e3-transliteration](https://huggingface.co/Yashcoder/sarvam-e3-transliteration)
+**Author:** Yashcoder  
 **Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `llama`, `text-generation`, `conversational`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/veyra2-mango-30m-instruct-ct2-int8-bfloat16](https://huggingface.co/sheldonrobinson/veyra2-mango-30m-instruct-ct2-int8-bfloat16)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `llama`, `text-generation`, `conversational`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/veyra2-mango-30m-instruct-ct2-int8-float16](https://huggingface.co/sheldonrobinson/veyra2-mango-30m-instruct-ct2-int8-float16)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `llama`, `text-generation`, `conversational`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/veyra2-mango-30m-instruct-ct2-int8](https://huggingface.co/sheldonrobinson/veyra2-mango-30m-instruct-ct2-int8)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `llama`, `text-generation`, `conversational`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/veyra2-mango-15m-instruct-ct2](https://huggingface.co/sheldonrobinson/veyra2-mango-15m-instruct-ct2)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `llama`, `text-generation`, `conversational`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/veyra2-mango-15m-instruct-ct2-bfloat16](https://huggingface.co/sheldonrobinson/veyra2-mango-15m-instruct-ct2-bfloat16)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `llama`, `text-generation`, `conversational`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/veyra2-mango-15m-instruct-ct2-int8-bfloat16](https://huggingface.co/sheldonrobinson/veyra2-mango-15m-instruct-ct2-int8-bfloat16)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `llama`, `text-generation`, `conversational`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/veyra2-mango-15m-instruct-ct2-int8-float16](https://huggingface.co/sheldonrobinson/veyra2-mango-15m-instruct-ct2-int8-float16)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `llama`, `text-generation`, `conversational`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/veyra2-mango-15m-instruct-ct2-int8](https://huggingface.co/sheldonrobinson/veyra2-mango-15m-instruct-ct2-int8)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `llama`, `text-generation`, `conversational`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/veyra2-blueberry-5m-instruct-ct2](https://huggingface.co/sheldonrobinson/veyra2-blueberry-5m-instruct-ct2)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `qwen3`, `text-generation`, `conversational`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/veyra2-blueberry-5m-instruct-ct2-bfloat16](https://huggingface.co/sheldonrobinson/veyra2-blueberry-5m-instruct-ct2-bfloat16)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `qwen3`, `text-generation`, `conversational`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/veyra2-blueberry-5m-instruct-ct2-int8-bfloat16](https://huggingface.co/sheldonrobinson/veyra2-blueberry-5m-instruct-ct2-int8-bfloat16)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `qwen3`, `text-generation`, `conversational`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/veyra2-blueberry-5m-instruct-ct2-int8-float16](https://huggingface.co/sheldonrobinson/veyra2-blueberry-5m-instruct-ct2-int8-float16)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `qwen3`, `text-generation`, `conversational`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/veyra2-blueberry-5m-instruct-ct2-int8](https://huggingface.co/sheldonrobinson/veyra2-blueberry-5m-instruct-ct2-int8)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `qwen3`, `text-generation`, `conversational`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/veyra2-blueberry-10m-instruct-ct2](https://huggingface.co/sheldonrobinson/veyra2-blueberry-10m-instruct-ct2)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `qwen3`, `text-generation`, `conversational`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/veyra2-blueberry-10m-instruct-ct2-bfloat16](https://huggingface.co/sheldonrobinson/veyra2-blueberry-10m-instruct-ct2-bfloat16)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `qwen3`, `text-generation`, `conversational`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/veyra2-blueberry-10m-instruct-ct2-int8-bfloat16](https://huggingface.co/sheldonrobinson/veyra2-blueberry-10m-instruct-ct2-int8-bfloat16)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `qwen3`, `text-generation`, `conversational`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/veyra2-blueberry-10m-instruct-ct2-int8-float16](https://huggingface.co/sheldonrobinson/veyra2-blueberry-10m-instruct-ct2-int8-float16)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `qwen3`, `text-generation`, `conversational`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/veyra2-blueberry-10m-instruct-ct2-int8](https://huggingface.co/sheldonrobinson/veyra2-blueberry-10m-instruct-ct2-int8)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `qwen3`, `text-generation`, `conversational`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/shortstack-5m-2.0-ultra-ct2](https://huggingface.co/sheldonrobinson/shortstack-5m-2.0-ultra-ct2)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `gpt2`, `text-generation`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/shortstack-5m-2.0-ultra-ct2-bfloat16](https://huggingface.co/sheldonrobinson/shortstack-5m-2.0-ultra-ct2-bfloat16)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `gpt2`, `text-generation`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/shortstack-5m-2.0-ultra-ct2-int8-bfloat16](https://huggingface.co/sheldonrobinson/shortstack-5m-2.0-ultra-ct2-int8-bfloat16)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `gpt2`, `text-generation`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/shortstack-5m-2.0-ultra-ct2-int8-float16](https://huggingface.co/sheldonrobinson/shortstack-5m-2.0-ultra-ct2-int8-float16)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `gpt2`, `text-generation`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/shortstack-5m-2.0-ultra-ct2-int8](https://huggingface.co/sheldonrobinson/shortstack-5m-2.0-ultra-ct2-int8)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `gpt2`, `text-generation`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/shortstack-5m-1-medium-ct2](https://huggingface.co/sheldonrobinson/shortstack-5m-1-medium-ct2)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `gpt2`, `text-generation`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/shortstack-5m-1-medium-ct2-bfloat16](https://huggingface.co/sheldonrobinson/shortstack-5m-1-medium-ct2-bfloat16)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `gpt2`, `text-generation`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/shortstack-5m-1-medium-ct2-int8-bfloat16](https://huggingface.co/sheldonrobinson/shortstack-5m-1-medium-ct2-int8-bfloat16)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `gpt2`, `text-generation`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/shortstack-5m-1-medium-ct2-int8-float16](https://huggingface.co/sheldonrobinson/shortstack-5m-1-medium-ct2-int8-float16)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `gpt2`, `text-generation`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/shortstack-5m-1-medium-ct2-int8](https://huggingface.co/sheldonrobinson/shortstack-5m-1-medium-ct2-int8)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `gpt2`, `text-generation`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/quark-50m-ct2](https://huggingface.co/sheldonrobinson/quark-50m-ct2)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `llama`, `text-generation`, `conversational`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/quark-50m-ct2-bfloat16](https://huggingface.co/sheldonrobinson/quark-50m-ct2-bfloat16)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `llama`, `text-generation`, `conversational`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/quark-50m-ct2-int8-bfloat16](https://huggingface.co/sheldonrobinson/quark-50m-ct2-int8-bfloat16)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `llama`, `text-generation`, `conversational`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/quark-50m-ct2-int8-float16](https://huggingface.co/sheldonrobinson/quark-50m-ct2-int8-float16)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `llama`, `text-generation`, `conversational`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/quark-50m-ct2-int8](https://huggingface.co/sheldonrobinson/quark-50m-ct2-int8)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `llama`, `text-generation`, `conversational`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/quark-135m-ct2](https://huggingface.co/sheldonrobinson/quark-135m-ct2)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `llama`, `text-generation`, `conversational`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/quark-135m-ct2-bfloat16](https://huggingface.co/sheldonrobinson/quark-135m-ct2-bfloat16)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `llama`, `text-generation`, `conversational`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/quark-135m-ct2-int8-bfloat16](https://huggingface.co/sheldonrobinson/quark-135m-ct2-int8-bfloat16)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `llama`, `text-generation`, `conversational`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/quark-135m-ct2-int8-float16](https://huggingface.co/sheldonrobinson/quark-135m-ct2-int8-float16)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 1 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `llama`, `text-generation`, `conversational`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/quark-135m-ct2-int8](https://huggingface.co/sheldonrobinson/quark-135m-ct2-int8)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `llama`, `text-generation`, `conversational`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/tinybrainbot-25m-v5.1-base-ct2](https://huggingface.co/sheldonrobinson/tinybrainbot-25m-v5.1-base-ct2)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `llama`, `text-generation`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/tinybrainbot-25m-v5.1-base-ct2-bfloat16](https://huggingface.co/sheldonrobinson/tinybrainbot-25m-v5.1-base-ct2-bfloat16)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `llama`, `text-generation`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/tinybrainbot-25m-v5.1-base-ct2-int8-bfloat16](https://huggingface.co/sheldonrobinson/tinybrainbot-25m-v5.1-base-ct2-int8-bfloat16)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `llama`, `text-generation`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/tinybrainbot-25m-v5.1-base-ct2-int8-float16](https://huggingface.co/sheldonrobinson/tinybrainbot-25m-v5.1-base-ct2-int8-float16)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `llama`, `text-generation`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/tinybrainbot-25m-v5.1-base-ct2-int8](https://huggingface.co/sheldonrobinson/tinybrainbot-25m-v5.1-base-ct2-int8)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `llama`, `text-generation`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/tinybrainbot-25m-v4-base-ct2](https://huggingface.co/sheldonrobinson/tinybrainbot-25m-v4-base-ct2)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `llama`, `text-generation`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/tinybrainbot-25m-v4-base-ct2-bfloat16](https://huggingface.co/sheldonrobinson/tinybrainbot-25m-v4-base-ct2-bfloat16)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `llama`, `text-generation`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/tinybrainbot-25m-v4-base-ct2-int8-bfloat16](https://huggingface.co/sheldonrobinson/tinybrainbot-25m-v4-base-ct2-int8-bfloat16)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `llama`, `text-generation`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/tinybrainbot-25m-v4-base-ct2-int8-float16](https://huggingface.co/sheldonrobinson/tinybrainbot-25m-v4-base-ct2-int8-float16)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `llama`, `text-generation`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/tinybrainbot-25m-v4-base-ct2-int8](https://huggingface.co/sheldonrobinson/tinybrainbot-25m-v4-base-ct2-int8)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `llama`, `text-generation`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/tinybrainbot-100m-v6-base-ct2](https://huggingface.co/sheldonrobinson/tinybrainbot-100m-v6-base-ct2)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `llama`, `text-generation`, `conversational`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/tinybrainbot-100m-v6-base-ct2-bfloat16](https://huggingface.co/sheldonrobinson/tinybrainbot-100m-v6-base-ct2-bfloat16)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `llama`, `text-generation`, `conversational`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/tinybrainbot-100m-v6-base-ct2-int8-bfloat16](https://huggingface.co/sheldonrobinson/tinybrainbot-100m-v6-base-ct2-int8-bfloat16)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `llama`, `text-generation`, `conversational`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/tinybrainbot-100m-v6-base-ct2-int8-float16](https://huggingface.co/sheldonrobinson/tinybrainbot-100m-v6-base-ct2-int8-float16)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `llama`, `text-generation`, `conversational`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/tinybrainbot-100m-v6-base-ct2-int8](https://huggingface.co/sheldonrobinson/tinybrainbot-100m-v6-base-ct2-int8)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `llama`, `text-generation`, `conversational`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/tinybrainbot-100m-v5.1-base-ct2](https://huggingface.co/sheldonrobinson/tinybrainbot-100m-v5.1-base-ct2)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `llama`, `text-generation`, `conversational`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/tinybrainbot-100m-v5.1-base-ct2-bfloat16](https://huggingface.co/sheldonrobinson/tinybrainbot-100m-v5.1-base-ct2-bfloat16)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `llama`, `text-generation`, `conversational`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/tinybrainbot-100m-v5.1-base-ct2-int8-bfloat16](https://huggingface.co/sheldonrobinson/tinybrainbot-100m-v5.1-base-ct2-int8-bfloat16)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `llama`, `text-generation`, `conversational`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/tinybrainbot-100m-v5.1-base-ct2-int8-float16](https://huggingface.co/sheldonrobinson/tinybrainbot-100m-v5.1-base-ct2-int8-float16)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `llama`, `text-generation`, `conversational`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/tinybrainbot-100m-v5.1-base-ct2-int8](https://huggingface.co/sheldonrobinson/tinybrainbot-100m-v5.1-base-ct2-int8)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `llama`, `text-generation`, `conversational`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/er-large-30m-ct2](https://huggingface.co/sheldonrobinson/er-large-30m-ct2)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `qwen3.5`, `text-generation`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/er-large-30m-ct2-bfloat16](https://huggingface.co/sheldonrobinson/er-large-30m-ct2-bfloat16)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `qwen3.5`, `text-generation`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/er-large-30m-ct2-int8-bfloat16](https://huggingface.co/sheldonrobinson/er-large-30m-ct2-int8-bfloat16)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `qwen3.5`, `text-generation`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/er-large-30m-ct2-int8-float16](https://huggingface.co/sheldonrobinson/er-large-30m-ct2-int8-float16)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `qwen3.5`, `text-generation`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/er-large-30m-ct2-int8](https://huggingface.co/sheldonrobinson/er-large-30m-ct2-int8)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `qwen3.5`, `text-generation`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/nexus-erebus-50m-ct2](https://huggingface.co/sheldonrobinson/nexus-erebus-50m-ct2)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `llama`, `text-generation`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/nexus-erebus-50m-ct2-bfloat16](https://huggingface.co/sheldonrobinson/nexus-erebus-50m-ct2-bfloat16)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `llama`, `text-generation`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/nexus-erebus-50m-ct2-int8-bfloat16](https://huggingface.co/sheldonrobinson/nexus-erebus-50m-ct2-int8-bfloat16)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `llama`, `text-generation`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/nexus-erebus-50m-ct2-int8-float16](https://huggingface.co/sheldonrobinson/nexus-erebus-50m-ct2-int8-float16)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `llama`, `text-generation`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/nexus-erebus-50m-ct2-int8](https://huggingface.co/sheldonrobinson/nexus-erebus-50m-ct2-int8)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `llama`, `text-generation`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/isabel-50m-ct2](https://huggingface.co/sheldonrobinson/isabel-50m-ct2)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `llama`, `text-generation`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/isabel-50m-ct2-bfloat16](https://huggingface.co/sheldonrobinson/isabel-50m-ct2-bfloat16)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `llama`, `text-generation`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/isabel-50m-ct2-int8-bfloat16](https://huggingface.co/sheldonrobinson/isabel-50m-ct2-int8-bfloat16)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `llama`, `text-generation`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/isabel-50m-ct2-int8-float16](https://huggingface.co/sheldonrobinson/isabel-50m-ct2-int8-float16)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `llama`, `text-generation`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/isabel-50m-ct2-int8](https://huggingface.co/sheldonrobinson/isabel-50m-ct2-int8)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `llama`, `text-generation`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/tilia-bractea-50m-ct2](https://huggingface.co/sheldonrobinson/tilia-bractea-50m-ct2)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `qwen3`, `text-generation`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/tilia-bractea-50m-ct2-bfloat16](https://huggingface.co/sheldonrobinson/tilia-bractea-50m-ct2-bfloat16)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `qwen3`, `text-generation`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/tilia-bractea-50m-ct2-int8-bfloat16](https://huggingface.co/sheldonrobinson/tilia-bractea-50m-ct2-int8-bfloat16)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `qwen3`, `text-generation`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/tilia-bractea-50m-ct2-int8-float16](https://huggingface.co/sheldonrobinson/tilia-bractea-50m-ct2-int8-float16)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `qwen3`, `text-generation`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/tilia-bractea-50m-ct2-int8](https://huggingface.co/sheldonrobinson/tilia-bractea-50m-ct2-int8)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `qwen3`, `text-generation`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/void.1-ct2](https://huggingface.co/sheldonrobinson/void.1-ct2)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `qwen3`, `text-generation`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/void.1-ct2-bfloat16](https://huggingface.co/sheldonrobinson/void.1-ct2-bfloat16)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `qwen3`, `text-generation`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/void.1-ct2-int8-bfloat16](https://huggingface.co/sheldonrobinson/void.1-ct2-int8-bfloat16)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `qwen3`, `text-generation`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/void.1-ct2-int8-float16](https://huggingface.co/sheldonrobinson/void.1-ct2-int8-float16)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `qwen3`, `text-generation`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/void.1-ct2-int8](https://huggingface.co/sheldonrobinson/void.1-ct2-int8)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `qwen3`, `text-generation`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [sheldonrobinson/mido-70m-v4-ct2](https://huggingface.co/sheldonrobinson/mido-70m-v4-ct2)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
-**Published:** 2027-01-02  
-**Languages:** en  
-**Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `qwen3`, `text-generation`, `conversational`  
-
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
-
----
-
-
-
-### [rpss30/joblens-skill-extractor](https://huggingface.co/rpss30/joblens-skill-extractor)
-**Author:** rpss30  
-**Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
+**License:** `gemma` ✅ commercial use allowed  
 **Published:** 2027-01-02  
-**Languages:** en  
+**Languages:** bn, gu, hi, kn, ml  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `gguf`, `lora`, `information-extraction`, `job-postings`, `text-generation`, `endpoints_compatible`, `conversational`  
+**Tags:** `gemma3_text`, `text-generation`, `transliteration`, `dakshina`, `gemma3`, `rslora`, `conversational`, `bn`  
 
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
+**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation.
 
 ---
 
 
 
-### [sheldonrobinson/mido-70m-v4-ct2-bfloat16](https://huggingface.co/sheldonrobinson/mido-70m-v4-ct2-bfloat16)
-**Author:** sheldonrobinson  
+### [karwin7664/XQ-Qwen4-35B-A3B-BXQ-NVFP4](https://huggingface.co/karwin7664/XQ-Qwen4-35B-A3B-BXQ-NVFP4)
+**Author:** karwin7664  
 **Task:** text generation / language modelling  
 **License:** `apache-2.0` ✅ commercial use allowed  
+**Size:** ~3B (from model name)  
 **Published:** 2027-01-02  
-**Languages:** en  
+**Languages:** en, ko, zh, ja  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `qwen3`, `text-generation`, `conversational`  
+**Tags:** `cudaxceed`, `gguf`, `xq`, `xq-v4`, `bxq`, `quantized`, `qwen4`, `qwen4exp`  
 
 **Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
 
@@ -1657,14 +610,14 @@
 
 
 
-### [sheldonrobinson/mido-70m-v4-ct2-int8-bfloat16](https://huggingface.co/sheldonrobinson/mido-70m-v4-ct2-int8-bfloat16)
-**Author:** sheldonrobinson  
+### [Xylolabs/Nanbeige4.3-33B-MLX-6bit](https://huggingface.co/Xylolabs/Nanbeige4.3-33B-MLX-6bit)
+**Author:** Xylolabs  
 **Task:** text generation / language modelling  
 **License:** `apache-2.0` ✅ commercial use allowed  
+**Size:** ~3B (from model name)  
 **Published:** 2027-01-02  
-**Languages:** en  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `qwen3`, `text-generation`, `conversational`  
+**Tags:** `mlx`, `llama`, `quantized`, `text-generation`, `conversational`, `6-bit`  
 
 **Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
 
@@ -1672,44 +625,44 @@
 
 
 
-### [sheldonrobinson/mido-70m-v4-ct2-int8-float16](https://huggingface.co/sheldonrobinson/mido-70m-v4-ct2-int8-float16)
-**Author:** sheldonrobinson  
+### [potatohoney/Honey-v1-GwanyuPark](https://huggingface.co/potatohoney/Honey-v1-GwanyuPark)
+**Author:** potatohoney  
 **Task:** text generation / language modelling  
 **License:** `apache-2.0` ✅ commercial use allowed  
 **Published:** 2027-01-02  
-**Languages:** en  
+**Languages:** ko, en  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `qwen3`, `text-generation`, `conversational`  
+**Tags:** `gemma4_text`, `text-generation`, `korean`, `merge`, `conversational`, `ko`, `endpoints_compatible`  
 
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
+**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation.
 
 ---
 
 
 
-### [sheldonrobinson/mido-70m-v4-ct2-int8](https://huggingface.co/sheldonrobinson/mido-70m-v4-ct2-int8)
-**Author:** sheldonrobinson  
+### [Bhu1Krishna/adaptllm-finance-v2](https://huggingface.co/Bhu1Krishna/adaptllm-finance-v2)
+**Author:** Bhu1Krishna  
 **Task:** text generation / language modelling  
-**License:** `apache-2.0` ✅ commercial use allowed  
+**License:** `unspecified` ❓ license not confirmed  
 **Published:** 2027-01-02  
-**Languages:** en  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `qwen3`, `text-generation`, `conversational`  
+**Tags:** `peft`, `lora`, `sft`, `trl`, `text-generation`, `conversational`  
 
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
+**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation.
 
 ---
 
 
 
-### [sheldonrobinson/sekai-1-ct2](https://huggingface.co/sheldonrobinson/sekai-1-ct2)
-**Author:** sheldonrobinson  
+### [karwin7664/XQ-Qwen4-35B-A3B-BXQ-MXFP4](https://huggingface.co/karwin7664/XQ-Qwen4-35B-A3B-BXQ-MXFP4)
+**Author:** karwin7664  
 **Task:** text generation / language modelling  
 **License:** `apache-2.0` ✅ commercial use allowed  
+**Size:** ~3B (from model name)  
 **Published:** 2027-01-02  
-**Languages:** en  
+**Languages:** en, ko, zh, ja  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `qwen3`, `text-generation`, `conversational`  
+**Tags:** `cudaxceed`, `gguf`, `xq`, `xq-v4`, `bxq`, `quantized`, `qwen4`, `qwen4exp`  
 
 **Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
 
@@ -1717,44 +670,46 @@
 
 
 
-### [sheldonrobinson/sekai-1-ct2-bfloat16](https://huggingface.co/sheldonrobinson/sekai-1-ct2-bfloat16)
-**Author:** sheldonrobinson  
+### [IteraCompute/IteraCoder-0.8B-v5-GGUF](https://huggingface.co/IteraCompute/IteraCoder-0.8B-v5-GGUF)
+**Author:** IteraCompute  
 **Task:** text generation / language modelling  
 **License:** `apache-2.0` ✅ commercial use allowed  
+**Size:** ~8B (from model name)  
 **Published:** 2027-01-02  
-**Languages:** en  
+**Languages:** en, zh  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `qwen3`, `text-generation`, `conversational`  
+**Tags:** `gguf`, `IteraCompute`, `IteraCoder`, `ollama`, `lm-studio`, `llama-cpp`, `coding`, `tool-use`  
 
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
+**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: supports tool/function calling; available in quantized/offline-friendly formats.
 
 ---
 
 
 
-### [sheldonrobinson/sekai-1-ct2-int8-bfloat16](https://huggingface.co/sheldonrobinson/sekai-1-ct2-int8-bfloat16)
-**Author:** sheldonrobinson  
-**Task:** text generation / language modelling  
+### [IteraCompute/IteraCoder-0.8B-v5](https://huggingface.co/IteraCompute/IteraCoder-0.8B-v5)
+**Author:** IteraCompute  
+**Task:** image text to text  
 **License:** `apache-2.0` ✅ commercial use allowed  
+**Size:** ~8B (from model name)  
 **Published:** 2027-01-02  
-**Languages:** en  
+**Languages:** en, zh  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `qwen3`, `text-generation`, `conversational`  
+**Tags:** `qwen3_5`, `image-text-to-text`, `iteracompute`, `iteracoder`, `coding`, `tool-use`, `reasoning`, `rlvr`  
 
-**Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
+**Why relevant:** Matched for **Research & Summarisation** via tag match: reasoning. Capabilities: supports tool/function calling.
 
 ---
 
 
 
-### [sheldonrobinson/sekai-1-ct2-int8-float16](https://huggingface.co/sheldonrobinson/sekai-1-ct2-int8-float16)
-**Author:** sheldonrobinson  
+### [liyf20250221/Xing4.1-Preview-IQ4_XS-Q6_K-Dense-GGUF](https://huggingface.co/liyf20250221/Xing4.1-Preview-IQ4_XS-Q6_K-Dense-GGUF)
+**Author:** liyf20250221  
 **Task:** text generation / language modelling  
 **License:** `apache-2.0` ✅ commercial use allowed  
 **Published:** 2027-01-02  
-**Languages:** en  
+**Languages:** en, zh  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `qwen3`, `text-generation`, `conversational`  
+**Tags:** `gguf`, `text-generation`, `moe`, `iq4_xs`, `q6_k`, `conversational`, `zh`, `endpoints_compatible`  
 
 **Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
 
@@ -1762,14 +717,14 @@
 
 
 
-### [sheldonrobinson/sekai-1-ct2-int8](https://huggingface.co/sheldonrobinson/sekai-1-ct2-int8)
-**Author:** sheldonrobinson  
+### [Mindpool-Labs/keel-20b-a4b](https://huggingface.co/Mindpool-Labs/keel-20b-a4b)
+**Author:** Mindpool-Labs  
 **Task:** text generation / language modelling  
 **License:** `apache-2.0` ✅ commercial use allowed  
 **Published:** 2027-01-02  
 **Languages:** en  
 **Popularity:** 0 downloads · 0 likes  
-**Tags:** `ctranslate2`, `quantized`, `slm`, `qwen3`, `text-generation`, `conversational`  
+**Tags:** `gguf`, `moe`, `gemma4`, `apple-silicon`, `clean-room`, `rlvr`, `grpo`, `earned-thinking`  
 
 **Why relevant:** Matched for **Research & Summarisation** via task match: text-generation. Capabilities: available in quantized/offline-friendly formats.
 
@@ -1779,4 +734,4 @@
 
 ---
 
-*Generated by [model-tracker](https://github.com/busebircan/model-tracker) · 2027-01-02 05:40 UTC*
+*Generated by [model-tracker](https://github.com/busebircan/model-tracker) · 2027-01-02 13:22 UTC*

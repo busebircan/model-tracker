@@ -1,14 +1,165 @@
 {
   "profile": "rag_general",
   "display_name": "Retrieval & Embeddings",
-  "run_at": "2027-01-02T05:40:15.982201+00:00",
-  "model_count": 1,
+  "run_at": "2027-01-02T13:22:28.493735+00:00",
+  "model_count": 6,
   "models": [
     {
-      "id": "Q1-Only/Qwen3-Embedding-55M",
+      "id": "kusuriya-labs/Agent-Agnes-3.1-Flash-abliterated-EXL3-INT8-3.05bpw",
+      "author": "kusuriya-labs",
+      "name": "Agent-Agnes-3.1-Flash-abliterated-EXL3-INT8-3.05bpw",
+      "created_at": "2027-01-02T12:55:49+00:00",
+      "last_modified": null,
+      "pipeline_tag": "image-text-to-text",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "agnes_moe",
+        "image-text-to-text",
+        "agnes-ai",
+        "agnes-3.1-flash",
+        "qwen4exp",
+        "abliterated",
+        "uncensored",
+        "conversational",
+        "reasoning",
+        "coding",
+        "agentic",
+        "multimodal",
+        "long-context",
+        "mixture-of-experts",
+        "custom_code",
+        "bf16",
+        "en",
+        "zh",
+        "ja",
+        "base_model:Agnes-AI/Agnes-3.1-Flash",
+        "base_model:finetune:Agnes-AI/Agnes-3.1-Flash",
+        "license:apache-2.0",
+        "endpoints_compatible",
+        "exl3",
+        "region:us"
+      ],
+      "license": "apache-2.0",
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/kusuriya-labs/Agent-Agnes-3.1-Flash-abliterated-EXL3-INT8-3.05bpw",
+      "description": null,
+      "languages": [
+        "en",
+        "zh",
+        "ja"
+      ],
+      "datasets": [],
+      "is_commercial": true,
+      "profile_match_reasons": [
+        "tag match: long-context"
+      ]
+    },
+    {
+      "id": "bahaztariq/colpali-v1.3",
+      "author": "bahaztariq",
+      "name": "colpali-v1.3",
+      "created_at": "2027-01-02T12:52:26+00:00",
+      "last_modified": null,
+      "pipeline_tag": "visual-document-retrieval",
+      "tags": [
+        "colpali",
+        "safetensors",
+        "vidore",
+        "vidore-experimental",
+        "sentence-transformers",
+        "multi-vector",
+        "visual-document-retrieval",
+        "en",
+        "dataset:vidore/colpali_train_set",
+        "arxiv:2004.12832",
+        "arxiv:2407.01449",
+        "arxiv:2106.09685",
+        "base_model:vidore/colpaligemma-3b-pt-448-base",
+        "base_model:finetune:vidore/colpaligemma-3b-pt-448-base",
+        "license:mit",
+        "region:us"
+      ],
+      "license": "mit",
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/bahaztariq/colpali-v1.3",
+      "description": null,
+      "languages": [
+        "en"
+      ],
+      "datasets": [],
+      "is_commercial": true,
+      "profile_match_reasons": [
+        "tag match: sentence-transformers, retrieval"
+      ]
+    },
+    {
+      "id": "ToolathlonBot/MyAwesomeModel-TestRepo",
+      "author": "ToolathlonBot",
+      "name": "MyAwesomeModel-TestRepo",
+      "created_at": "2027-01-02T12:41:42+00:00",
+      "last_modified": null,
+      "pipeline_tag": "feature-extraction",
+      "tags": [
+        "transformers",
+        "pytorch",
+        "bert",
+        "feature-extraction",
+        "license:mit",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "license": "mit",
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/ToolathlonBot/MyAwesomeModel-TestRepo",
+      "description": null,
+      "languages": [],
+      "datasets": [],
+      "is_commercial": true,
+      "profile_match_reasons": [
+        "task match: feature-extraction"
+      ]
+    },
+    {
+      "id": "toolathlon-eval-17/MyAwesomeModel-TestRepo",
+      "author": "toolathlon-eval-17",
+      "name": "MyAwesomeModel-TestRepo",
+      "created_at": "2027-01-02T12:37:14+00:00",
+      "last_modified": null,
+      "pipeline_tag": "feature-extraction",
+      "tags": [
+        "transformers",
+        "pytorch",
+        "bert",
+        "feature-extraction",
+        "license:mit",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "license": "mit",
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/toolathlon-eval-17/MyAwesomeModel-TestRepo",
+      "description": null,
+      "languages": [],
+      "datasets": [],
+      "is_commercial": true,
+      "profile_match_reasons": [
+        "task match: feature-extraction"
+      ]
+    },
+    {
+      "id": "Q1-Only/Qwen3-Embedding-5M",
       "author": "Q1-Only",
-      "name": "Qwen3-Embedding-55M",
-      "created_at": "2027-01-02T05:10:17+00:00",
+      "name": "Qwen3-Embedding-5M",
+      "created_at": "2027-01-02T12:33:49+00:00",
       "last_modified": null,
       "pipeline_tag": "feature-extraction",
       "tags": [
@@ -19,7 +170,6 @@
         "transformers",
         "sentence-similarity",
         "text-embedding",
-        "model-pruning",
         "knowledge-distillation",
         "en",
         "zh",
@@ -35,7 +185,7 @@
       "downloads": 0,
       "likes": 0,
       "params_billions": null,
-      "url": "https://huggingface.co/Q1-Only/Qwen3-Embedding-55M",
+      "url": "https://huggingface.co/Q1-Only/Qwen3-Embedding-5M",
       "description": null,
       "languages": [
         "en",
@@ -46,6 +196,35 @@
       "profile_match_reasons": [
         "task match: feature-extraction",
         "tag match: embeddings, embedding, sentence-transformers"
+      ]
+    },
+    {
+      "id": "toolathlon-eval-14/MyAwesomeModel-TestRepo",
+      "author": "toolathlon-eval-14",
+      "name": "MyAwesomeModel-TestRepo",
+      "created_at": "2027-01-02T12:33:44+00:00",
+      "last_modified": null,
+      "pipeline_tag": "feature-extraction",
+      "tags": [
+        "transformers",
+        "pytorch",
+        "bert",
+        "feature-extraction",
+        "license:mit",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "license": "mit",
+      "downloads": 0,
+      "likes": 0,
+      "params_billions": null,
+      "url": "https://huggingface.co/toolathlon-eval-14/MyAwesomeModel-TestRepo",
+      "description": null,
+      "languages": [],
+      "datasets": [],
+      "is_commercial": true,
+      "profile_match_reasons": [
+        "task match: feature-extraction"
       ]
     }
   ]
